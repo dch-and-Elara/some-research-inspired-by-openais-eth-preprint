@@ -1,0 +1,100 @@
+{
+  "auditor_sha256": {
+    "StoredAudit.lean": "e1b42c3e4a79a2b446a792cac63c6d356f20ff1148a7d61e74fdb1919283765e",
+    "stored_audit.py": "58fb08f4077c5f9a6d82682bf5b76c3491f3ca7bb336b275632fdf9889d901e2"
+  },
+  "axiom_upper_bound_module_and_name": [
+    [
+      "Init.Core",
+      "Quot.sound"
+    ],
+    [
+      "Init.Core",
+      "propext"
+    ],
+    [
+      "Init.Prelude",
+      "Classical.choice"
+    ]
+  ],
+  "declaration_kinds": {
+    "constructor": 816,
+    "definition": 27235,
+    "inductive": 664,
+    "recursor": 664,
+    "theorem": 32733
+  },
+  "declarations": 62112,
+  "direct_project_axioms": 0,
+  "input_replay_pins": {
+    "environment.json": "7122c86f1636ba395662b306c0b77f9e9e2c09605ee9932808b4cdef92ceb9cb",
+    "formal/manifest.json": "3bd51dcc7712a20136ca47281e444db134fa28192d263b722f03b53cca7effe2",
+    "logs/Paper6R119LiteralSourceRun.json": "20df9a0610dc0c3a52c783a874a921857b449edc1704f6dae88af07cd92ec448",
+    "plan.json": "e5a21de79ea20b031ed191a97a9afa32781c879532b0c2ed07888e3b9b5903ec",
+    "summary.json": "70ccd674a476012f6da973b8bbc5ebd81ef9c5ac183e786867bec5e216243766",
+    "verification/formal-replay.json": "138042f006fcb4b0b90ca0422c2db1fb950a995e8a4116475a003c6de0d2a219",
+    "verified-parent-modules.json": "7134ca674a2f188a5ff975049592873173724e6831c417cf08a620b687ade6bd"
+  },
+  "method": "raw type, value, opaque proof, recursor reduction and constructor metadata, conservative per-original-import-closure union of same-named stored payloads; least fixed point on all reachable references",
+  "object_modules_with_dependencies": 7957,
+  "passed": true,
+  "pinned_standard_axioms": {
+    "Classical.choice": {
+      "object_sha256": "bb906881d54f5ff70b8aab7801ec4fc3b4f35280dd6851f9b4f2c52037ac1f1b",
+      "source_line": 775,
+      "source_module": "Init.Prelude",
+      "source_sha256": "a590e5b64fdaf40d4a4cc5cc123b4056bd152330ff608072de27e54094609632"
+    },
+    "Quot.sound": {
+      "object_sha256": "8bbc51a7906852bfc0a6d9855885a9da002746a58cf4d2c04235cf3ba821d506",
+      "source_line": 1761,
+      "source_module": "Init.Core",
+      "source_sha256": "404928f2fdaa31a580125d2edc55badb5eafffb765506d27f1b385b3cb7f0899"
+    },
+    "propext": {
+      "object_sha256": "8bbc51a7906852bfc0a6d9855885a9da002746a58cf4d2c04235cf3ba821d506",
+      "source_line": 1570,
+      "source_module": "Init.Core",
+      "source_sha256": "404928f2fdaa31a580125d2edc55badb5eafffb765506d27f1b385b3cb7f0899"
+    }
+  },
+  "policy_precheck_passed": false,
+  "policy_precheck_untrusted_axioms": [
+    [
+      "Init.Core",
+      "Quot.sound"
+    ],
+    [
+      "Init.Core",
+      "propext"
+    ],
+    [
+      "Init.Prelude",
+      "Classical.choice"
+    ]
+  ],
+  "precheck_receipt_sha256": "e518513d1c74b73c3e881575b5ef1edb270ef8069b5d7dc7c2cf2f987651f0a7",
+  "project_modules": 3136,
+  "project_objects_recompiled": 0,
+  "reachable_declaration_occurrences": 105206,
+  "references_with_multiple_possible_payloads": 276,
+  "report_sha256": {
+    "declarations.tsv": "b278ff340514a6a3dd53e2cd30944c5702e6963472609be35bb280af8087dd8c",
+    "extractor-stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "imports.tsv": "de8984cc6cdfbc4ae1738af5b3f7697e4595f01b95beab385f89eb7d3a3f033e",
+    "modules.tsv": "3147bc0b67437dfd5d3e53a9fd9e58714760ac48ec800326b99f4efaff2b7b41",
+    "object-identities.tsv": "1998d3320a63ffbed8ea068aca4ae961f34d03ae073218b09ebc6fac88354740",
+    "root-modules.txt": "bdab7e36f1e79938d6eeb8d812681ea3aefc973aff4528efe306fca3eea6e257"
+  },
+  "resolved_dependency_edges": 3425011,
+  "revision": "27436e5b0fa1afe6b5635ac8f177af4a81b59fc2",
+  "scope": "main",
+  "seconds": 204.11,
+  "theorem_declarations": 32733,
+  "toolchain": "Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "toolchain_executable_sha256": "20bc808248e38cf072f84f4eb389f8f98e5925d703bcbfa400d9dd44f310c4db",
+  "trust_verifier_sha256": "1dc72276384ed55e4844a8a527b6ee0847a8c033c5572c74f6726c41ac899b1c",
+  "unresolved_references": 0,
+  "untrusted_axioms": [],
+  "validation": "independent per-body inventory recomputation and pinned Lean 4.24 standard axiom gate"
+}

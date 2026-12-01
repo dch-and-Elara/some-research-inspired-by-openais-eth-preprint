@@ -177,17 +177,29 @@ assumes no query oracle.
 
 In Lean~4.24.0 both endpoints depend only on
 \code{propext}, \code{Classical.choice}, and \code{Quot.sound}.
-The rates match the upper bounds stated in \cite{eth}; sharp refers
-to those rates, not to an optimality or lower-bound claim.
-The upstream scope note \cite{oaiscope} reports a checked
-arbitrary-density bound with a squared \(\log\log n\) factor at
-the cited revision.
+The rates match Appendix~D of \cite{eth}; here \emph{sharp} refers to
+those rates, not to optimality or a matching lower bound. The OpenAI scope
+note \cite{oaiscope} reports a checked arbitrary-density bound with a
+squared \(\log\log n\) factor at the cited revision.
 
-The companion model crosswalk transports the local result to a pinned
-primitive machine interface in Lean~4.24.0. Its separate field-level
-checks in Lean~4.34.1 do not replay the composed theorem in that
-toolchain or establish acceptance by the OpenAI comparator. The input
-remains the canonical encoding, not an arbitrary external format.
+\paragraph{Comparison with existing Lean results.}
+Anthropic's formalization \cite{anthropiceth} obtains both rates with
+one Mathlib Turing machine uniform over \(k\ge1\). Its main counting theorem
+assumes \(n\ge4\), at least two clauses with no repetitions, and that every
+declared variable occurs; it specifies time and an \(n+1\)-bit output,
+without a workspace bound in that statement. Our machine is chosen for
+each fixed \(k\ge2\), handles unused variables and small and degenerate
+formulas, and certifies polynomial visited-tape space along the exact
+counting run.
+
+The companion crosswalk transports this run to the pinned OpenAI
+primitive machine interface in Lean~4.24.0: a primitive step scans one
+bit or blank and moves one cell, writes one symbol, or halts. The proof
+charges for serialization, input setup and output writing on the
+same trace, and checks the two output tapes and SAT terminal state.
+Its separate field-level checks in Lean~4.34.1 do not replay the
+composed theorem in that toolchain or establish acceptance by the OpenAI
+comparator. The input is still canonical, not arbitrary external text.
 
 \paragraph{AI contribution disclosure.}
 Chuhang Ding set the research questions and direction and proposed
@@ -203,5 +215,11 @@ OpenAI. \emph{The Exponential Time Hypothesis is False}.
 \bibitem{oaiscope}
 OpenAI. \href{https://github.com/openai/math/blob/7ef5c0cc5ca4b0e072b7a050fca09ab24bc6fa3a/lean/docs/378.md}{Lean scope note for \emph{The Exponential Time Hypothesis is False}}.
 \code{openai/math}, revision \code{7ef5c0cc5ca4}.
+
+\bibitem{anthropiceth}
+Claude (Anthropic). \emph{A \(2^{o(n)}\) Time Algorithm for 3-SAT}.
+Lean formalization, revision \code{16a5ce41304f}.
+See the \href{https://github.com/anthropics/formal-math/blob/16a5ce41304fcdaea4e0be7c132e1c361dc26da5/eth/MainResults.lean#L146-L180}{theorem statement}
+and its \href{https://github.com/anthropics/formal-math/blob/16a5ce41304fcdaea4e0be7c132e1c361dc26da5/eth/Solution.lean#L43-L44}{proof}.
 \end{thebibliography}
 \end{document}

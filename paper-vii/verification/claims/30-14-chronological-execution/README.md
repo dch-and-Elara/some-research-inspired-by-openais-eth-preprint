@@ -13,9 +13,9 @@ The proof does not assert that the old direct-enumeration implementation has the
 
 ## Build and audit
 
-From paper-vii/formal, with the pinned Lean 4.24.0 and Mathlib configuration:
+From `paper-vii/formal`, with the [pinned Lean 4.24.0 and Mathlib configuration](../../../formal/REPLAY.md), build both local targets before invoking the audit:
 
-    lake build +HistogramPacketEndpoint
+    lake build +HistogramPacketEndpoint +CanonicalPacketFullClock
     lake env lean -DwarningAsError=true ../verification/claims/30-14-chronological-execution/FocusedAudit.lean
 
-The 15 modules in the receipt were strictly recompiled against the frozen dependencies. The included audit covers all 193 owned declarations (123 theorems), with only propext, Classical.choice, and Quot.sound. This is a targeted replay, not a second clean rebuild of the entire paper.
+`HistogramPacketEndpoint` brings in the count and full-word theorems. The audit also imports `CanonicalPacketFullClock`, which is not in that target's import closure. The [targeted replay receipt](REPLAY_STATUS.json) records the 15 modules recompiled against the frozen dependencies. The [included audit](FocusedAudit.lean) covers all 193 declarations owned by those 15 modules (123 theorems), with only `propext`, `Classical.choice`, and `Quot.sound`. This is not a second clean rebuild of the entire paper.

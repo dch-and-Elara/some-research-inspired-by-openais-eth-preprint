@@ -1,0 +1,76 @@
+{
+  "auditor_sha256": {
+    "StoredAudit.lean": "e1b42c3e4a79a2b446a792cac63c6d356f20ff1148a7d61e74fdb1919283765e",
+    "stored_audit.py": "58fb08f4077c5f9a6d82682bf5b76c3491f3ca7bb336b275632fdf9889d901e2"
+  },
+  "axiom_upper_bound_module_and_name": [
+    [
+      "Init.Core",
+      "Quot.sound"
+    ],
+    [
+      "Init.Core",
+      "propext"
+    ],
+    [
+      "Init.Prelude",
+      "Classical.choice"
+    ]
+  ],
+  "declaration_kinds": {
+    "constructor": 495,
+    "definition": 14017,
+    "inductive": 431,
+    "recursor": 431,
+    "theorem": 16946
+  },
+  "declarations": 32320,
+  "direct_project_axioms": 0,
+  "input_replay_pins": {
+    "environment.json": "181398b523f5f14e6458bbb1173cbe1d2a40558ac30a177f818c3a9e72679a17",
+    "formal/manifest.json": "3bd51dcc7712a20136ca47281e444db134fa28192d263b722f03b53cca7effe2",
+    "logs/CanonicalFreshPhysicalTime.json": "e7baaa9851dfa64af89790dfd4d4844fb1d94b4a22b78009f5b7202b1eac952e",
+    "logs/Paper6R119LiteralSourceRun.json": "583d6de7899cffebe845e2806ba9ed0f3b7e09cf88311ff368e829ddfbc87a9f",
+    "plan.json": "02ced7321e73d133486cd44a0524183b2a35cb0ba2fe964c6afc6c123ba43b3b",
+    "summary.json": "c5e493db4967a95c67ca0b3396652b0d91cd0e65df0064dcc077c5878ec2c9f7",
+    "verification/formal-replay.json": "138042f006fcb4b0b90ca0422c2db1fb950a995e8a4116475a003c6de0d2a219",
+    "verified-parent-modules.json": "53e5767ce831d2f64b46ebbce8142715420af080b06d9e30bce30cec3ce6e6ff"
+  },
+  "method": "raw type, value, opaque proof, recursor reduction and constructor metadata, conservative per-original-import-closure union of same-named stored payloads; least fixed point on all reachable references",
+  "object_modules_with_dependencies": 6159,
+  "passed": false,
+  "project_modules": 1483,
+  "project_objects_recompiled": 0,
+  "reachable_declaration_occurrences": 67018,
+  "references_with_multiple_possible_payloads": 112,
+  "report_sha256": {
+    "declarations.tsv": "2d5099ced363c8ceb8a035bbdf2a4f87b251116c6fc7b263d09c41ead8c40313",
+    "extractor-stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "imports.tsv": "50f4ce87d73fb9ee07da121d68c439c5a269600fce644a5882bb8f72731c2417",
+    "modules.tsv": "fc84c4dbef979a45b2be6501f836343d41392a82a7ce03556c42aefa96d76f74",
+    "object-identities.tsv": "7393c581a8aa37fff91125c6a3ae57ddb3f58c91ce865956095e440ae86f0d86",
+    "root-modules.txt": "a4dd2f84acae59fbacba730d461f5e87d76924057f9c9ee1b77826db0c363ded"
+  },
+  "resolved_dependency_edges": 1944517,
+  "revision": "27436e5b0fa1afe6b5635ac8f177af4a81b59fc2",
+  "scope": "binary",
+  "seconds": 179.94,
+  "theorem_declarations": 16946,
+  "toolchain": "Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "toolchain_executable_sha256": "20bc808248e38cf072f84f4eb389f8f98e5925d703bcbfa400d9dd44f310c4db",
+  "unresolved_references": 0,
+  "untrusted_axioms": [
+    [
+      "Init.Core",
+      "Quot.sound"
+    ],
+    [
+      "Init.Core",
+      "propext"
+    ],
+    [
+      "Init.Prelude",
+      "Classical.choice"
+    ]
+  ]
+}

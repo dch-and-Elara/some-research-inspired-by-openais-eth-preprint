@@ -1,0 +1,58 @@
+{
+  "auditor_sha256": {
+    "StoredAudit.lean": "e1b42c3e4a79a2b446a792cac63c6d356f20ff1148a7d61e74fdb1919283765e",
+    "stored_audit_final.py": "69ba2335b97101356ee4b391a81eda9c38707690916d3923580e13fb7db4c063"
+  },
+  "axiom_upper_bound_module_and_name": [
+    [
+      "Init.Core",
+      "Quot.sound"
+    ],
+    [
+      "Init.Core",
+      "propext"
+    ],
+    [
+      "Init.Prelude",
+      "Classical.choice"
+    ]
+  ],
+  "declaration_kinds": {
+    "constructor": 3141,
+    "definition": 68541,
+    "inductive": 1960,
+    "opaque": 1,
+    "recursor": 1960,
+    "theorem": 113846
+  },
+  "declarations": 189449,
+  "direct_project_axioms": 0,
+  "input_replay_pins": {
+    "compile/compile.jsonl": "5c8926f7cedcbc0a9aec1a8896d920f89ab2c3422afefa2af4fe2a1ed0118b32",
+    "compile/manifest.json": "d24c6fd5cc199e1708502d61376778ca35fedc88321e004fc13c6b00e12670a8"
+  },
+  "method": "raw type, value, opaque proof, recursor reduction and constructor metadata, conservative per-original-import-closure union of same-named stored payloads; least fixed point on all reachable references",
+  "object_modules_with_dependencies": 13930,
+  "passed": true,
+  "project_modules": 8878,
+  "project_objects_recompiled": 0,
+  "reachable_declaration_occurrences": 264103,
+  "references_with_multiple_possible_payloads": 420,
+  "report_sha256": {
+    "declarations.tsv": "802fc5be64d20ab72ef098e0e1255b6899d862b9311d61347d7e39b30f76badc",
+    "extractor-stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "imports.tsv": "490a434c615bde25ea363296bed17e161f09d429704881b9b5c0ad7c70904539",
+    "modules.tsv": "1dba1af23e703dbeffa05cfab89182a17fb0aeda766a7b6ef0e887faad5f8770",
+    "object-identities.tsv": "97ff33445309fa8d33b9e79bbcb0a8482f57a94ba649160e1f273625372121b9",
+    "root-modules.txt": "bdcb805bc0578af48bc7a3706aafcf26bb817a57a1b11839cdd3c031920af8d7"
+  },
+  "resolved_dependency_edges": 8346256,
+  "revision": "27436e5b0fa1afe6b5635ac8f177af4a81b59fc2",
+  "scope": "paper7",
+  "seconds": 246.594,
+  "theorem_declarations": 113846,
+  "toolchain": "Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "toolchain_executable_sha256": "20bc808248e38cf072f84f4eb389f8f98e5925d703bcbfa400d9dd44f310c4db",
+  "unresolved_references": 0,
+  "untrusted_axioms": []
+}

@@ -15,8 +15,8 @@
 
 ## Native acquisition and same-layout statements
 
-- [Joint native acquisition](sources/main/P6JointActualPartitions.lean) and the [pool-to-receiver bridge](sources/main/P6JointPhysicalPool.lean) concern the same singleton receipt and its finite-precision projection, with supplied contraction plans and weights.
-- [Same-layout low erasure and high recovery](sources/main/P6JointWorld.lean) establishes both claims for the same legal four-clone layout under the stated precision and load hypotheses. It does not give a cheap acquisition algorithm for an arbitrary completed slot.
+- [Joint native acquisition](sources/main/P6JointActualPartitions.lean), `P6Joint.actual_singleton_eq_partitions`, and the [pool-to-receiver bridge](sources/main/P6JointPhysicalPool.lean), `P6Joint.physicalPool_same_10M_receipt`, concern the same singleton receipt and its finite-precision projection, with supplied contraction plans and weights. The [diagonal-page theorem](sources/main/P6ActualDiagonalSource.lean) concerns the tabulated factor support on that route under the stated guards.
+- [Same-layout low erasure and high recovery](sources/main/P6JointWorld.lean), `Paper6JointSeating.cubic_graph_same_certified_layout`, establishes both claims for the same legal four-clone layout under the stated precision and load hypotheses. It does not give a cheap acquisition algorithm for an arbitrary completed slot.
 
 ## Exact capacities and the J6 reduction
 
@@ -35,5 +35,15 @@ python3 -B replay.py replay main rebuilt-current --mathlib mathlib \
   --target J8R120GraphPack
 ```
 
-See the [independent replay record](evidence/current-main-replay.json). An independent current-module rebuild over verified prerequisite objects is not a cold rebuild of the historical R119 base.
+To replay the native acquisition and same-layout endpoints from the same source plan:
+
+```sh
+python3 -B replay.py replay main rebuilt-native --mathlib mathlib \
+  --target P6JointActualPartitions \
+  --target P6JointPhysicalPool \
+  --target P6ActualDiagonalSource \
+  --target P6JointWorld
+```
+
+The historical evidence is split across the [C1/J8 rebuilt modules and all-declaration audits](evidence/current-main-replay.json), [native acquisition replay](../supplements/joint-native-acquisition/audit/), and [same-layout replay](../supplements/same-layout-native-receipts/audit/replay.json). The latter two record strict module recompiles and the named checks for those routes. Each used previously verified prerequisites, not a new cold rebuild of the historical R119 base. The target commands above build the named import closures; neither is a whole-project all-declaration audit.
 

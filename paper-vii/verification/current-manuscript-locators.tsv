@@ -1,0 +1,236 @@
+claim_id	chapter_number	chapter_tex_label	containing_tex_label	published_heading_or_bold_label	audited_tex_start_line	audited_tex_end_line
+01:28:4	1	exact-terminal-division-on-independent-finite-boxes	theorem-n1-the-exact-finite-box-criterion	Theorem N1: the exact finite-box criterion	273	274
+01:69:4	1	exact-terminal-division-on-independent-finite-boxes	theorem-n2-the-attained-minimum-exponent	Theorem N2: the attained minimum exponent	316	317
+01:133:1	1	exact-terminal-division-on-independent-finite-boxes	finite-free-extension-outputs	Corollary (extension-coordinate optimum).	420	420
+01:181:4	1	exact-terminal-division-on-independent-finite-boxes	theorem-n4-the-attained-local-polynomial-normal-form	Theorem N4: the attained local-polynomial normal form	468	469
+01:296:1	1	exact-terminal-division-on-independent-finite-boxes	exact-depth-peak-and-cumulative-division-prices	Corollary (minimum active working width).	609	609
+01:304:1	1	exact-terminal-division-on-independent-finite-boxes	literal-digit-circuits-and-atomic-counting-pins	Corollary (literal digits).	635	635
+01:316:1	1	exact-terminal-division-on-independent-finite-boxes	literal-digit-circuits-and-atomic-counting-pins	Corollary (atomic counting).	699	699
+01:326:1	1	exact-terminal-division-on-independent-finite-boxes	control-sections-and-sharp-two-point-tests	Corollary (realized control prefixes).	750	750
+01:375:1	1	exact-terminal-division-on-independent-finite-boxes	control-sections-and-sharp-two-point-tests	Corollary (a prescribed sharp chain).	804	804
+01:406:4	1	exact-terminal-division-on-independent-finite-boxes	corollary-n5-a-literal-bit-has-two-different-exact-prices	Corollary N5: a literal bit has two different exact prices	837	838
+01:421:4	1	exact-terminal-division-on-independent-finite-boxes	theorem-n6-sparse-samples-and-the-full-observable-difference-module	Theorem N6: sparse samples and the full observable difference module	853	854
+01:479:4	1	exact-terminal-division-on-independent-finite-boxes	theorem-n7-exact-cyclic-difference-content	Theorem N7: exact cyclic difference content	999	1000
+01:549:4	1	exact-terminal-division-on-independent-finite-boxes	corollary-n8-the-exact-degree-of-a-canonical-section	Corollary N8: the exact degree of a canonical section	1101	1102
+01:582:4	1	exact-terminal-division-on-independent-finite-boxes	corollary-n9.-one-terminal-quotient-for-an-entire-shifted-word	Corollary N9. One terminal quotient for an entire shifted word	1134	1135
+01:619:4	1	exact-terminal-division-on-independent-finite-boxes	theorem-n10.-exact-schedules-on-a-listed-promise	Theorem N10. Exact schedules on a listed promise	1204	1205
+01:819:4	1	exact-terminal-division-on-independent-finite-boxes	theorem-n11.-degree-and-rank-for-arbitrary-finite-correlated-messages	Theorem N11. Degree and rank for arbitrary finite correlated messages	1782	1783
+01:853:4	1	exact-terminal-division-on-independent-finite-boxes	theorem-n12.-bounded-observations-creation-sections-and-guarded-phases	Theorem N12. Bounded observations, creation sections and guarded phases	1883	1885
+01:886:4	1	exact-terminal-division-on-independent-finite-boxes	theorem-n13.-exact-prices-of-the-actual-p5-creation-table	Theorem N13. Exact prices of the actual P5 creation table	1993	1994
+02:12:1	2	scalar-naturality-boolean-sections-and-universal-readout	natural-scalar-operations-and-their-precise-unit-domains	Theorem NS1 (the universal polynomial).	2181	2181
+02:40:1	2	scalar-naturality-boolean-sections-and-universal-readout	natural-scalar-operations-and-their-precise-unit-domains	Theorem NS2 (the universal localized operation).	2211	2211
+02:93:4	2	scalar-naturality-boolean-sections-and-universal-readout	theorem-s1-no-ring-homomorphic-section	Theorem S1: no ring-homomorphic section	2263	2264
+02:126:4	2	scalar-naturality-boolean-sections-and-universal-readout	theorem-s2-one-separated-product-with-a-complete-input-decoder	Theorem S2: one separated product with a complete input decoder	2298	2299
+03:9:4	3	signed-parameter-capacity-on-fixed-interfaces	theorem-a1-exact-finite-zero-pattern-bound	Theorem A1: exact finite zero-pattern bound	2376	2377
+03:42:4	3	signed-parameter-capacity-on-fixed-interfaces	theorem-a2-actual-fixed-topology-contractions	Theorem A2: actual fixed-topology contractions	2411	2412
+03:73:4	3	signed-parameter-capacity-on-fixed-interfaces	theorem-a3-finite-separation-with-a-constructed-boolean-circuit	Theorem A3: finite separation with a constructed Boolean circuit	2444	2445
+03:129:4	3	signed-parameter-capacity-on-fixed-interfaces	theorem-a4-stochastic-and-asymptotic-obstruction	Theorem A4: stochastic and asymptotic obstruction	2506	2507
+03:186:4	3	signed-parameter-capacity-on-fixed-interfaces	theorem-a5-quantitative-approach-to-error-one-half	Theorem A5: quantitative approach to error one half	2568	2569
+03:209:4	3	signed-parameter-capacity-on-fixed-interfaces	theorem-a6-one-family-for-all-hidden-constants	Theorem A6: one family for all hidden constants	2588	2589
+04:15:4	4	adaptive-local-access-and-the-exact-block-envelope	theorem-q1-the-zero-run-adversary	Theorem Q1: the zero-run adversary	2646	2647
+04:37:4	4	adaptive-local-access-and-the-exact-block-envelope	theorem-q2-a-finite-seed-randomized-bound	Theorem Q2: a finite-seed randomized bound	2670	2671
+04:60:4	4	adaptive-local-access-and-the-exact-block-envelope	theorem-q3-exact-optimal-block-cost	Theorem Q3: exact optimal block cost	2694	2695
+04:89:4	4	adaptive-local-access-and-the-exact-block-envelope	corollary-q4-recursive-blocking-is-idempotent	Corollary Q4: recursive blocking is idempotent	2726	2727
+04:143:1	4	adaptive-local-access-and-the-exact-block-envelope	signed-low-digits-and-the-valuation-knapsack-gb5	Theorem GB5a.	2780	2780
+04:192:1	4	adaptive-local-access-and-the-exact-block-envelope	the-single-actual-zero-table-execution	Theorem GB5b.	2829	2829
+04:223:1	4	adaptive-local-access-and-the-exact-block-envelope	the-attained-single-bit-and-whole-word-prices	Theorem GB5c.	2864	2864
+05:28:4	5	exact-capacity-of-finite-word-interfaces	theorem-c1-whole-word-equality	Theorem C1: whole-word equality	2948	2949
+05:89:4	5	exact-capacity-of-finite-word-interfaces	theorem-c2-triangular-interfaces-and-individual-diagonal-charges	Theorem C2: triangular interfaces and individual diagonal charges	3015	3016
+05:121:4	5	exact-capacity-of-finite-word-interfaces	theorem-c3-exact-capacity-of-a-specified-linear-readout	Theorem C3: exact capacity of a specified linear readout	3050	3051
+05:169:4	5	exact-capacity-of-finite-word-interfaces	corollary-c4-minimum-dense-word-length	Corollary C4: minimum dense word length	3106	3107
+06:8:4	6	shared-circuits-numerical-weights-and-boolean-simulation	theorem-b1-a-common-arithmetic-dag-commutes-with-base-change	Theorem B1: a common arithmetic DAG commutes with base change	3136	3137
+06:44:4	6	shared-circuits-numerical-weights-and-boolean-simulation	theorem-b2-boolean-nand-circuits-have-a-direct-ring-implementation	Theorem B2: Boolean NAND circuits have a direct ring implementation	3177	3178
+06:65:4	6	shared-circuits-numerical-weights-and-boolean-simulation	theorem-b3-a-parsimonious-three-literal-encoding	Theorem B3: a parsimonious three-literal encoding	3201	3202
+06:93:4	6	shared-circuits-numerical-weights-and-boolean-simulation	theorem-b3a-three-occurrences-with-exact-counting	Theorem B3a: three occurrences with exact counting	3233	3234
+06:130:4	6	shared-circuits-numerical-weights-and-boolean-simulation	theorem-b4-exact-value-reduction-for-all-nonnegative-literal-weights	Theorem B4: exact-value reduction for all nonnegative literal weights	3273	3274
+06:247:4	6	shared-circuits-numerical-weights-and-boolean-simulation	theorem-b5-general-small-scope-factors-already-express-boolean-circuits	Theorem B5: general small-scope factors already express Boolean circuits	3395	3396
+06:306:4	6	shared-circuits-numerical-weights-and-boolean-simulation	theorem-b6-arbitrary-paid-native-primitives-and-a-uniform-boolean-simulation	Theorem B6: arbitrary paid native primitives and a uniform Boolean simulation	3572	3574
+06:357:4	6	shared-circuits-numerical-weights-and-boolean-simulation	theorem-b7-shared-compilation-for-any-composable-truth-encoding	Theorem B7: shared compilation for any composable truth encoding	3627	3628
+06:453:4	6	shared-circuits-numerical-weights-and-boolean-simulation	theorem-b8-the-atomic-input-decoding-criterion	Theorem B8: the atomic-input decoding criterion	3728	3729
+06:517:4	6	shared-circuits-numerical-weights-and-boolean-simulation	theorem-b9-preserving-a-normal-form-compilation-problem	Theorem B9: preserving a normal-form compilation problem	3791	3792
+06:545:4	6	shared-circuits-numerical-weights-and-boolean-simulation	theorem-b10.-legality-and-one-bit-schedule-membership-on-a-boolean-box	Theorem B10. Legality and one-bit schedule membership on a Boolean box	3820	3822
+07:19:1	7	realized-traces-finite-precision-and-descent	exact-rational-traces	Theorem T1 (actual denominator clearing).	3931	3931
+07:47:1	7	realized-traces-finite-precision-and-descent	exact-rational-traces	Theorem T2 (selection on a determining domain).	3959	3959
+07:64:1	7	realized-traces-finite-precision-and-descent	exact-rational-traces	Theorem T3 (finite Cartesian grids).	3977	3977
+07:98:1	7	realized-traces-finite-precision-and-descent	geometric-removal-of-division	Theorem T4 (the component identity).	4012	4012
+07:117:1	7	realized-traces-finite-precision-and-descent	geometric-removal-of-division	Theorem T4a (charged component and exact-output compilers).	4032	4032
+07:209:1	7	realized-traces-finite-precision-and-descent	multilinear-traces-with-poles	Theorem T5 (a common coefficient witness).	4130	4130
+07:276:1	7	realized-traces-finite-precision-and-descent	multiaffine-shadows-with-terms-of-different-degrees	Theorem T5a (low-degree multiaffine extraction).	4204	4204
+07:307:1	7	realized-traces-finite-precision-and-descent	descent-on-an-actual-tensor-tree	Theorem T6 (same-tree integral descent).	4279	4279
+07:346:1	7	realized-traces-finite-precision-and-descent	descent-on-an-actual-tensor-tree	Theorem T7 (charged descended circuit).	4348	4348
+07:442:1	7	realized-traces-finite-precision-and-descent	numerical-errors-on-the-actual-shared-trace	Theorem T8 (signed absolute precision).	4453	4453
+07:505:1	7	realized-traces-finite-precision-and-descent	a-finite-binary-implementation-of-the-shared-list	Theorem T9 (public binary division with actual word operations).	4528	4529
+07:557:1	7	realized-traces-finite-precision-and-descent	public-shifts-and-the-maximum-loss-on-a-dependency-path	Theorem T10 (public shifts).	4579	4579
+08:25:1	8	a-structural-certificate-for-symbolic-counting	a-label-on-each-actual-register	Theorem S1 (sound block coverage).	4705	4705
+08:83:1	8	a-structural-certificate-for-symbolic-counting	exact-scaled-ray-extraction	Theorem S2 (formal and infinite-ray certificates).	4766	4766
+08:100:1	8	a-structural-certificate-for-symbolic-counting	exact-scaled-ray-extraction	Theorem S3 (optimal finite scale count).	4783	4783
+08:133:1	8	a-structural-certificate-for-symbolic-counting	sharpness-with-a-charged-program	Theorem S4 (matching failure).	4818	4818
+08:161:1	8	a-structural-certificate-for-symbolic-counting	the-cost-of-extracting-the-certified-target	Theorem S5 (charged target circuit).	4849	4849
+09:22:1	9	native-words-and-boolean-computation	finite-words-and-legal-division	Theorem W1 (actual primitive bit circuits).	4910	4910
+09:76:1	9	native-words-and-boolean-computation	addressing-caching-and-control	Theorem W2 (actual lookup and execution).	4968	4968
+09:118:1	9	native-words-and-boolean-computation	compiling-boolean-circuits-back-to-native-words	Theorem W3 (shared reverse compiler and packed inputs).	5012	5012
+09:186:1	9	native-words-and-boolean-computation	uniformity-advice-and-exact-counting	Theorem W4 (word-circuit equivalence).	5088	5088
+10:24:1	10	exact-counting-through-quadratic-verification	one-quadratic-gap	Theorem Q1 (actual quadratic elimination).	5178	5178
+10:82:1	10	exact-counting-through-quadratic-verification	several-simultaneous-equations	Theorem Q2 (exact character-sum count).	5238	5238
+10:127:1	10	exact-counting-through-quadratic-verification	a-single-cubic-from-a-verifier	Theorem Q3.	5287	5287
+10:141:1	10	exact-counting-through-quadratic-verification	searching-for-a-common-quadratic-restriction	Theorem Q4.	5340	5340
+10:203:1	10	exact-counting-through-quadratic-verification	arbitrary-selected-gates-in-the-original-dag	Theorem Q5 (the original selected-cut counting theorem).	5579	5579
+10:222:1	10	exact-counting-through-quadratic-verification	choosing-only-nonlinear-gates-with-nonlinear-successors	Theorem Q6 (effective sufficient cut).	5640	5640
+10:304:1	10	exact-counting-through-quadratic-verification	fixed-width-circuit-descriptions-and-unused-primary-inputs	Theorem Q7 (C1 and the encoding conclusion of R6).	5946	5946
+10:345:1	10	exact-counting-through-quadratic-verification	original-pairs-in-a-physical-block-layout	Theorem Q8 (C3).	6110	6110
+10:355:1	10	exact-counting-through-quadratic-verification	exact-local-counts-at-all-ports	Theorem Q9 (C3a, the local entry).	6140	6140
+10:361:1	10	exact-counting-through-quadratic-verification	fixed-bilinear-channels-across-an-equality-cut	Theorem Q10 (C3b).	6171	6171
+10:431:1	10	exact-counting-through-quadratic-verification	short-descriptions-and-sparse-language-residue-questions	Theorem Q11 (C4a and C4b, encoding and decision).	6500	6500
+10:469:1	10	exact-counting-through-quadratic-verification	shared-advice-and-hidden-rows	Theorem Q12 (C6).	6776	6776
+10:481:1	10	exact-counting-through-quadratic-verification	length-recursion-and-the-hidden-language-oracle	Theorem Q13 (C6a and C6b, same-oracle construction).	6812	6812
+10:517:1	10	exact-counting-through-quadratic-verification	counting-circuits-and-diagonalizing-unary-languages	Theorem Q14 (C5, original table and simultaneous witness powers).	7011	7012
+11:17:1	11	recovering-formal-coefficients-from-finite-precision-executions	digit-boxes-and-exact-precision	Theorem F1 (dilated coefficient tests).	7224	7224
+11:41:1	11	recovering-formal-coefficients-from-finite-precision-executions	primitive-tests-and-common-digits	Lemma F2 (one numerical point).	7313	7313
+11:45:1	11	recovering-formal-coefficients-from-finite-precision-executions	primitive-tests-and-common-digits	Lemma F3 (common digit and normalization).	7333	7333
+11:63:1	11	recovering-formal-coefficients-from-finite-precision-executions	arbitrary-control-and-one-realized-formal-jet	Theorem F4 (bounded traces).	7390	7390
+11:87:1	11	recovering-formal-coefficients-from-finite-precision-executions	circuit-extraction-and-low-digit-control	Theorem F5 (shared unit-division traces).	7459	7459
+11:115:1	11	recovering-formal-coefficients-from-finite-precision-executions	fraction-field-shadows-with-unrestricted-poles	Theorem F6.	7573	7573
+11:135:1	11	recovering-formal-coefficients-from-finite-precision-executions	primitive-denominators-at-the-residue-origin	Theorem F7.	7656	7656
+11:216:1	11	recovering-formal-coefficients-from-finite-precision-executions	the-dense-product-promise-and-the-independent-edge-tensor	Theorem F10 (first visible precision and slot extraction).	7870	7870
+11:329:1	11	recovering-formal-coefficients-from-finite-precision-executions	native-root-probes-on-binary-port-product-tables	Theorem F11 (creation-time entries and retained root jets).	7986	7987
+11:378:1	11	recovering-formal-coefficients-from-finite-precision-executions	native-root-probes-on-binary-port-product-tables	Corollary F12 (sharp binary density guard).	8117	8117
+11:384:1	11	recovering-formal-coefficients-from-finite-precision-executions	a-specified-child-at-its-printed-address	Theorem F13 (finite crossing modes and acquisition of a specified child).	8143	8144
+11:404:1	11	recovering-formal-coefficients-from-finite-precision-executions	sparse-slot-boxes-at-the-exact-precision	Theorem F14.	8263	8263
+11:430:1	11	recovering-formal-coefficients-from-finite-precision-executions	scalar-changes-for-a-rational-program	Proposition F15.	8386	8386
+12:15:1	12	boolean-normal-forms-and-the-cost-of-decomposability	the-graph-predicate-as-an-ordinary-counting-output	Theorem B1 (ordinary count and central circuit).	8467	8467
+12:25:1	12	boolean-normal-forms-and-the-cost-of-decomposability	existential-projection-on-a-shared-dnnf	Lemma B2 (grafting).	8505	8505
+12:29:1	12	boolean-normal-forms-and-the-cost-of-decomposability	existential-projection-on-a-shared-dnnf	Theorem B3 (forgetting witnesses).	8519	8519
+12:41:1	12	boolean-normal-forms-and-the-cost-of-decomposability	balanced-rectangles-without-smoothing	Theorem B4 (balanced cover).	8572	8572
+12:53:1	12	boolean-normal-forms-and-the-cost-of-decomposability	a-single-distribution-for-all-the-cuts	Lemma B5 (forced vertices and disjoint neighborhoods).	8616	8616
+12:61:1	12	boolean-normal-forms-and-the-cost-of-decomposability	a-single-distribution-for-all-the-cuts	Lemma B6 (seed mass).	8643	8643
+12:72:1	12	boolean-normal-forms-and-the-cost-of-decomposability	a-single-distribution-for-all-the-cuts	Theorem B7 (finite gate lower bound).	8666	8666
+12:86:1	12	boolean-normal-forms-and-the-cost-of-decomposability	bounded-degree-graph-existence-from-finite-permutations	Theorem B8 (balanced expansion).	8691	8691
+12:122:1	12	boolean-normal-forms-and-the-cost-of-decomposability	one-family-against-all-polynomial-normalizations	Theorem B9 (unconditional separation on the true ordinary output).	8765	8766
+12:141:1	12	boolean-normal-forms-and-the-cost-of-decomposability	compilation-on-a-supplied-nice-decomposition	Theorem B10 (five gate positions per bag state).	8841	8841
+12:183:1	12	boolean-normal-forms-and-the-cost-of-decomposability	starting-with-the-ordinary-primal-decomposition	Theorem B11 (ordinary decomposition and original CNF).	8967	8967
+12:207:1	12	boolean-normal-forms-and-the-cost-of-decomposability	verification-of-a-physical-memory-trace	Theorem B12 (near-linear memory verification).	9080	9080
+12:217:1	12	boolean-normal-forms-and-the-cost-of-decomposability	verification-of-a-physical-memory-trace	Theorem B13 (unique full processor witness).	9135	9135
+12:225:1	12	boolean-normal-forms-and-the-cost-of-decomposability	verification-of-a-physical-memory-trace	Theorem B13a (forward generation of the full sorted-memory witness).	9178	9179
+12:229:1	12	boolean-normal-forms-and-the-cost-of-decomposability	verification-of-a-physical-memory-trace	Theorem B13b (uniform immutable gate tables for bounded row templates).	9205	9206
+12:231:1	12	boolean-normal-forms-and-the-cost-of-decomposability	verification-of-a-physical-memory-trace	Theorem B13c (one length-uniform generator for an ordinary bit machine).	9229	9230
+12:233:1	12	boolean-normal-forms-and-the-cost-of-decomposability	verification-of-a-physical-memory-trace	Theorem B13d (the original sorting schedule from its clock).	9254	9254
+12:237:1	12	boolean-normal-forms-and-the-cost-of-decomposability	verification-of-a-physical-memory-trace	Theorem B13e (the original comparison gates and their numbered witnesses).	9287	9288
+12:241:1	12	boolean-normal-forms-and-the-cost-of-decomposability	verification-of-a-physical-memory-trace	Theorem B13f (physical execution of the original sorting network).	9316	9317
+12:243:1	12	boolean-normal-forms-and-the-cost-of-decomposability	verification-of-a-physical-memory-trace	Theorem B13g (execution of the original processor from its register bits).	9337	9338
+12:245:1	12	boolean-normal-forms-and-the-cost-of-decomposability	verification-of-a-physical-memory-trace	Theorem B13h (uniform generation of the entire original memory witness).	9360	9361
+12:251:1	12	boolean-normal-forms-and-the-cost-of-decomposability	bit-gates-for-placing-clauses-and-preparing-the-original-bags	Theorem B14 (all original-bag truth tables).	9398	9398
+12:259:1	12	boolean-normal-forms-and-the-cost-of-decomposability	bit-generation-and-serialization-of-every-normalized-gate	Theorem B15 (the normalized record compiler).	9437	9437
+12:273:1	12	boolean-normal-forms-and-the-cost-of-decomposability	reading-the-input-file-and-constructing-compact-coordinates	Theorem B16 (source decoding and canonical name banks).	9498	9498
+12:279:1	12	boolean-normal-forms-and-the-cost-of-decomposability	reading-the-input-file-and-constructing-compact-coordinates	Corollary B17 (raw original-bag tables).	9529	9529
+12:283:1	12	boolean-normal-forms-and-the-cost-of-decomposability	reading-the-input-file-and-constructing-compact-coordinates	Proposition B18 (fixed-length ordinary bridges).	9545	9545
+12:285:1	12	boolean-normal-forms-and-the-cost-of-decomposability	reading-the-input-file-and-constructing-compact-coordinates	Theorem B19 (from raw bag and literal bits to the output file).	9563	9563
+12:291:1	12	boolean-normal-forms-and-the-cost-of-decomposability	reading-the-input-file-and-constructing-compact-coordinates	Corollary B20 (the original file and its two projections).	9594	9594
+12:293:1	12	boolean-normal-forms-and-the-cost-of-decomposability	reading-the-input-file-and-constructing-compact-coordinates	Theorem B21 (ordinary fixed multitape machines).	9616	9616
+12:297:1	12	boolean-normal-forms-and-the-cost-of-decomposability	reading-the-input-file-and-constructing-compact-coordinates	Theorem B22 (uniform rectangular constraints and a concrete witness).	9644	9645
+12:301:1	12	boolean-normal-forms-and-the-cost-of-decomposability	reading-the-input-file-and-constructing-compact-coordinates	Proposition B23 (a fixed three-tape Boolean record interpreter).	9682	9683
+12:306:1	12	boolean-normal-forms-and-the-cost-of-decomposability	physical-circuit-execution-on-the-original-file	Theorem B24 (addressed circuits and word programs).	9704	9704
+12:308:1	12	boolean-normal-forms-and-the-cost-of-decomposability	physical-circuit-execution-on-the-original-file	Theorem B25 (the original-file projection on a fixed three-tape machine).	9725	9726
+12:326:1	12	boolean-normal-forms-and-the-cost-of-decomposability	physical-circuit-execution-on-the-original-file	Corollary B26 (printing and reusing the instruction tape).	9770	9770
+12:329:1	12	boolean-normal-forms-and-the-cost-of-decomposability	physical-circuit-execution-on-the-original-file	Theorem B27 (uniform child routing from the erased tree).	9792	9792
+12:331:1	12	boolean-normal-forms-and-the-cost-of-decomposability	physical-circuit-execution-on-the-original-file	Theorem B28 (the original source-port directory).	9812	9812
+12:337:1	12	boolean-normal-forms-and-the-cost-of-decomposability	physical-circuit-execution-on-the-original-file	Theorem B29 (comparison of two original name fields).	9836	9836
+12:341:1	12	boolean-normal-forms-and-the-cost-of-decomposability	physical-circuit-execution-on-the-original-file	Theorem B30 (one ordinary machine for the full record and projection phases).	9865	9866
+12:343:1	12	boolean-normal-forms-and-the-cost-of-decomposability	physical-circuit-execution-on-the-original-file	Theorem B31 (the complete sparse sorting cell).	9884	9884
+12:345:1	12	boolean-normal-forms-and-the-cost-of-decomposability	physical-circuit-execution-on-the-original-file	Theorem B32 (a canonical bag listing from the original file).	9904	9904
+12:347:1	12	boolean-normal-forms-and-the-cost-of-decomposability	physical-circuit-execution-on-the-original-file	Theorem B33 (all bag listings from one bare geometry file).	9933	9933
+12:349:1	12	boolean-normal-forms-and-the-cost-of-decomposability	physical-circuit-execution-on-the-original-file	Theorem B34 (all bag listings from the original bit file).	9958	9958
+12:351:1	12	boolean-normal-forms-and-the-cost-of-decomposability	physical-circuit-execution-on-the-original-file	Theorem B35 (an original literal in an original bag).	9983	9983
+12:358:1	12	boolean-normal-forms-and-the-cost-of-decomposability	physical-circuit-execution-on-the-original-file	Theorem B36 (clause ownership and the local assignment).	10008	10008
+12:361:1	12	boolean-normal-forms-and-the-cost-of-decomposability	physical-circuit-execution-on-the-original-file	Theorem B37 (original local truth tables).	10033	10033
+12:365:1	12	boolean-normal-forms-and-the-cost-of-decomposability	physical-circuit-execution-on-the-original-file	Theorem B38 (one original file determines the local truth table).	10060	10061
+12:369:1	12	boolean-normal-forms-and-the-cost-of-decomposability	physical-circuit-execution-on-the-original-file	Theorem B39a (original structural events and normalized bag operands).	10090	10091
+12:373:1	12	boolean-normal-forms-and-the-cost-of-decomposability	physical-circuit-execution-on-the-original-file	Theorem B39b (the original file computes all normalized bag operands).	10122	10123
+12:377:1	12	boolean-normal-forms-and-the-cost-of-decomposability	physical-circuit-execution-on-the-original-file	Theorem B39c (physically addressed normalized row descriptors).	10151	10151
+12:381:1	12	boolean-normal-forms-and-the-cost-of-decomposability	physical-circuit-execution-on-the-original-file	Theorem B39d (one shared tape for the original and normalized rows).	10181	10182
+12:387:1	12	boolean-normal-forms-and-the-cost-of-decomposability	physical-circuit-execution-on-the-original-file	Theorem B39e (normalized coordinates from the shared original file).	10225	10226
+12:391:1	12	boolean-normal-forms-and-the-cost-of-decomposability	physical-circuit-execution-on-the-original-file	Theorem B39f (each bit of the original normalized plan).	10253	10253
+12:395:1	12	boolean-normal-forms-and-the-cost-of-decomposability	physical-circuit-execution-on-the-original-file	Theorem B39g (all normalized records from the original file).	10275	10275
+12:399:1	12	boolean-normal-forms-and-the-cost-of-decomposability	physical-circuit-execution-on-the-original-file	Theorem B39h (the complete gate bus from the original file).	10302	10302
+12:403:1	12	boolean-normal-forms-and-the-cost-of-decomposability	physical-circuit-execution-on-the-original-file	Theorem B39i (the original CNF and its live gate marks).	10327	10327
+12:407:1	12	boolean-normal-forms-and-the-cost-of-decomposability	physical-circuit-execution-on-the-original-file	Theorem B39j (one ordinary compiler from the original projection file).	10353	10354
+12:415:1	12	boolean-normal-forms-and-the-cost-of-decomposability	an-explicit-modular-family-with-an-internally-proved-gap	Theorem B40 (finite modular spectral inequality).	10402	10402
+12:427:1	12	boolean-normal-forms-and-the-cost-of-decomposability	an-explicit-modular-family-with-an-internally-proved-gap	Theorem B41 (actual simple graph and every balanced cut).	10451	10451
+12:434:1	12	boolean-normal-forms-and-the-cost-of-decomposability	an-explicit-modular-family-with-an-internally-proved-gap	Theorem B42 (the printed ordinary formula and its central program).	10471	10472
+12:441:1	12	boolean-normal-forms-and-the-cost-of-decomposability	an-explicit-modular-family-with-an-internally-proved-gap	Theorem B43 (explicit-family separation and induced matchings).	10486	10486
+12:454:1	12	boolean-normal-forms-and-the-cost-of-decomposability	the-original-four-maps-and-their-generated-file	Theorem B44 (the four-map graph and the same ordinary count).	10517	10517
+12:472:1	12	boolean-normal-forms-and-the-cost-of-decomposability	the-original-four-maps-and-their-generated-file	Theorem B45 (one ordinary generator from binary input).	10581	10581
+12:481:1	12	boolean-normal-forms-and-the-cost-of-decomposability	the-original-four-maps-and-their-generated-file	Theorem B46 (decoding the same file).	10617	10617
+12:484:1	12	boolean-normal-forms-and-the-cost-of-decomposability	the-original-four-maps-and-their-generated-file	Theorem B47 (uniform generation of the full central circuit).	10629	10629
+12:490:1	12	boolean-normal-forms-and-the-cost-of-decomposability	the-original-four-maps-and-their-generated-file	Theorem B48 (compact edge and central circuit files from the original binary modulus).	10669	10670
+12:494:1	12	boolean-normal-forms-and-the-cost-of-decomposability	the-original-four-maps-and-their-generated-file	Theorem B49 (the original signed CNF on its physical input).	10701	10701
+12:498:1	12	boolean-normal-forms-and-the-cost-of-decomposability	the-original-four-maps-and-their-generated-file	Theorem B50 (the marked and reflected observations on one signed host).	10738	10739
+12:502:1	12	boolean-normal-forms-and-the-cost-of-decomposability	the-original-four-maps-and-their-generated-file	Theorem B51 (recovering each public reservation from the bare clause file).	10778	10779
+12:506:1	12	boolean-normal-forms-and-the-cost-of-decomposability	the-original-four-maps-and-their-generated-file	Theorem B52 (both vacancy tables on the original signed file).	10810	10810
+12:510:1	12	boolean-normal-forms-and-the-cost-of-decomposability	the-original-four-maps-and-their-generated-file	Theorem B53 (the common signed component number and its two observations).	10844	10845
+12:515:1	12	boolean-normal-forms-and-the-cost-of-decomposability	the-original-four-maps-and-their-generated-file	Theorem B54 (complete physical table of the exposing layout).	10882	10882
+12:519:1	12	boolean-normal-forms-and-the-cost-of-decomposability	the-original-four-maps-and-their-generated-file	Theorem B55 (the complete shared signed host from the original private word).	10919	10920
+13:9:1	13	what-independent-tests-see-at-finite-precision	independent-boundary-tests	Theorem G1.	11179	11179
+13:53:1	13	what-independent-tests-see-at-finite-precision	the-precision-profile-and-a-cut-through-a-network	Theorem G2.	11289	11289
+13:87:1	13	what-independent-tests-see-at-finite-precision	a-canonical-representative-that-changes-inner-rank-in-one-bit	Theorem P5.	11382	11382
+14:36:1	14	a-realized-tree-for-the-grid-and-the-cost-of-covering-a-plane	adaptive-fraction-field-trees	Theorem A3.	11647	11647
+14:72:1	14	a-realized-tree-for-the-grid-and-the-cost-of-covering-a-plane	exact-trace-count-on-a-two-coordinate-slot	Theorem.	11713	11713
+15:76:4	15	lifting-a-shared-numerical-computation-with-overlapping-input-supports	theorem-l1-a-charged-compiler-for-arbitrary-feature-transitions	Theorem L1: a charged compiler for arbitrary feature transitions	11833	11834
+15:191:4	15	lifting-a-shared-numerical-computation-with-overlapping-input-supports	theorem-l2-quadratic-feature-cost-for-actual-finite-state-gates	Theorem L2: quadratic feature cost for actual finite-state gates	11961	11962
+15:273:1	15	lifting-a-shared-numerical-computation-with-overlapping-input-supports	different-feature-axes-and-finite-transition-verification	Corollary (heterogeneous observables).	12049	12049
+16:17:1	16	marked-reconstruction-through-the-source-measurement-algorithm	data-and-the-recovered-value	Theorem 16.1 (marked reconstruction).	12331	12331
+16:106:1	16	marked-reconstruction-through-the-source-measurement-algorithm	the-observable-computed-by-the-printed-sparse-factors	Theorem 16.2 (printed integer observable).	12563	12563
+17:13:1	17	digit-ranks-and-communication-for-independently-pinned-counts	the-rank-of-an-observed-bit	Theorem G3.	13848	13848
+17:46:1	17	digit-ranks-and-communication-for-independently-pinned-counts	deterministic-one-way-communication	One-way part of Theorem G4.	13941	13941
+18:24:1	18	a-tight-interface-separation-and-local-weighted-tables	effective-precision-in-a-shared-word-program	Corollary (effective-precision compiler).	14340	14340
+18:96:1	18	a-tight-interface-separation-and-local-weighted-tables	ordered-comparison-exponential-boundary-dimension	Theorem L3 (exact fixed-split dimension).	14412	14412
+18:139:1	18	a-tight-interface-separation-and-local-weighted-tables	the-same-predicate-has-a-linear-weighted-circuit	Theorem L4 (actual interleaved compiler).	14459	14459
+18:191:1	18	a-tight-interface-separation-and-local-weighted-tables	local-table-construction-with-shared-marking-products	Theorem L5 (charged local table).	14516	14516
+18:262:1	18	a-tight-interface-separation-and-local-weighted-tables	adaptive-calls-on-the-original-input-scale	Theorem L6 (actual call composition).	14595	14595
+18:311:1	18	a-tight-interface-separation-and-local-weighted-tables	polynomial-changes-of-the-input-length	Theorem L7 (exact stability of a fixed exponent).	14641	14641
+18:348:1	18	a-tight-interface-separation-and-local-weighted-tables	recursive-evaluation-and-the-cost-of-its-actual-descendants	Theorem L8 (path budget).	14686	14686
+18:380:1	18	a-tight-interface-separation-and-local-weighted-tables	transferring-logarithmic-savings-without-changing-the-length-parameter	Theorem L9 (the three displayed budgets).	14715	14715
+18:434:1	18	a-tight-interface-separation-and-local-weighted-tables	ordinary-verifiers-original-witnesses-and-the-width-three-reduction	Theorem L10 (fixed verifier, original-length bound).	14759	14759
+18:494:1	18	a-tight-interface-separation-and-local-weighted-tables	compiler-budgets-on-a-fixed-ordinary-machine	Theorem L11 (conditional compiler transfer).	14818	14818
+18:565:1	18	a-tight-interface-separation-and-local-weighted-tables	physical-subroutine-entry-return-and-parameter-loading	Theorem L12 (two actual finite controllers).	14877	14877
+18:571:1	18	a-tight-interface-separation-and-local-weighted-tables	physical-subroutine-entry-return-and-parameter-loading	Proposition L13 (a charged binary-to-counter loader).	14919	14919
+20:81:1	20	regular-rational-marking-ports	constructing-the-reciprocal-and-all-taylor-coefficients	Theorem RP1 (regular Taylor compiler).	15355	15355
+20:123:1	20	regular-rational-marking-ports	a-finite-first-order-test	Theorem RP2 (finite certificate and shared checking cost).	15398	15398
+20:182:1	20	regular-rational-marking-ports	the-initial-form-and-a-fully-shared-lifting-theorem	Theorem RP3 (costed shared regular-port lifting).	15465	15465
+21:36:1	21	exact-graph-polynomials-as-bounded-occurrence-cnf-counts	selections-permutations-and-perfect-matchings	Lemma H1 (the selection bijection).	15592	15592
+21:76:1	21	exact-graph-polynomials-as-bounded-occurrence-cnf-counts	nonwrapping-clocks-have-a-unique-extension	Theorem H2 (clock characterization and uniqueness).	15635	15635
+21:176:1	21	exact-graph-polynomials-as-bounded-occurrence-cnf-counts	truth-equivalence-clauses-copying-and-the-polynomial-identity	Theorem H3 (sparse exact Hamiltonian encoding).	15743	15743
+21:201:1	21	exact-graph-polynomials-as-bounded-occurrence-cnf-counts	truth-equivalence-clauses-copying-and-the-polynomial-identity	Theorem H4 (sparse exact permanent encoding).	15769	15769
+22:38:1	22	canonical-interpolants-of-an-easy-pinned-counting-family	a-deterministic-verifier-and-its-actual-pins	Theorem C1 (an actual easy pinned counter).	15932	15932
+22:131:1	22	canonical-interpolants-of-an-easy-pinned-counting-family	complementary-soft-pins-and-a-formal-degree-component	Theorem C2 (the canonical Boolean polynomial).	16023	16023
+22:198:1	22	canonical-interpolants-of-an-easy-pinned-counting-family	every-input-in-a-growing-finite-alphabet	Theorem C3 (the actual full-box count and interpolant).	16089	16089
+24:308:1	24	original-witness-queries-and-separable-parity-probes	certifying-a-violation-of-the-semantic-degree-bound	Theorem BQ18.	17677	17677
+24:318:1	24	original-witness-queries-and-separable-parity-probes	certifying-a-violation-of-the-semantic-degree-bound	Theorem BQ19 (the explicit hardness reduction).	17703	17703
+24:335:1	24	original-witness-queries-and-separable-parity-probes	total-sparse-recovery-and-a-fixed-sparsity-certificate	Theorem BQ20 (bounded sparse recovery).	17752	17752
+24:343:1	24	original-witness-queries-and-separable-parity-probes	total-sparse-recovery-and-a-fixed-sparsity-certificate	Theorem BQ21 (the complement certificate).	17776	17776
+25:240:1	25	exact-and-finite-precision-packet-recursions	the-marked-cnf-is-an-actual-input-of-the-frozen-recursion	Theorem 25.7 (marked frozen source).	20110	20110
+25:296:1	25	exact-and-finite-precision-packet-recursions	finite-word-execution-of-the-same-frozen-tree	Theorem 25.9 (finite frozen execution).	20225	20225
+26:11:1	26	constructive-boolean-and-finite-grid-normal-forms	the-boolean-quotient-over-an-arbitrary-commutative-ring	Theorem B1 (canonical representative and exact kernel).	24174	24174
+26:62:1	26	constructive-boolean-and-finite-grid-normal-forms	regular-finite-grids-and-adaptive-identification	Theorem B2 (regular-grid injectivity).	24223	24223
+26:97:1	26	constructive-boolean-and-finite-grid-normal-forms	regular-finite-grids-and-adaptive-identification	Theorem B3 (exact adaptive black-box requirement).	24256	24256
+26:117:1	26	constructive-boolean-and-finite-grid-normal-forms	a-charged-budget-for-exceptional-boolean-coordinates	Theorem B4 (partial Boolean compiler).	24279	24279
+26:162:1	26	constructive-boolean-and-finite-grid-normal-forms	supplied-factor-elimination-orders	Theorem B5 (Boolean elimination on a supplied factorization).	24322	24322
+26:206:1	26	constructive-boolean-and-finite-grid-normal-forms	shared-prefix-evaluation-and-the-actual-colored-table-cnf	Theorem B5a (direct factor circuit and uniquely weighted CNF).	24413	24413
+26:285:1	26	constructive-boolean-and-finite-grid-normal-forms	shared-prefix-evaluation-and-the-actual-colored-table-cnf	Theorem B6 (availability and numerical weights).	24490	24490
+27:31:1	27	canonical-representatives-and-the-hamiltonian-extraction-obstruction	joint-boolean-canonicalization	Theorem 27.1.	24574	24574
+27:61:1	27	canonical-representatives-and-the-hamiltonian-extraction-obstruction	a-shared-closed-walk-circuit	Theorem 27.2.	24606	24606
+27:113:1	27	canonical-representatives-and-the-hamiltonian-extraction-obstruction	the-degree-two-boolean-occurrence-construction	Theorem 27.3.	24657	24657
+27:159:1	27	canonical-representatives-and-the-hamiltonian-extraction-obstruction	a-dual-pair-for-an-arbitrary-separated-grid	Lemma 27.4.	24698	24698
+27:174:1	27	canonical-representatives-and-the-hamiltonian-extraction-obstruction	a-dual-pair-for-an-arbitrary-separated-grid	Theorem 27.5.	24714	24714
+27:219:1	27	canonical-representatives-and-the-hamiltonian-extraction-obstruction	exact-extraction-and-border-degeneration	Theorem 27.6.	24754	24754
+28:45:1	28	a-concrete-universal-verifier-and-its-independent-pair-polynomial	a-binary-description-with-checked-predecessor-indices	Theorem 28.1 (actual universal evaluator).	25239	25239
+28:125:1	28	a-concrete-universal-verifier-and-its-independent-pair-polynomial	the-formal-family-and-a-low-degree-witness	Theorem 28.2 (actual VNP membership).	25305	25305
+28:179:1	28	a-concrete-universal-verifier-and-its-independent-pair-polynomial	actual-pin-projections-and-easy-pinned-counts	Theorem 28.3 (universal projection).	25354	25354
+28:245:1	28	a-concrete-universal-verifier-and-its-independent-pair-polynomial	hamiltonian-projection-and-the-completeness-input	Theorem 28.4 (completeness and three equivalent conditions, with HC-C).	25418	25419
+29:49:1	29	rank-and-execution-at-a-balanced-cut	the-real-sign-rank-inequality	Theorem.	25802	25802
+30:7:1	30	marked-ordinary-clauses-and-layout-dependent-numerical-access	one-array-for-all-first-level-addresses	Theorem 30.1.	27011	27011
+30:43:1	30	marked-ordinary-clauses-and-layout-dependent-numerical-access	exact-numerical-routing-at-the-adjacent-mesh-nodes	Lemma 30.2.	27153	27153
+30:55:1	30	marked-ordinary-clauses-and-layout-dependent-numerical-access	a-routed-ordinary-core	Theorem 30.3.	27192	27192
+30:82:1	30	marked-ordinary-clauses-and-layout-dependent-numerical-access	a-routed-ordinary-core	Corollary 30.4.	27323	27323
+30:86:1	30	marked-ordinary-clauses-and-layout-dependent-numerical-access	a-routed-ordinary-core	Proposition 30.4a (the directed host).	27346	27346
+30:102:1	30	marked-ordinary-clauses-and-layout-dependent-numerical-access	value-acquisition-at-every-recursion-depth	Theorem 30.5.	27415	27415
+31:33:1	31	ordinary-clause-graphs-and-a-common-first-layer-precision-obstruction	vanishing-in-each-separately-available-child	Theorem.	29517	29517

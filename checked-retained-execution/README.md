@@ -7,7 +7,7 @@ Appendix O connects a guarded CNF instance to the original model count. The stop
 * [Reading edition (81-page PDF)](paper/Paper6_Reading.pdf) and [LaTeX source](paper/Paper6_Reading.tex). This edition retains Sections 1–16 and Appendices M–O; the historical Appendices A–L remain in the full manuscript.
 * [Full verification edition (106-page PDF)](paper/Paper6.pdf) and [LaTeX source](paper/Paper6.tex)
 * [Theorem index](THEOREMS.md) and [formal verification](VERIFICATION.md)
-* [Browse all Lean modules](formal/module-index/README.md) · [Replay instructions](formal/README.md) · [Download ZIP](formal/Paper6_R119_Lean.zip)
+* [Browse all Lean modules](formal/module-index/README.md) · [Replay instructions](formal/README.md) · [Historical R119 ZIP](formal/Paper6_R119_Lean.zip)
 * [Historical evidence cited in the paper](paper/EVIDENCE_CATALOG.md) and [release checksums](SHA256SUMS.txt)
 
 The manuscript records the use of AI in the research, proof development and review. It retains the authorship status of the supplied research manuscript.

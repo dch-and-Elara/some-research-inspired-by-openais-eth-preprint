@@ -124,9 +124,9 @@ These figures are taken from the audit record linked in each row. Some records c
 | 2 and 3 · Shared core and both paper-specific layers, 124 modules | 4,295 | 3,066 | Standard only | [Shared audit and layer breakdown](shared/reconstruction/verification/full-declaration-audit/README.md) |
 | 4 · Root separation, full 189-module inventory | 4,805 | 3,295 | Standard only | [Full audit](root-separation/verification/full-declaration-audit/README.md) |
 | 5 · Rank-budget barriers, current 674-module stored-declaration audit | 13,343 | 8,911 | Standard only | [Full audit](rank-budget-barriers/verification/full-declaration-audit/README.md) · [Build and audit receipt](rank-budget-barriers/verification/full-declaration-audit/receipt.json) |
-| 6 · Retained execution, historical R119 Main route, 3,136 modules | 61,873 | 32,494 | Standard only | [Route audits](checked-retained-execution/VERIFICATION.md#verification-of-r119) |
-| 6 · Retained execution, historical R119 Binary route, 1,483 modules | 32,264 | 16,890 | Standard only | [Route audits](checked-retained-execution/VERIFICATION.md#verification-of-r119) |
-| 7 · Exact computation, frozen 8,878-module baseline | 188,876 | 113,273 | Standard only | [Baseline receipt](paper-vii/verification/strict_audit_receipt.json) · [Current claim-level evidence](paper-vii/verification/claims/README.md) |
+| 6 · Retained execution, historical R119 Main route, 3,136 modules | 62,112 | 32,733 | Standard only | [Stored-body audit (Main)](checked-retained-execution/verification/stored-body-audit/main/receipt-final.json) |
+| 6 · Retained execution, historical R119 Binary route, 1,483 modules | 32,320 | 16,946 | Standard only | [Stored-body audit (Binary)](checked-retained-execution/verification/stored-body-audit/binary/receipt-final.json) |
+| 7 · Exact computation, frozen 8,878-module baseline | 189,449 | 113,846 | Standard only | [Stored-body baseline audit](paper-vii/verification/stored-body-audit/README.md) · [Current claim-level evidence](paper-vii/verification/claims/README.md) |
 | 8 · Sparse interpolation, 47 paper modules + 1 editorial module | 839 | 721 | Standard only | [Full audit](sparse-interpolation/verification/full-declaration-audit/README.md) |
 | 9 · Sharp ETH upper bounds, 4,063-module standalone replay | 91,516 | 55,099 | Standard only | [Full audit](eth-sharp-upper-bounds/rebuild/full-declaration-audit/README.md) |
 

@@ -5,7 +5,7 @@
 - [Paper (PDF)](Exact_Computation_at_Finite_Precision.pdf) · [LaTeX](Exact_Computation_at_Finite_Precision.tex)
 - [Lean project and all current proof modules](formal/) · [Dependency information](formal/REPLAY.md)
 - [Archived section-by-section verification](verification/claims/README.md)
-- [Claim-to-Lean map](verification/theorem-map.tsv) · [Verification scope](verification/SCOPE.md) · [Clean build and axiom evidence](verification/windows/final/strict_audit_receipt.json) · [File hashes](SHA256SUMS.txt)
+- [Claim-to-Lean map](verification/theorem-map.tsv) · [Current manuscript locators](verification/CURRENT_ENDPOINTS.md) · [Verification scope](verification/SCOPE.md) · [Clean build and axiom evidence](verification/windows/final/strict_audit_receipt.json) · [File hashes](SHA256SUMS.txt)
 
 The clean build of the frozen baseline recompiled 8,878 project modules from source. Its all-declaration audit covers 188,876 owned declaration rows, including 113,273 Lean theorem declarations, and reports only `propext`, `Classical.choice`, and `Quot.sound`. These counts are for that baseline. The integrated proof modules outside it are reported in the claim-specific replay records linked above. A successful build and axiom audit do not, by themselves, establish correspondence with every prose claim; see the map for individual status and the scope notes for external results.
 

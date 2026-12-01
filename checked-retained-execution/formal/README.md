@@ -6,11 +6,11 @@ The directories below contain the complete source bytes of both verified Lean va
 
 ## Current Main statements
 
-The [C1 and J8 theorem index](CURRENT_THEOREMS.md) links the current formal statements and their [independent replay record](evidence/current-main-replay.json). The 63 files registered in `current-main.json` are part of Main replay and export, including the joint-acquisition and same-layout results. The R119 plan and historical receipts are preserved.
+The [current theorem index](CURRENT_THEOREMS.md) links C1, J8, the joint-acquisition and same-layout results, and their separate replay records. The 63 files registered in `current-main.json` are included in Main replay and export from this checkout. The historical R119 plans and their receipts are preserved.
 
 ## Verify and reconstruct
 
-Run these commands from this directory with Python 3.11 or later. A stand-alone copy is also available in the [downloadable archive](Paper6_R119_Lean.zip). On Windows, `py -3 -B replay.py` is equivalent.
+Run these commands from this directory with Python 3.11 or later. The [stand-alone R119 archive](Paper6_R119_Lean.zip) contains the historical plans only. To verify or replay the 63 current Main modules, use this repository checkout. On Windows, `py -3 -B replay.py` is equivalent.
 
 ```sh
 python3 -B replay.py verify

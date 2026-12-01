@@ -102,7 +102,7 @@
   citecolor={Blue},
   urlcolor={Blue},
   pdfcreator={LaTeX via pandoc}}
-
+\newcommand{\PaperLeanSource}[2]{\href{https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/blob/27436e5b0fa1afe6b5635ac8f177af4a81b59fc2/paper-vii/formal/Paper7/#1}{#2}} % Pinned Lean source snapshot
 \title{Exact Computation at Finite Precision:}
 \usepackage{etoolbox}
 \makeatletter
@@ -8988,8 +8988,8 @@ the root of \(Q\). Route the clause to \(Q\). Induction ends at one bag
 containing its entire scope. Testing its signed literals there gives the
 original clause value under every complete assignment. The construction
 routes an empty clause to an original bag where it rejects every row.
-\href{../../formal/Paper7/DNNFOriginalPlacement.lean}{Constraint
-placement} · \href{../../formal/Paper7/DNNFOriginalCNF.lean}{CNF
+\PaperLeanSource{DNNFOriginalPlacement.lean}{Constraint
+placement} · \PaperLeanSource{DNNFOriginalCNF.lean}{CNF
 interpretation}
 
 At each attachment, forget each variable in the child bag outside the
@@ -9003,8 +9003,8 @@ Induction on these addresses identifies the accepted rows with the
 constraints assigned to the original subtree. Theorem B10 now gives the
 gate bound and full-relation semantics. Existential projection gives the
 first projected circuit.
-\href{../../formal/Paper7/DNNFOriginalNormalization.lean}{Normalization}
-· \href{../../formal/Paper7/DNNFOriginalCompiler.lean}{Postorder
+\PaperLeanSource{DNNFOriginalNormalization.lean}{Normalization}
+· \PaperLeanSource{DNNFOriginalCompiler.lean}{Postorder
 compiler}
 
 For deterministic projection, store one satisfiability bit for each
@@ -9020,8 +9020,8 @@ has a feasible global context. Keeping these live gates and forgetting
 witness literals gives the deterministic circuit under global witness
 uniqueness. The scans perform exactly \(g+g^2\) row updates. Each update
 inspects a bounded number of child flags.
-\href{../../formal/Paper7/DNNFOriginalLiveness.lean}{Flag semantics} ·
-\href{../../formal/Paper7/DNNFOriginalPruning.lean}{Pruned projection}
+\PaperLeanSource{DNNFOriginalLiveness.lean}{Flag semantics} ·
+\PaperLeanSource{DNNFOriginalPruning.lean}{Pruned projection}
 
 The preparation calculation counts the actual routed tests and the
 original bag rows. For \(q\) constraints, it performs at most \((t-1)q\)
@@ -9038,8 +9038,8 @@ is at most
 
 These counts measure scope tests, predicate evaluations, gate-table
 updates, and written bits.
-\href{../../formal/Paper7/DNNFOriginalWork.lean}{Preparation counts} ·
-\href{../../formal/Paper7/DNNFOriginalFile.lean}{Binary file and
+\PaperLeanSource{DNNFOriginalWork.lean}{Preparation counts} ·
+\PaperLeanSource{DNNFOriginalFile.lean}{Binary file and
 read-back}
 
 The source file stores one list of public coordinate names at each
@@ -9057,10 +9057,10 @@ most \(s\) further node visits. The generator materializes the directed
 acyclic graph before the subsequent live-context scans. Its binary
 decoder tests an index against the last stored position once at each
 level of row lookup.
-\href{../../formal/Paper7/DNNFOriginalCoordinates.lean}{Coordinate
+\PaperLeanSource{DNNFOriginalCoordinates.lean}{Coordinate
 enumeration} ·
-\href{../../formal/Paper7/DNNFOriginalIndex.lean}{Postorder addressing}
-· \href{../../formal/Paper7/DNNFOriginalGenerate.lean}{Gate generation}
+\PaperLeanSource{DNNFOriginalIndex.lean}{Postorder addressing}
+· \PaperLeanSource{DNNFOriginalGenerate.lean}{Gate generation}
 
 For each parsed valid source file, \path|OrdinarySource.run_projection|
 proves that the returned tape decodes to a DNNF deciding existential
@@ -9071,8 +9071,8 @@ gates. These statements apply to the executable file-to-file function.
 The present formal counts leave open a common bit-machine cost bound
 that combines all finite-set operations, row and child index arithmetic,
 decoding, and gate generation.
-\href{../../formal/Paper7/DNNFOriginalSourceFile.lean}{Source file} ·
-\href{../../formal/Paper7/DNNFOriginalRun.lean}{File-to-file semantics}
+\PaperLeanSource{DNNFOriginalSourceFile.lean}{Source file} ·
+\PaperLeanSource{DNNFOriginalRun.lean}{File-to-file semantics}
 
 \section{Verification of a physical memory
 trace}\label{verification-of-a-physical-memory-trace}
@@ -9095,9 +9095,9 @@ wiring attaches the slot number. Each inactive or padding row reads zero
 at a distinguished address outside the \(b\)-bit address space. These
 dummy reads preserve zero there for the entire execution. Each output
 bit of this encoding takes at most one gate.
-\href{../../formal/Paper7/WordMemoryInputCircuit.lean}{Input
+\PaperLeanSource{WordMemoryInputCircuit.lean}{Input
 construction and total size} ·
-\href{../../formal/Paper7/WordMemorySource.lean}{Padding and source
+\PaperLeanSource{WordMemorySource.lean}{Padding and source
 semantics}
 
 The network sorts the complete packed rows. In decreasing significance
@@ -9114,10 +9114,10 @@ every record with its multiplicity. A public reversal of the second half
 and a recursive merge give exactly \(Nk(k+1)/4\) comparisons. One shared
 unsigned comparison and the two banks of payload multiplexers cost at
 most \(14W+1\) gates per comparison.
-\href{../../formal/Paper7/WordMemoryBitonic.lean}{Bitonic sorting proof}
-· \href{../../formal/Paper7/WordMemoryPermutation.lean}{Permutation of
+\PaperLeanSource{WordMemoryBitonic.lean}{Bitonic sorting proof}
+· \PaperLeanSource{WordMemoryPermutation.lean}{Permutation of
 records} ·
-\href{../../formal/Paper7/WordMemorySortCircuit.lean}{Bit-level
+\PaperLeanSource{WordMemorySortCircuit.lean}{Bit-level
 comparator network}
 
 The checker compares each sorted read with its predecessor's word when
@@ -9127,9 +9127,9 @@ next read. Each address occurs in its original temporal order after
 sorting. Induction on the original log equates the per-address checks
 with chronological replay. The circuit evaluates the local checks and
 their conjunction in at most \(N(2b+3B+10)+1\) gates.
-\href{../../formal/Paper7/WordMemoryConsistency.lean}{Memory semantics}
-· \href{../../formal/Paper7/WordMemoryPacked.lean}{Packed order} ·
-\href{../../formal/Paper7/WordMemoryVerifier.lean}{Circuit for the full
+\PaperLeanSource{WordMemoryConsistency.lean}{Memory semantics}
+· \PaperLeanSource{WordMemoryPacked.lean}{Packed order} ·
+\PaperLeanSource{WordMemoryVerifier.lean}{Circuit for the full
 scan}
 
 \textbf{Theorem B13 (unique full processor witness).} Let a processor
@@ -9150,10 +9150,10 @@ verifier has exactly
 
 gates. Its CNF has at most \(4g+1+2s\) clauses. Initial data can be
 written through the same issued write slots and enter \(q\).
-\href{../../formal/Paper7/WordMemoryProcessor.lean}{Processor execution}
-· \href{../../formal/Paper7/WordMemoryProcessorStage.lean}{Physical
+\PaperLeanSource{WordMemoryProcessor.lean}{Processor execution}
+· \PaperLeanSource{WordMemoryProcessorStage.lean}{Physical
 issue and successor stage} ·
-\href{../../formal/Paper7/WordMemoryWitnessCircuit.lean}{Composite
+\PaperLeanSource{WordMemoryWitnessCircuit.lean}{Composite
 circuit}
 
 The issue circuit runs once per slot. For a read, the verifier posts the
@@ -9168,11 +9168,11 @@ declaration of an embedded AND-inverter graph. Wire permutations add no
 clauses. Binary truth tables require four clauses of width three. The
 circuit's acceptance pin has a unit clause and each final register gets
 a pair of output-equality clauses.
-\href{../../formal/Paper7/WordMemoryCNFGates.lean}{Gate equations} ·
-\href{../../formal/Paper7/WordMemoryCNFAIG.lean}{AND-inverter graphs} ·
-\href{../../formal/Paper7/WordMemoryCNFBlock.lean}{Shared circuit
+\PaperLeanSource{WordMemoryCNFGates.lean}{Gate equations} ·
+\PaperLeanSource{WordMemoryCNFAIG.lean}{AND-inverter graphs} ·
+\PaperLeanSource{WordMemoryCNFBlock.lean}{Shared circuit
 translation} ·
-\href{../../formal/Paper7/WordMemoryBoundedRelation.lean}{Complete
+\PaperLeanSource{WordMemoryBoundedRelation.lean}{Complete
 bounded-arity relation}
 
 \textbf{Theorem B13a (forward generation of the full sorted-memory
@@ -9194,12 +9194,12 @@ within \(6((G+O)(6A+3)+O(2A+1))+9\) transitions, where \(A=s+G+O\). The
 output on that same tape satisfies every clause and gives the unique
 extension of the original inputs. The time bound starts with the finite
 record description present.
-\href{../../formal/Paper7/WordMemoryForwardTrace.lean}{True reply
-generation} · \href{../../formal/Paper7/WordMemoryGateWitness.lean}{All
+\PaperLeanSource{WordMemoryForwardTrace.lean}{True reply
+generation} · \PaperLeanSource{WordMemoryGateWitness.lean}{All
 original gate values} ·
-\href{../../formal/Paper7/WordMemoryForwardWitness.lean}{Full witness
+\PaperLeanSource{WordMemoryForwardWitness.lean}{Full witness
 and gate bound} ·
-\href{../../formal/Paper7/WordMemoryForwardWitnessTape.lean}{Physical
+\PaperLeanSource{WordMemoryForwardWitnessTape.lean}{Physical
 output and halt}
 
 \textbf{Theorem B13b (uniform immutable gate tables for bounded row
@@ -9219,11 +9219,11 @@ is the final memory after the actual row program. The machine starts
 with finite unary parameter words and all heads at zero. Its physical
 clock is bounded by \(C(N+1)^d\), where \(N\) bounds the input
 coordinates and the constants depend only on the finite template.
-\href{../../formal/Paper7/WordMultiTapeEmitterPhysical.lean}{Loop and
+\PaperLeanSource{WordMultiTapeEmitterPhysical.lean}{Loop and
 coordinate implementation} ·
-\href{../../formal/Paper7/WordMultiTapeRelativeCircuit.lean}{Immutable
+\PaperLeanSource{WordMultiTapeRelativeCircuit.lean}{Immutable
 shared-block semantics} ·
-\href{../../formal/Paper7/WordMultiTapeRelativePrinter.lean}{Physical
+\PaperLeanSource{WordMultiTapeRelativePrinter.lean}{Physical
 gate file, decoding and clock}
 
 \textbf{Theorem B13c (one length-uniform generator for an ordinary bit
@@ -9244,11 +9244,11 @@ presence bits on tape zero, and blank work tapes. Per clock the
 construction gathers the data under each actual head, looks up the
 source's finite transition table, and writes the next configuration in
 order.
-\href{../../formal/Paper7/WordMultiTapeTableauProgram.lean}{Contiguous
+\PaperLeanSource{WordMultiTapeTableauProgram.lean}{Contiguous
 tableau and transition proof} ·
-\href{../../formal/Paper7/WordMultiTapeRelativePadding.lean}{Raw input
+\PaperLeanSource{WordMultiTapeRelativePadding.lean}{Raw input
 and blank gates} ·
-\href{../../formal/Paper7/WordMultiTapeUniformTableau.lean}{One-machine
+\PaperLeanSource{WordMultiTapeUniformTableau.lean}{One-machine
 file, polynomial clock, and source equivalence}
 
 \textbf{Theorem B13d (the original sorting schedule from its clock).}
@@ -9263,11 +9263,11 @@ reversals. If \(E\) is their sum, the whole file uses at most
 \(2\lceil\log_2(E+1)\rceil+1+[4(k+1)+3]E\) bits. Its execution on a
 slice of any ordered memory agrees with the original Batcher circuit and
 preserves the rest of the memory.
-\href{../../formal/Paper7/WordMemoryPublicSortPhysical.lean}{Fixed
+\PaperLeanSource{WordMemoryPublicSortPhysical.lean}{Fixed
 machine and decoded schedule} ·
-\href{../../formal/Paper7/WordMemoryPublicSortSize.lean}{Exact counts
+\PaperLeanSource{WordMemoryPublicSortSize.lean}{Exact counts
 and file length} ·
-\href{../../formal/Paper7/WordMemoryPublicSortMeaning.lean}{Slice
+\PaperLeanSource{WordMemoryPublicSortMeaning.lean}{Slice
 semantics}
 
 The printer finds the unique power of two in \([n+2,2(n+2))\) by bounded
@@ -9277,11 +9277,11 @@ decreasing size. Leaf comparison pairs are emitted in the order of the
 original disjoint wire bank. A numerical field uses a separate head to
 count its actual binary digits and then prints the width and digits.
 This computes every address from the clock.
-\href{../../formal/Paper7/WordMemoryPublicSortGrid.lean}{Sort traversal}
-· \href{../../formal/Paper7/WordMemoryPublicSortWriter.lean}{Physical
+\PaperLeanSource{WordMemoryPublicSortGrid.lean}{Sort traversal}
+· \PaperLeanSource{WordMemoryPublicSortWriter.lean}{Physical
 loop templates} ·
-\href{../../formal/Paper7/WordMemoryPublicSortClock.lean}{Original
-clock} · \href{../../formal/Paper7/WordMemoryPublicBinary.lean}{Binary
+\PaperLeanSource{WordMemoryPublicSortClock.lean}{Original
+clock} · \PaperLeanSource{WordMemoryPublicBinary.lean}{Binary
 numeral printer}
 
 \textbf{Theorem B13e (the original comparison gates and their numbered
@@ -9293,9 +9293,9 @@ of the input literals. At width zero the comparator has its single false
 declaration. Both signed input edges and the final output reference
 agree with the original graph. The two payload multiplexers add exactly
 \(6w\) gates.
-\href{../../formal/Paper7/WordMemoryCachedAIGShape.lean}{Original graph
+\PaperLeanSource{WordMemoryCachedAIGShape.lean}{Original graph
 and cache} ·
-\href{../../formal/Paper7/WordMemoryPublicSwapTemplate.lean}{Exact
+\PaperLeanSource{WordMemoryPublicSwapTemplate.lean}{Exact
 original rows}
 
 One fixed ordinary machine takes the unary width and two consecutive raw
@@ -9306,11 +9306,11 @@ final memory of the same halted run. For an entire Batcher network,
 traversing the B13d file and collecting these local gate values on the
 successively updated words gives the original circuit's complete
 auxiliary vector in order. Reversals contribute the empty vector.
-\href{../../formal/Paper7/WordMemoryPublicSwapPhysical.lean}{Physical
+\PaperLeanSource{WordMemoryPublicSwapPhysical.lean}{Physical
 comparison and payloads} ·
-\href{../../formal/Paper7/WordMemoryPublicGateAddresses.lean}{Gate-variable
+\PaperLeanSource{WordMemoryPublicGateAddresses.lean}{Gate-variable
 addresses} ·
-\href{../../formal/Paper7/WordMemoryPublicSortAuxiliary.lean}{Whole
+\PaperLeanSource{WordMemoryPublicSortAuxiliary.lean}{Whole
 sorting vector}
 
 \textbf{Theorem B13f (physical execution of the original sorting
@@ -9327,11 +9327,11 @@ sorted array. Its output head has advanced by exactly the number of
 gates in the original sorting block, and for each of its original CNF
 variables the corresponding printed bit is the value of that gate on the
 supplied bank, including when the bit is zero.
-\href{../../formal/Paper7/WordMemoryPublicEventWriter.lean}{Original
+\PaperLeanSource{WordMemoryPublicEventWriter.lean}{Original
 event source} ·
-\href{../../formal/Paper7/WordMemoryPublicEventMeaning.lean}{Whole-trace
+\PaperLeanSource{WordMemoryPublicEventMeaning.lean}{Whole-trace
 memory and output invariant} ·
-\href{../../formal/Paper7/WordMemoryPublicSortExecution.lean}{Ordinary
+\PaperLeanSource{WordMemoryPublicSortExecution.lean}{Ordinary
 machine theorem}
 
 \textbf{Theorem B13g (execution of the original processor from its
@@ -9350,11 +9350,11 @@ clock-relative address. The constructed machine has a clock \(C(n+1)^e\)
 for this fixed processor. Address width enters through comparisons of
 the \(b\) physical bits. The number of searched prior requests depends
 only on the clock.
-\href{../../formal/Paper7/WordMemoryPublicProcessorSweep.lean}{Physical
+\PaperLeanSource{WordMemoryPublicProcessorSweep.lean}{Physical
 history scan} ·
-\href{../../formal/Paper7/WordMemoryPublicProcessorRecord.lean}{Complete
+\PaperLeanSource{WordMemoryPublicProcessorRecord.lean}{Complete
 slot invariant} ·
-\href{../../formal/Paper7/WordMemoryPublicProcessorPhysical.lean}{Ordinary
+\PaperLeanSource{WordMemoryPublicProcessorPhysical.lean}{Ordinary
 processor theorem}
 
 \textbf{Theorem B13h (uniform generation of the entire original memory
@@ -9371,9 +9371,9 @@ satisfies every clause of \path|Reply.relation|. B13 gives the size of
 that near-linear checking circuit. The time in this theorem includes the
 chronological lookup of earlier writes, generation and execution of the
 sorting records, and every output bit.
-\href{../../formal/Paper7/WordMemoryPublicCompleteWitness.lean}{Complete
+\PaperLeanSource{WordMemoryPublicCompleteWitness.lean}{Complete
 ordinary witness machine} ·
-\href{../../formal/Paper7/WordMemoryPublicWitnessNumbering.lean}{Original
+\PaperLeanSource{WordMemoryPublicWitnessNumbering.lean}{Original
 variable numbering}
 
 The machine first emits the register bits, computes the true read
@@ -9385,11 +9385,11 @@ the sorted words, emits the final conjunction bit, and reads the
 processor's final registers from their preserved addresses. Exact
 equality with the original gate vector fixes the order across all these
 intervals.
-\href{../../formal/Paper7/WordMemoryPublicWitnessPacked.lean}{Physical
+\PaperLeanSource{WordMemoryPublicWitnessPacked.lean}{Physical
 packing and original input gates} ·
-\href{../../formal/Paper7/WordMemoryPublicWitnessTail.lean}{Sorting,
+\PaperLeanSource{WordMemoryPublicWitnessTail.lean}{Sorting,
 checks and final registers} ·
-\href{../../formal/Paper7/WordMemoryPublicOriginalCircuit.lean}{Original
+\PaperLeanSource{WordMemoryPublicOriginalCircuit.lean}{Original
 circuit equality}
 
 \section{Bit gates for placing clauses and preparing the original
@@ -9423,12 +9423,12 @@ clause across all assignments of that bag. With \(d\) coordinates and
 tests, comparisons with the supplied address bits, copying the selected
 Boolean values, and conjunctions. The input to this circuit includes the
 parsed topology and the distinct coordinate list for each bag.
-\href{../../formal/Paper7/DNNFOriginalBitRows.lean}{One-row price} ·
-\href{../../formal/Paper7/DNNFOriginalBitTable.lean}{All rows} ·
-\href{../../formal/Paper7/DNNFOriginalBitRouting.lean}{Exact placement}
-· \href{../../formal/Paper7/DNNFOriginalBitPreparation.lean}{Shared
+\PaperLeanSource{DNNFOriginalBitRows.lean}{One-row price} ·
+\PaperLeanSource{DNNFOriginalBitTable.lean}{All rows} ·
+\PaperLeanSource{DNNFOriginalBitRouting.lean}{Exact placement}
+· \PaperLeanSource{DNNFOriginalBitPreparation.lean}{Shared
 clause flags} ·
-\href{../../formal/Paper7/DNNFOriginalBitPreparationAll.lean}{All bags
+\PaperLeanSource{DNNFOriginalBitPreparationAll.lean}{All bags
 and global correctness}
 
 \section{Bit generation and serialization of every normalized
@@ -9444,9 +9444,9 @@ pruning mode it is the computed live projection. When the supplied records use t
 generated by the B11 source compiler on the original clauses and decomposition,
 the bit sequence equals that compiler's output. The equality covers the variable-length record tags,
 literal names, both ordered child addresses and the file header.
-\href{../../formal/Paper7/DNNFOriginalBitCompiler.lean}{Complete
+\PaperLeanSource{DNNFOriginalBitCompiler.lean}{Complete
 compiler} ·
-\href{../../formal/Paper7/DNNFOriginalBitSourceCompiler.lean}{Original
+\PaperLeanSource{DNNFOriginalBitSourceCompiler.lean}{Original
 source-file equality}
 
 Write \(a\) for the width of a full variable name, \(a_e\) for the
@@ -9467,9 +9467,9 @@ including the true root address, costs at most
 \[\PaperFitMath[\linewidth]{g[3+a+2d(g)][5(P+2)+12]+d(g)\{N[d(N)+4]+1\}.}\]
 These bounds allow all binary addresses to vary with the supplied
 decomposition.
-\href{../../formal/Paper7/DNNFOriginalBitChild.lean}{Child digits} ·
-\href{../../formal/Paper7/DNNFOriginalBitPointer.lean}{Binary pointers}
-· \href{../../formal/Paper7/DNNFOriginalBitCell.lean}{All gate fields}
+\PaperLeanSource{DNNFOriginalBitChild.lean}{Child digits} ·
+\PaperLeanSource{DNNFOriginalBitPointer.lean}{Binary pointers}
+· \PaperLeanSource{DNNFOriginalBitCell.lean}{All gate fields}
 
 A previous-gate read inspects \(d(i)\) address bits at each of \(i\)
 candidates. Taking \(R=g[d(g)+3]+1\), ordinary satisfiability and all
@@ -9484,12 +9484,12 @@ including the mask computation, is at most
 The theorem prices this suffix from ready normalized record bits. The
 file-to-file equality also applies to the earlier parsing and
 normalization code.
-\href{../../formal/Paper7/DNNFOriginalBitRead.lean}{Addressed reads} ·
-\href{../../formal/Paper7/DNNFOriginalBitMark.lean}{Feasible context
+\PaperLeanSource{DNNFOriginalBitRead.lean}{Addressed reads} ·
+\PaperLeanSource{DNNFOriginalBitMark.lean}{Feasible context
 gates} ·
-\href{../../formal/Paper7/DNNFOriginalBitProjection.lean}{Record
+\PaperLeanSource{DNNFOriginalBitProjection.lean}{Record
 projection} ·
-\href{../../formal/Paper7/DNNFOriginalBitOutput.lean}{Stream and total
+\PaperLeanSource{DNNFOriginalBitOutput.lean}{Stream and total
 suffix cost}
 
 \section{Reading the input file and constructing compact
@@ -9504,8 +9504,8 @@ range using a circuit. The initial length pass supplies a common
 recursion bound for all nested lists and the tree parser. The tree
 assembly spends at most three operations per grammar token. Empty lists
 and zero-width identifier fields obey the same bound.
-\href{../../formal/Paper7/DNNFOriginalReadBits.lean}{Bit-field reader} ·
-\href{../../formal/Paper7/DNNFOriginalReadSource.lean}{Full source
+\PaperLeanSource{DNNFOriginalReadBits.lean}{Bit-field reader} ·
+\PaperLeanSource{DNNFOriginalReadSource.lean}{Full source
 parser and cost}
 
 A bag with \(q\) raw \(a\)-bit name occurrences may contain repetitions.
@@ -9519,11 +9519,11 @@ absent representation has its enable bit and all data bits cleared.
 Induction on the register positions gives the sorted list after
 insertion. Induction on the input occurrences identifies the completed
 bank with the original coordinate enumeration.
-\href{../../formal/Paper7/DNNFOriginalSparseOrder.lean}{Ordering and
+\PaperLeanSource{DNNFOriginalSparseOrder.lean}{Ordering and
 uniqueness} ·
-\href{../../formal/Paper7/DNNFOriginalSparseCell.lean}{Physical
+\PaperLeanSource{DNNFOriginalSparseCell.lean}{Physical
 comparison cell} ·
-\href{../../formal/Paper7/DNNFOriginalSparseCoordinates.lean}{Exact
+\PaperLeanSource{DNNFOriginalSparseCoordinates.lean}{Exact
 coordinates and total price}
 
 \textbf{Corollary B17 (raw original-bag tables).} Sorted coordinates can
@@ -9538,8 +9538,8 @@ original bag gives exactly the truth value of the supplied CNF. The
 circuit takes the original occurrence and polarity bits. Presence bits
 are checked at each coordinate read, so a padded zero word cannot
 contribute to a genuine variable numbered zero.
-\href{../../formal/Paper7/DNNFOriginalSparseReads.lean}{Padded reads} ·
-\href{../../formal/Paper7/DNNFOriginalSparseTables.lean}{Complete
+\PaperLeanSource{DNNFOriginalSparseReads.lean}{Padded reads} ·
+\PaperLeanSource{DNNFOriginalSparseTables.lean}{Complete
 raw-input tables}
 
 \textbf{Proposition B18 (fixed-length ordinary bridges).} A normalized
@@ -9553,11 +9553,11 @@ of at most \(D+(w+1)(1+D)\) gates produces the entire ordered list of
 forget names with its validity bits, and the canonical bag after each
 prefix of the \(w\) slots. At prefix length \(j\) it removes precisely
 the first \(j\) entries of the compact difference.
-\href{../../formal/Paper7/DNNFOriginalPaddedBridge.lean}{Fixed-slot
+\PaperLeanSource{DNNFOriginalPaddedBridge.lean}{Fixed-slot
 geometry} ·
-\href{../../formal/Paper7/DNNFOriginalSparseDifference.lean}{Masked
+\PaperLeanSource{DNNFOriginalSparseDifference.lean}{Masked
 difference and compaction} ·
-\href{../../formal/Paper7/DNNFOriginalSparseEdge.lean}{All intermediate
+\PaperLeanSource{DNNFOriginalSparseEdge.lean}{All intermediate
 bags}
 
 \textbf{Theorem B19 (from raw bag and literal bits to the output file).}
@@ -9570,10 +9570,10 @@ unary child's address from its parent's postorder number. For a join, it
 derives both addresses from that number and the right subtree size. At
 every bag it uses only the active coordinates. In particular, different
 choices for padded bits give the same raw table entry.
-\href{../../formal/Paper7/DNNFOriginalRecordPorts.lean}{Positional
+\PaperLeanSource{DNNFOriginalRecordPorts.lean}{Positional
 record assembly} ·
-\href{../../formal/Paper7/DNNFOriginalSourcePlan.lean}{Public source
-plan} · \href{../../formal/Paper7/DNNFOriginalRawBags.lean}{Raw
+\PaperLeanSource{DNNFOriginalSourcePlan.lean}{Public source
+plan} · \PaperLeanSource{DNNFOriginalRawBags.lean}{Raw
 coordinate and row equality}
 
 Let \(C=1+S[1+w(23a+8)]\) be the B16 sorting cost, \(J\) the B17 per-row
@@ -9586,9 +9586,9 @@ emitted file as the requested projection of the full DAG with \(5N2^w\)
 gates. That full DAG is deterministic and decomposable, and its root
 holds exactly when the given signed CNF holds. Its fixed padding may
 encode an extra identity pass on an edge relative to the compact B11
-file. \href{../../formal/Paper7/DNNFOriginalRawTruth.lean}{Original CNF
+file. \PaperLeanSource{DNNFOriginalRawTruth.lean}{Original CNF
 truth and connectivity} ·
-\href{../../formal/Paper7/DNNFOriginalRawOutput.lean}{Composed output,
+\PaperLeanSource{DNNFOriginalRawOutput.lean}{Composed output,
 size and bit cost}
 
 \textbf{Corollary B20 (the original file and its two projections).} A
@@ -9606,11 +9606,11 @@ together use at most \(22L+3\) plus the B19 bound. An explicit
 polynomial with nonnegative integer coefficients dominates the B19 bound
 at \(5\,2^w(3+a+w+t+S+h+c+K)^2\). The width bound is supplied as the
 compiler parameter.
-\href{../../formal/Paper7/DNNFOriginalSourcePins.lean}{Source positions}
+\PaperLeanSource{DNNFOriginalSourcePins.lean}{Source positions}
 ·
-\href{../../formal/Paper7/DNNFOriginalSourcePhysical.lean}{File-to-file
+\PaperLeanSource{DNNFOriginalSourcePhysical.lean}{File-to-file
 theorem} ·
-\href{../../formal/Paper7/DNNFOriginalPhysicalGrowth.lean}{Polynomial
+\PaperLeanSource{DNNFOriginalPhysicalGrowth.lean}{Polynomial
 majorant}
 
 \textbf{Theorem B21 (ordinary fixed multitape machines).} Let a
@@ -9625,10 +9625,10 @@ their displacements lie between \(-T\) and \(T\), so a window of
 \(N=2T+u+1\) cells per tape suffices. The clocked circuit gives the
 exact content, head flags and control of the ordinary two-sided
 execution on this window.
-\href{../../formal/Paper7/WordMultiTapeMachine.lean}{Source machine and
+\PaperLeanSource{WordMultiTapeMachine.lean}{Source machine and
 finite lookup} ·
-\href{../../formal/Paper7/WordMultiTapeWindow.lean}{Window gates} ·
-\href{../../formal/Paper7/WordMultiTapeExecution.lean}{Full execution}
+\PaperLeanSource{WordMultiTapeWindow.lean}{Window gates} ·
+\PaperLeanSource{WordMultiTapeExecution.lean}{Full execution}
 
 For \(A=q+kB\), the finite-control lookup costs at most
 \((A+3k)[2^A(A+2)+1]\) gates. The bound for each clock adds \(kB(2N+1)\)
@@ -9638,7 +9638,7 @@ bits and head flags. With \(G\) gates in the resulting circuit, the
 characterized by a CNF with at most \(4G+2O\) clauses of width at most
 three. For every external input there is a unique complete satisfying
 extension, and its output equals the designated bits of the direct
-execution. \href{../../formal/Paper7/WordMultiTapeRelation.lean}{Output
+execution. \PaperLeanSource{WordMultiTapeRelation.lean}{Output
 relation and clause bound}
 
 \textbf{Theorem B22 (uniform rectangular constraints and a concrete
@@ -9654,10 +9654,10 @@ width is at most \(A+4\), a constant for a fixed machine. There are
 \(R=q+kN+kNB+T[kNB+2^A(A+3k)+q+3kN^2+2kNB]+O\) local instructions and at
 most \(2R\) clauses. The prefix-file generator writes tags, signs and
 unary coordinate components. Its decoder recovers this same CNF.
-\href{../../formal/Paper7/WordMultiTapeClockRules.lean}{Individual clock
-rules} · \href{../../formal/Paper7/WordMultiTapeRuleProgram.lean}{Unique
+\PaperLeanSource{WordMultiTapeClockRules.lean}{Individual clock
+rules} · \PaperLeanSource{WordMultiTapeRuleProgram.lean}{Unique
 complete relation} ·
-\href{../../formal/Paper7/WordMultiTapeCoordinateFile.lean}{Rule count
+\PaperLeanSource{WordMultiTapeCoordinateFile.lean}{Rule count
 and complete file}
 
 The concrete witness can be obtained by deterministic propagation
@@ -9672,11 +9672,11 @@ length \(H=m+q+k+B+N+T+O+14\), there are at most \(m+(3T+3)R\) stored
 records. The detailed polynomial in these quantities counts the repeated
 scans and writes; each requested name has the complete actual witness
 bit in the resulting store.
-\href{../../formal/Paper7/WordMultiTapeProducers.lean}{Forward
+\PaperLeanSource{WordMultiTapeProducers.lean}{Forward
 propagation and producers} ·
-\href{../../formal/Paper7/WordMultiTapeBitStore.lean}{Bit-addressed
+\PaperLeanSource{WordMultiTapeBitStore.lean}{Bit-addressed
 record store} ·
-\href{../../formal/Paper7/WordMultiTapeBitWitness.lean}{All passes and
+\PaperLeanSource{WordMultiTapeBitWitness.lean}{All passes and
 witness values}
 
 \textbf{Proposition B23 (a fixed three-tape Boolean record
@@ -9691,11 +9691,11 @@ requested output bits therefore require at most \(g(6H+3)+o(2H+1)\) real
 machine steps. At completion the data head is back at zero, the entire
 data tape agrees with sequential record execution including overwrites,
 and the output tape has precisely the \(o\) requested bits in order.
-\href{../../formal/Paper7/WordMultiTapeInterpreter.lean}{Fixed machine
+\PaperLeanSource{WordMultiTapeInterpreter.lean}{Fixed machine
 and operational step} ·
-\href{../../formal/Paper7/WordMultiTapeProgramTape.lean}{Unit-distance
+\PaperLeanSource{WordMultiTapeProgramTape.lean}{Unit-distance
 head excursions} ·
-\href{../../formal/Paper7/WordMultiTapeBooleanRecords.lean}{Complete
+\PaperLeanSource{WordMultiTapeBooleanRecords.lean}{Complete
 program execution}
 
 \section{Physical circuit execution on the original
@@ -9716,10 +9716,10 @@ against the live records. The physical run produces the complete final
 frame, including any writes made before halting. The bound uses the
 initialized record counts, the word width, the controller gates and the
 number of source steps.
-\href{../../formal/Paper7/WordMultiTapeFlatBlock.lean}{Circuit lowering}
-· \href{../../formal/Paper7/WordMultiTapeFlatExecution.lean}{Physical
+\PaperLeanSource{WordMultiTapeFlatBlock.lean}{Circuit lowering}
+· \PaperLeanSource{WordMultiTapeFlatExecution.lean}{Physical
 execution and price} ·
-\href{../../formal/Paper7/WordMultiTapeWordRAM.lean}{Dynamic word
+\PaperLeanSource{WordMultiTapeWordRAM.lean}{Dynamic word
 addressing}
 
 \textbf{Theorem B25 (the original-file projection on a fixed three-tape
@@ -9737,13 +9737,13 @@ the output head is immediately after the last bit. The original decoder
 recovers a decomposable DAG for precisely the existential projection of
 the supplied CNF. Pruning gives determinism under the original
 uniqueness hypothesis.
-\href{../../formal/Paper7/DNNFOriginalMachineAddress.lean}{Original file
+\PaperLeanSource{DNNFOriginalMachineAddress.lean}{Original file
 and physical positions} ·
-\href{../../formal/Paper7/DNNFOriginalMachineSchedule.lean}{Public
+\PaperLeanSource{DNNFOriginalMachineSchedule.lean}{Public
 schedule equality} ·
-\href{../../formal/Paper7/WordMultiTapeGuardedWriter.lean}{Variable-length
+\PaperLeanSource{WordMultiTapeGuardedWriter.lean}{Variable-length
 physical writer} ·
-\href{../../formal/Paper7/DNNFOriginalMachineProjection.lean}{Original-file
+\PaperLeanSource{DNNFOriginalMachineProjection.lean}{Original-file
 projection}
 
 Let \(L\) be the source bit length. Put
@@ -9762,9 +9762,9 @@ ordinary machine steps. The conditional writer spends at most
 \(2(u+v)+2\) steps on a candidate field at enable and data addresses
 \(u,v\). It checks the enable value before advancing its output head.
 Constructing the public instruction description itself has a separate
-cost. \href{../../formal/Paper7/DNNFOriginalMachineRun.lean}{Head-step
+cost. \PaperLeanSource{DNNFOriginalMachineRun.lean}{Head-step
 bound} ·
-\href{../../formal/Paper7/WordMultiTapeMaskedBlock.lean}{Compiled port
+\PaperLeanSource{WordMultiTapeMaskedBlock.lean}{Compiled port
 pairs}
 
 \textbf{Corollary B26 (printing and reusing the instruction tape).} A
@@ -9780,13 +9780,13 @@ Applied to B25, this realizes the projected file from the public
 addressed records and the original instance file, with the same
 semantics and size. Generating the addressed records from the bare
 erased grammar remains a separate construction cost.
-\href{../../formal/Paper7/WordMultiTapeOpcodePrinter.lean}{Finite-state
+\PaperLeanSource{WordMultiTapeOpcodePrinter.lean}{Finite-state
 printer} ·
-\href{../../formal/Paper7/WordMultiTapeOpcodeCompile.lean}{Complete
+\PaperLeanSource{WordMultiTapeOpcodeCompile.lean}{Complete
 source-to-opcode run} ·
-\href{../../formal/Paper7/WordMultiTapeOpcodeHandoff.lean}{Physical
+\PaperLeanSource{WordMultiTapeOpcodeHandoff.lean}{Physical
 rewind and reuse} ·
-\href{../../formal/Paper7/DNNFOriginalRecordMachine.lean}{Projected CNF
+\PaperLeanSource{DNNFOriginalRecordMachine.lean}{Projected CNF
 instance}
 
 \textbf{Theorem B27 (uniform child routing from the erased tree).} Read
@@ -9802,11 +9802,11 @@ slots, prints its size plus one in unary, and moves its input head back
 to the current node. Both counter heads return to their origin. Decoding
 the resulting file gives exactly the original addressing function at
 every position, side and address bit.
-\href{../../formal/Paper7/DNNFOriginalPublicTraversal.lean}{Preorder
+\PaperLeanSource{DNNFOriginalPublicTraversal.lean}{Preorder
 traversal} ·
-\href{../../formal/Paper7/DNNFOriginalPublicExpansion.lean}{Width
+\PaperLeanSource{DNNFOriginalPublicExpansion.lean}{Width
 expansion} ·
-\href{../../formal/Paper7/DNNFOriginalPublicChildBits.lean}{Physical
+\PaperLeanSource{DNNFOriginalPublicChildBits.lean}{Physical
 child records and bit equality}
 
 \textbf{Theorem B28 (the original source-port directory).} The public
@@ -9826,11 +9826,11 @@ two counter origins on blank tapes, and generates the addresses using
 unit head movements. This covers source ports used by the Boolean
 compiler. The other internal Boolean rows in B26 still require a uniform
 generation proof.
-\href{../../formal/Paper7/DNNFOriginalPublicPortFile.lean}{Original-file
+\PaperLeanSource{DNNFOriginalPublicPortFile.lean}{Original-file
 directory, input conventions and bound} ·
-\href{../../formal/Paper7/DNNFOriginalPublicPortMachine.lean}{Six-tape
+\PaperLeanSource{DNNFOriginalPublicPortMachine.lean}{Six-tape
 placement and control} ·
-\href{../../formal/Paper7/WordMultiTapeRewindWindow.lean}{Physical
+\PaperLeanSource{WordMultiTapeRewindWindow.lean}{Physical
 rewind}
 
 \textbf{Theorem B29 (comparison of two original name fields).} Choose
@@ -9846,11 +9846,11 @@ most \(6(4a+1)(6(L+3)+3)\) transitions. The comparison bit at address
 \(L\) equals the output of the sparse compiler's original \path|rawLess|
 block. The result allows zero-width names and repeated occurrences. Its
 generator inputs include the two field-start coordinates.
-\href{../../formal/Paper7/DNNFOriginalPublicComparisonFile.lean}{Generated
+\PaperLeanSource{DNNFOriginalPublicComparisonFile.lean}{Generated
 records, evaluator and original-field equality} ·
-\href{../../formal/Paper7/DNNFOriginalPublicNameDirectory.lean}{Occurrence
+\PaperLeanSource{DNNFOriginalPublicNameDirectory.lean}{Occurrence
 positions in the original directory} ·
-\href{../../formal/Paper7/WordMultiTapeUnaryProgram.lean}{Loading finite
+\PaperLeanSource{WordMultiTapeUnaryProgram.lean}{Loading finite
 parameter words from zero heads}
 
 The finite-parameter producer and evaluator also admit a single physical
@@ -9859,7 +9859,7 @@ thirteen-tape machine produces and rewinds the address records, compiles
 and rewinds the opcode tape, and computes the original comparison bit on
 tape 12, counting tapes from one. Its transition table then halts within
 \(L+T(L,a)+8(4a+1)(6(L+3)+3)+15\) steps.
-\href{../../formal/Paper7/DNNFOriginalPublicComparisonHardware.lean}{Single-machine
+\PaperLeanSource{DNNFOriginalPublicComparisonHardware.lean}{Single-machine
 comparison and final tape cell}
 
 \textbf{Theorem B30 (one ordinary machine for the full record and
@@ -9876,9 +9876,9 @@ existentially projected original CNF, every conjunction is decomposable,
 and the B25 uniqueness condition implies deterministic disjunctions in
 pruned mode. The second input here is the complete array of public
 record operands.
-\href{../../formal/Paper7/DNNFOriginalPublicRecordExecution.lean}{Full
+\PaperLeanSource{DNNFOriginalPublicRecordExecution.lean}{Full
 semantic and step-count endpoint} ·
-\href{../../formal/Paper7/WordMultiTapeCompiledExecution.lean}{Shared-tape
+\PaperLeanSource{WordMultiTapeCompiledExecution.lean}{Shared-tape
 compilation and execution}
 
 \textbf{Theorem B31 (the complete sparse sorting cell).} Let two
@@ -9894,11 +9894,11 @@ and both presence bits and both words agree with the original
 occurrences in one original source file, the leading tree marker
 supplies the two presence bits. The output gives the ordered pair with a
 duplicate removed, including when the width is zero.
-\href{../../formal/Paper7/DNNFOriginalPublicCellHardware.lean}{Full
+\PaperLeanSource{DNNFOriginalPublicCellHardware.lean}{Full
 cell, genuine halt and output memory} ·
-\href{../../formal/Paper7/DNNFOriginalPublicNamedCell.lean}{Original
+\PaperLeanSource{DNNFOriginalPublicNamedCell.lean}{Original
 name occurrences} ·
-\href{../../formal/Paper7/DNNFOriginalPublicCellPrice.lean}{Row count,
+\PaperLeanSource{DNNFOriginalPublicCellPrice.lean}{Row count,
 address bound and quadratic time}
 
 \textbf{Theorem B32 (a canonical bag listing from the original file).}
@@ -9919,15 +9919,15 @@ corresponding entry of the sorted listing of the original finite bag
 set, with absent slots filled by the original bank encoding. The full
 execution costs at most \(10^6(L+a+w+q+1)^5\) ordinary transitions,
 including generation, compilation, rewinds and evaluation.
-\href{../../formal/Paper7/DNNFOriginalPublicBagFields.lean}{Coordinates
+\PaperLeanSource{DNNFOriginalPublicBagFields.lean}{Coordinates
 in the original file} ·
-\href{../../formal/Paper7/DNNFOriginalPublicBagGeometry.lean}{Physical
+\PaperLeanSource{DNNFOriginalPublicBagGeometry.lean}{Physical
 geometry arithmetic} ·
-\href{../../formal/Paper7/DNNFOriginalPublicBagBounds.lean}{Exact row
+\PaperLeanSource{DNNFOriginalPublicBagBounds.lean}{Exact row
 count and address bounds} ·
-\href{../../formal/Paper7/DNNFOriginalPublicSortedBag.lean}{Complete
+\PaperLeanSource{DNNFOriginalPublicSortedBag.lean}{Complete
 original-bag execution} ·
-\href{../../formal/Paper7/DNNFOriginalPublicBagPrice.lean}{Polynomial
+\PaperLeanSource{DNNFOriginalPublicBagPrice.lean}{Polynomial
 time}
 
 \textbf{Theorem B33 (all bag listings from one bare geometry file).}
@@ -9946,13 +9946,13 @@ For every tree path ending at a bag, each presence bit and every digit
 agree with the canonical listing of that bag's finite set of original
 variables. For \(a\)-bit names and \(w\) slots the complete execution
 takes at most \(10^{19}(L+a+w+1)^{16}\) ordinary transitions.
-\href{../../formal/Paper7/DNNFOriginalPublicBagMeasure.lean}{First pass
+\PaperLeanSource{DNNFOriginalPublicBagMeasure.lean}{First pass
 over the original geometry} ·
-\href{../../formal/Paper7/DNNFOriginalPublicBagGrammarPass.lean}{Second
+\PaperLeanSource{DNNFOriginalPublicBagGrammarPass.lean}{Second
 pass through every tree and clause token} ·
-\href{../../formal/Paper7/DNNFOriginalPublicForestMachine.lean}{Original
+\PaperLeanSource{DNNFOriginalPublicForestMachine.lean}{Original
 simultaneous bank contents and true halt} ·
-\href{../../formal/Paper7/DNNFOriginalPublicForestPrice.lean}{Polynomial
+\PaperLeanSource{DNNFOriginalPublicForestPrice.lean}{Polynomial
 transition bound}
 
 \textbf{Theorem B34 (all bag listings from the original bit file).} The
@@ -9971,13 +9971,13 @@ every name digit agrees with the finite set of the original bag reached
 by the designated tree path. For original bit length \(L\), reading,
 writing, rewinding, compiling and evaluating all cost at most
 \(10^{20}(L+a+w+1)^{16}\) ordinary transitions.
-\href{../../formal/Paper7/DNNFOriginalPublicRawGrammar.lean}{Original
+\PaperLeanSource{DNNFOriginalPublicRawGrammar.lean}{Original
 codec and grammar} ·
-\href{../../formal/Paper7/DNNFOriginalPublicRawTrace.lean}{Raw bit
+\PaperLeanSource{DNNFOriginalPublicRawTrace.lean}{Raw bit
 dispatch and genuine timing} ·
-\href{../../formal/Paper7/DNNFOriginalPublicRawMeasure.lean}{First-pass
+\PaperLeanSource{DNNFOriginalPublicRawMeasure.lean}{First-pass
 bit installation} ·
-\href{../../formal/Paper7/DNNFOriginalPublicRawBagFile.lean}{One-machine
+\PaperLeanSource{DNNFOriginalPublicRawBagFile.lean}{One-machine
 bag result}
 
 \textbf{Theorem B35 (an original literal in an original bag).} For
@@ -9998,11 +9998,11 @@ physical coordinate arithmetic and bounded loops. Its parameters are the
 original literal address, bank address, scratch origin and the two
 widths. The scratch origin lies at or beyond the end of the prepared bag
 bank.
-\href{../../formal/Paper7/DNNFOriginalPublicClauseOrigins.lean}{Original
+\PaperLeanSource{DNNFOriginalPublicClauseOrigins.lean}{Original
 literal addresses} ·
-\href{../../formal/Paper7/DNNFOriginalPublicMemberOriginal.lean}{Whole-bag
+\PaperLeanSource{DNNFOriginalPublicMemberOriginal.lean}{Whole-bag
 original-file semantics} ·
-\href{../../formal/Paper7/DNNFOriginalPublicMemberKernel.lean}{Physical
+\PaperLeanSource{DNNFOriginalPublicMemberKernel.lean}{Physical
 operand template}
 
 \textbf{Theorem B36 (clause ownership and the local assignment).} For a
@@ -10021,13 +10021,13 @@ name against present bag slots selects its assigned digit, and the
 original polarity bit determines the signed value. Taking the
 disjunction over the original clause yields its standard Boolean value,
 including false for an empty clause.
-\href{../../formal/Paper7/DNNFOriginalPublicLocated.lean}{Original
+\PaperLeanSource{DNNFOriginalPublicLocated.lean}{Original
 routed owner and uniqueness} ·
-\href{../../formal/Paper7/WordMultiTapeCounterPowers.lean}{Physical
+\PaperLeanSource{WordMultiTapeCounterPowers.lean}{Physical
 doubling} ·
-\href{../../formal/Paper7/DNNFOriginalPublicPreparedMasks.lean}{Bitmap
+\PaperLeanSource{DNNFOriginalPublicPreparedMasks.lean}{Bitmap
 in actual memory} ·
-\href{../../formal/Paper7/DNNFOriginalPublicClauseTruth.lean}{Original
+\PaperLeanSource{DNNFOriginalPublicClauseTruth.lean}{Original
 signed clause value}
 
 \textbf{Theorem B37 (original local truth tables).} Let the original
@@ -10080,11 +10080,11 @@ records, the directory, and the local table program of B37. The record
 interpreter reads that tape and executes the addressed Boolean updates.
 The time bound includes both scans, all counter motions, record
 emission, rewinding and evaluation.
-\href{../../formal/Paper7/DNNFOriginalPublicClausePaired.lean}{Original
+\PaperLeanSource{DNNFOriginalPublicClausePaired.lean}{Original
 record generation} ·
-\href{../../formal/Paper7/DNNFOriginalPublicClausePrice.lean}{Uniform
+\PaperLeanSource{DNNFOriginalPublicClausePrice.lean}{Uniform
 time bound} ·
-\href{../../formal/Paper7/DNNFOriginalPublicClauseMachine.lean}{Machine
+\PaperLeanSource{DNNFOriginalPublicClauseMachine.lean}{Machine
 and model equivalence}
 
 \textbf{Theorem B39a (original structural events and normalized bag
@@ -10096,7 +10096,7 @@ work tapes. It halts with all \(T\) postorder bits on its output tape
 and three counter heads at \(a,T,w\). Its clock is at most
 \(3(a+w+L)+2a+2w+3L+L(7a+30)+4T+11\). The bound counts input rewind,
 prefix-file rewind and every push and pop of the tree parser.
-\href{../../formal/Paper7/DNNFOriginalPublicRawPostorder.lean}{Raw
+\PaperLeanSource{DNNFOriginalPublicRawPostorder.lean}{Raw
 source to postorder}
 
 Each leaf pushes its left-to-right ordinal. At an attachment the top two
@@ -10112,11 +10112,11 @@ length writes every bit of the ordinal stack at every event, including
 the next unused ordinal, and halts in time polynomial in \(T+1\). Each
 stored bit has a fixed address indexed by time, stack position and
 candidate ordinal.
-\href{../../formal/Paper7/DNNFOriginalPublicNodeRecords.lean}{Normalized
+\PaperLeanSource{DNNFOriginalPublicNodeRecords.lean}{Normalized
 row circuits} ·
-\href{../../formal/Paper7/DNNFOriginalPublicOriginEvents.lean}{Event
+\PaperLeanSource{DNNFOriginalPublicOriginEvents.lean}{Event
 offsets} ·
-\href{../../formal/Paper7/DNNFOriginalPublicOriginHardware.lean}{Ordinary
+\PaperLeanSource{DNNFOriginalPublicOriginHardware.lean}{Ordinary
 stack computation}
 
 \textbf{Theorem B39b (the original file computes all normalized bag
@@ -10130,9 +10130,9 @@ start transition writes the tape marker. The structural parser and the
 table program share the computed postorder file and the measured lengths
 through fixed physical ports. The time bound includes preparing those
 ports and running both machines.
-\href{../../formal/Paper7/DNNFOriginalPublicOriginHandoff.lean}{Physical
+\PaperLeanSource{DNNFOriginalPublicOriginHandoff.lean}{Physical
 handoff} ·
-\href{../../formal/Paper7/DNNFOriginalPublicOriginUniform.lean}{Original
+\PaperLeanSource{DNNFOriginalPublicOriginUniform.lean}{Original
 input and terminal operand table}
 
 The partition into visible and hidden variables is original public
@@ -10145,7 +10145,7 @@ occupy exactly \(3a+a_V+w+6\) bits. The parser checks the two widths and
 the partition endpoint. It then reads the original bags and clauses and
 recovers exactly B30's public records for their erased shape and their
 actual lengths.
-\href{../../formal/Paper7/DNNFOriginalProjectionHeader.lean}{Partition
+\PaperLeanSource{DNNFOriginalProjectionHeader.lean}{Partition
 header, exact size and round trip}
 
 \textbf{Theorem B39c (physically addressed normalized row descriptors).}
@@ -10156,9 +10156,9 @@ edge step, pass, join), the one-hot child and parent ordinals, and the
 one-hot intermediate edge slot. An absent parent has an all-zero parent
 field. These fields are stored at addresses indexed directly by the
 normalized row, field and candidate.
-\href{../../formal/Paper7/DNNFOriginalPublicOriginSearch.lean}{Row order
+\PaperLeanSource{DNNFOriginalPublicOriginSearch.lean}{Row order
 and exhaustive search} ·
-\href{../../formal/Paper7/DNNFOriginalPublicNormalizedHardware.lean}{Original-file
+\PaperLeanSource{DNNFOriginalPublicNormalizedHardware.lean}{Original-file
 terminal fields}
 
 For a candidate source time \(t\) the machine reads the actual count
@@ -10173,9 +10173,9 @@ and the public cutoff from the same partitioned file. It compares all
 every legal name when the visible endpoint is \(2^a\). Its only unary
 parameters are the field width, the two file positions and the file
 length.
-\href{../../formal/Paper7/DNNFOriginalPublicOriginQuery.lean}{Physical
+\PaperLeanSource{DNNFOriginalPublicOriginQuery.lean}{Physical
 row formulas} ·
-\href{../../formal/Paper7/DNNFOriginalProjectionCompare.lean}{Sparse
+\PaperLeanSource{DNNFOriginalProjectionCompare.lean}{Sparse
 partition comparison}
 
 \textbf{Theorem B39d (one shared tape for the original and normalized
@@ -10189,9 +10189,9 @@ slot, every original local truth row, and all seven normalized
 descriptor fields of B39c. This machine takes its six measurements on
 input. B38 and B39b give the independent original-file computations of
 the source tables and structural measurements.
-\href{../../formal/Paper7/DNNFOriginalPublicJointExecution.lean}{Fixed
+\PaperLeanSource{DNNFOriginalPublicJointExecution.lean}{Fixed
 machine and complete terminal data} ·
-\href{../../formal/Paper7/DNNFOriginalPublicRawNames.lean}{Source
+\PaperLeanSource{DNNFOriginalPublicRawNames.lean}{Source
 meaning of every sorted name and truth bit}
 
 \textbf{Proof.} Present the same original symbols to the parser of B39a
@@ -10203,11 +10203,11 @@ configuration stays fixed through the end of its charged interval. The
 third stage reads the actual postorder tape, computes the normalized
 descriptors, and preserves all earlier arrays. Each original bag or
 local truth bit lies within the second tableau's represented interval.
-\href{../../formal/Paper7/DNNFOriginalPublicPairedTableau.lean}{Joint
+\PaperLeanSource{DNNFOriginalPublicPairedTableau.lean}{Joint
 run from the same bytes} ·
-\href{../../formal/Paper7/DNNFOriginalPublicRawBounds.lean}{Address
+\PaperLeanSource{DNNFOriginalPublicRawBounds.lean}{Address
 bounds} ·
-\href{../../formal/Paper7/DNNFOriginalPublicJointBank.lean}{Preservation
+\PaperLeanSource{DNNFOriginalPublicJointBank.lean}{Preservation
 through normalization}
 
 Two sparse passes compute the intermediate coordinates of an edge with
@@ -10217,9 +10217,9 @@ second writes the sorted coordinates of \(C\setminus (D[0:h])\). Both
 passes use the actual input name bits and preserve their order. The
 fixed machine charges header and name reads, the row generator and the
 physical Boolean updates.
-\href{../../formal/Paper7/DNNFOriginalPublicStableBank.lean}{Sparse pass
+\PaperLeanSource{DNNFOriginalPublicStableBank.lean}{Sparse pass
 invariant} ·
-\href{../../formal/Paper7/DNNFOriginalPublicBridgeHardware.lean}{Both
+\PaperLeanSource{DNNFOriginalPublicBridgeHardware.lean}{Both
 coordinate banks on a real machine}
 
 \textbf{Theorem B39e (normalized coordinates from the shared original
@@ -10232,7 +10232,7 @@ partial bag \(C\setminus D[0:h]\). The original bytes, original local
 truth values and normalized descriptors remain readable on its terminal
 tape. All outputs of one invocation share a clock of at most
 \(C_0(n_0+2^w+1)^e\) genuine transitions.
-\href{../../formal/Paper7/DNNFOriginalPublicAllBankHardware.lean}{Complete
+\PaperLeanSource{DNNFOriginalPublicAllBankHardware.lean}{Complete
 fixed machine}
 
 The program uses each row's one-hot child and parent fields to select
@@ -10243,11 +10243,11 @@ row and stage. Earlier windows retain their data throughout these loops.
 The interval formulas charge at most \(2(w+1)w(a+1)\) persistent bits
 per pair of sparse passes. Boolean-expression scratch is counted by the
 ordinary program's running-time bound.
-\href{../../formal/Paper7/DNNFOriginalPublicRoutedBanks.lean}{Actual
+\PaperLeanSource{DNNFOriginalPublicRoutedBanks.lean}{Actual
 bank selection} ·
-\href{../../formal/Paper7/DNNFOriginalPublicEdgeWindows.lean}{Interval
+\PaperLeanSource{DNNFOriginalPublicEdgeWindows.lean}{Interval
 calculation} ·
-\href{../../formal/Paper7/DNNFOriginalPublicEdgeSweep.lean}{All stages
+\PaperLeanSource{DNNFOriginalPublicEdgeSweep.lean}{All stages
 in one execution}
 
 \textbf{Theorem B39f (each bit of the original normalized plan).} Under
@@ -10256,7 +10256,7 @@ machine computes every field of every normalized plan record. At each
 valid row and typed field address its terminal bit equals the value of
 that field in the indexed original plan. The time is at most
 \(C(n_0+2^w+1)^e\).
-\href{../../formal/Paper7/DNNFOriginalPublicNormalizedFiles.lean}{Fixed
+\PaperLeanSource{DNNFOriginalPublicNormalizedFiles.lean}{Fixed
 machine and exact record identity}
 
 The machine stores four rectangles for coordinates, edge labels, node
@@ -10267,9 +10267,9 @@ reads the table of clauses assigned to its original source bag. The row
 identity follows by applying these bit equalities along the original
 tree's postorder traversal, including the final bridge to the empty
 root.
-\href{../../formal/Paper7/DNNFOriginalPublicRecordMemory.lean}{Terminal
+\PaperLeanSource{DNNFOriginalPublicRecordMemory.lean}{Terminal
 rectangles} ·
-\href{../../formal/Paper7/DNNFOriginalPublicRecordReference.lean}{Original
+\PaperLeanSource{DNNFOriginalPublicRecordReference.lean}{Original
 source fields}
 
 \textbf{Theorem B39g (all normalized records from the original file).}
@@ -10278,7 +10278,7 @@ B34 file as its sole data. Within \(C(n_0+2^w+1)^e\) transitions it
 halts and its terminal tape contains every typed field at every valid
 row of the original normalized plan, with the bit values of B39f. The
 clock covers the source scans, table generation and execution.
-\href{../../formal/Paper7/DNNFOriginalPublicOriginalRecords.lean}{Original-file
+\PaperLeanSource{DNNFOriginalPublicOriginalRecords.lean}{Original-file
 statement and field identity}
 
 The first scan counts input symbols and emits records for the payload
@@ -10292,11 +10292,11 @@ the original payload beyond the output window, then writes each tag's
 eight physical tracks, including the two unary header sections. Its
 output agrees at every represented cell with the original input of both
 B39d readers.
-\href{../../formal/Paper7/DNNFOriginalPublicMeasuredHeads.lean}{Measured
+\PaperLeanSource{DNNFOriginalPublicMeasuredHeads.lean}{Measured
 heads} ·
-\href{../../formal/Paper7/DNNFOriginalPublicRawExecutor.lean}{Single
+\PaperLeanSource{DNNFOriginalPublicRawExecutor.lean}{Single
 physical execution} ·
-\href{../../formal/Paper7/DNNFOriginalPublicByteSource.lean}{Byte
+\PaperLeanSource{DNNFOriginalPublicByteSource.lean}{Byte
 equality}
 
 \textbf{Theorem B39h (the complete gate bus from the original file).}
@@ -10306,7 +10306,7 @@ writes the gate kind, polarity, variable bits and both child gate
 indices. It also writes the index of the root gate. At halt every one of
 these physical bits equals the corresponding output of the original
 nice-decomposition compiler. The clock is at most \(C(n_0+2^w+1)^e\).
-\href{../../formal/Paper7/DNNFOriginalPublicGateBus.lean}{Full gate-bus
+\PaperLeanSource{DNNFOriginalPublicGateBus.lean}{Full gate-bus
 theorem}
 
 The postorder stack contains the actual roots of completed subtrees. A
@@ -10317,11 +10317,11 @@ forgotten-variable bit. A bounded scan identifies the resulting node and
 mask, then reads the bits of its actual predecessor gate number. The
 five gate templates write these fields into one rectangular work area.
 Every operand address lies in a previously generated area.
-\href{../../formal/Paper7/DNNFOriginalPublicAbsoluteTime.lean}{Stack
+\PaperLeanSource{DNNFOriginalPublicAbsoluteTime.lean}{Stack
 invariant} ·
-\href{../../formal/Paper7/DNNFOriginalPublicGatePointers.lean}{Child
+\PaperLeanSource{DNNFOriginalPublicGatePointers.lean}{Child
 gate address} ·
-\href{../../formal/Paper7/DNNFOriginalPublicGateGrid.lean}{Field
+\PaperLeanSource{DNNFOriginalPublicGateGrid.lean}{Field
 enumeration}
 
 \textbf{Theorem B39i (the original CNF and its live gate marks).} The
@@ -10331,9 +10331,9 @@ exactly when \(F(z)\) holds. A fixed extension of the machine computes
 the original live mark for every target gate while retaining all gate
 fields. It starts on the same B34 file and halts within
 \(C(n_0+2^w+1)^e\) actual steps.
-\href{../../formal/Paper7/DNNFOriginalPublicModelDAG.lean}{Original CNF
+\PaperLeanSource{DNNFOriginalPublicModelDAG.lean}{Original CNF
 equivalence} ·
-\href{../../formal/Paper7/DNNFOriginalPublicMarkedDAG.lean}{Marked
+\PaperLeanSource{DNNFOriginalPublicMarkedDAG.lean}{Marked
 terminal tape}
 
 Each measured bag ordinal selects the named bag at that site. Padding a
@@ -10344,11 +10344,11 @@ the next pass writes its satisfiability bit and a reachability bit for
 every candidate target. At an AND gate a path through one child requires
 the other child to be satisfiable. Reading the column at the true root
 gives the original context mark.
-\href{../../formal/Paper7/DNNFOriginalPublicSiteNumbers.lean}{Bag
+\PaperLeanSource{DNNFOriginalPublicSiteNumbers.lean}{Bag
 ordinals} ·
-\href{../../formal/Paper7/DNNFOriginalPublicSourceRows.lean}{Source
+\PaperLeanSource{DNNFOriginalPublicSourceRows.lean}{Source
 relations} ·
-\href{../../formal/Paper7/DNNFOriginalPublicMarkTable.lean}{Mark table}
+\PaperLeanSource{DNNFOriginalPublicMarkTable.lean}{Mark table}
 
 \textbf{Theorem B39j (one ordinary compiler from the original projection
 file).} Let \(F\) have a proper original decomposition with \(B\) bags
@@ -10361,9 +10361,9 @@ control, all heads at zero and every work tape blank. For some absolute
 back at zero. The complete occupied output, including zero bits, parses
 to the original DAG format with \(5[B(w+3)-1]2^w\) gates and a final
 root index. All output cells outside that file are blank.
-\href{../../formal/Paper7/DNNFOriginalPublicCompiler.lean}{Single
+\PaperLeanSource{DNNFOriginalPublicCompiler.lean}{Single
 original-file theorem} ·
-\href{../../formal/Paper7/DNNFOriginalPublicBinarySource.lean}{Initial
+\PaperLeanSource{DNNFOriginalPublicBinarySource.lean}{Initial
 tape theorem}
 
 The compiler builds a decomposable, deterministic DAG for \(F\). In
@@ -10378,13 +10378,13 @@ literal address with the retained cutoff, uses the live mark when the
 mode selects it, and writes the size header, the fields of each selected
 gate and the root. The clock covers both input passes, generation,
 selection, file writing and head return.
-\href{../../formal/Paper7/DNNFOriginalPublicWholeGeometry.lean}{Source
+\PaperLeanSource{DNNFOriginalPublicWholeGeometry.lean}{Source
 dimensions} ·
-\href{../../formal/Paper7/DNNFOriginalPublicPartitionCopy.lean}{Partition
+\PaperLeanSource{DNNFOriginalPublicPartitionCopy.lean}{Partition
 fields} ·
-\href{../../formal/Paper7/DNNFOriginalPublicFileSelection.lean}{Exact
+\PaperLeanSource{DNNFOriginalPublicFileSelection.lean}{Exact
 output file} ·
-\href{../../formal/Paper7/DNNFOriginalPublicProjectionTruth.lean}{Projected
+\PaperLeanSource{DNNFOriginalPublicProjectionTruth.lean}{Projected
 semantics}
 
 \section{An explicit modular family with an internally proved
@@ -10413,8 +10413,8 @@ independent of \(N\), including even moduli and the one-point square.
 For a negative integer modulus \(M\), the same inequality follows by
 taking \(N=|M|\): the ideals \((M)\) and \((|M|)\) of \(\mathbb Z\) are
 equal, so the quotient and every stated modular action are unchanged.
-\href{../../formal/Paper7/DNNFExplicitActions.lean}{Actual modular
-actions} · \href{../../formal/Paper7/DNNFExplicitGap.lean}{Spectral
+\PaperLeanSource{DNNFExplicitActions.lean}{Actual modular
+actions} · \PaperLeanSource{DNNFExplicitGap.lean}{Spectral
 inequality}
 
 \textbf{Proof.} Let \(\widehat f\) be the unnormalized two-dimensional
@@ -10427,8 +10427,8 @@ disjoint and each map is injective. The two images of a central point
 have both coordinates strictly between \(-N/2\) and \(N/2\), so
 reduction modulo \(N\) preserves this joint injection. This includes
 points on the axes.
-\href{../../formal/Paper7/DNNFExplicitQuadrants.lean}{Integer sectors} ·
-\href{../../formal/Paper7/DNNFExplicitCentral.lean}{No wrapping and the
+\PaperLeanSource{DNNFExplicitQuadrants.lean}{Integer sectors} ·
+\PaperLeanSource{DNNFExplicitCentral.lean}{No wrapping and the
 joint injection}
 
 For any complex \(a,b\), \(3|a|^2\le12|a-b|^2+4|b|^2\), since the
@@ -10442,10 +10442,10 @@ therefore \(2H\) is bounded by the two shift energies after Fourier
 transformation. The finite character calculation also proves the exact
 inverse-transpose action of every shear and the exact multiplier for
 each shift. Parseval and nonnegativity now give the displayed constant
-6. \href{../../formal/Paper7/DNNFExplicitFourier.lean}{Finite Parseval
-and characters} · \href{../../formal/Paper7/DNNFExplicitTail.lean}{Tail
+6. \PaperLeanSource{DNNFExplicitFourier.lean}{Finite Parseval
+and characters} · \PaperLeanSource{DNNFExplicitTail.lean}{Tail
 estimate} ·
-\href{../../formal/Paper7/DNNFExplicitPartialEnergy.lean}{Partial-support
+\PaperLeanSource{DNNFExplicitPartialEnergy.lean}{Partial-support
 energy estimate} \ensuremath{\blacksquare}
 
 \textbf{Theorem B41 (actual simple graph and every balanced cut).} Join
@@ -10462,10 +10462,10 @@ set's cardinality. Summing ten labels and applying B40 gives
 \(2N^2/9\le120|E(S,V_N\setminus S)|\). The definition symmetrizes the
 labels and erases each vertex from its own adjacency list, proving the
 simple-graph and degree claims.
-\href{../../formal/Paper7/DNNFExplicitIndicator.lean}{Centered
+\PaperLeanSource{DNNFExplicitIndicator.lean}{Centered
 indicators} ·
-\href{../../formal/Paper7/DNNFExplicitGraph.lean}{Executable adjacency}
-· \href{../../formal/Paper7/DNNFExplicitCuts.lean}{Balanced-cut bound}
+\PaperLeanSource{DNNFExplicitGraph.lean}{Executable adjacency}
+· \PaperLeanSource{DNNFExplicitCuts.lean}{Balanced-cut bound}
 \ensuremath{\blacksquare}
 
 \textbf{Theorem B42 (the printed ordinary formula and its central
@@ -10479,8 +10479,8 @@ one original unit pin per vertex. This gives a width-two ordinary CNF
 at most \(70N^2+1\) gates and computes this same count bit. The list
 retains duplicate edge occurrences and charges them individually;
 deleted self-loops contribute no clause.
-\href{../../formal/Paper7/DNNFExplicitLists.lean}{Public vertex and edge
-enumeration} · \href{../../formal/Paper7/DNNFExplicitCNF.lean}{CNF,
+\PaperLeanSource{DNNFExplicitLists.lean}{Public vertex and edge
+enumeration} · \PaperLeanSource{DNNFExplicitCNF.lean}{CNF,
 exact model count and executable NAND program}
 
 \textbf{Theorem B43 (explicit-family separation and induced matchings).}
@@ -10502,7 +10502,7 @@ polynomial divided by a fixed-base exponential, with the quantifiers
 over witness types and competing DAGs retained. B7 supplies the first
 inequality. The matching proof greedily removes at most
 \(2(20+1)20=840\) cross edges per retained edge and uses B41.
-\href{../../formal/Paper7/DNNFExplicitSeparation.lean}{Finite and
+\PaperLeanSource{DNNFExplicitSeparation.lean}{Finite and
 asymptotic separation}
 
 The enumeration and NAND compiler above are executable definitions. The
@@ -10532,11 +10532,11 @@ The explicit NAND compiler for this list has at most \(28N^2+1\) gates.
 Every existential decomposable shared DAG for this same count bit
 satisfies the B43 exponential inequality, with the already proved
 conservative constants \(J_*\) and \(a_*\).
-\href{../../formal/Paper7/DNNFExplicitFourGenerators.lean}{Four-map
+\PaperLeanSource{DNNFExplicitFourGenerators.lean}{Four-map
 equality and degree} ·
-\href{../../formal/Paper7/DNNFExplicitPrintedSemantics.lean}{Exact
+\PaperLeanSource{DNNFExplicitPrintedSemantics.lean}{Exact
 printed-edge semantics} ·
-\href{../../formal/Paper7/DNNFExplicitPrintedFormula.lean}{Ordinary
+\PaperLeanSource{DNNFExplicitPrintedFormula.lean}{Ordinary
 formula, central program and separation}
 
 For the four stated maps, a tabulation at a vertex \((x,y)\) visits the
@@ -10590,11 +10590,11 @@ presence track distinguishes either bit from blank. The input is binary;
 the unary output convention makes this an explicit polynomial-size
 record encoding. The bound is polynomial in the graph order, not in the
 binary length of \(N\).
-\href{../../formal/Paper7/DNNFExplicitGeneratorStages.lean}{Binary
+\PaperLeanSource{DNNFExplicitGeneratorStages.lean}{Binary
 loading and stage placement} ·
-\href{../../formal/Paper7/DNNFExplicitGeneratorMachine.lean}{Complete
+\PaperLeanSource{DNNFExplicitGeneratorMachine.lean}{Complete
 physical run and halt} ·
-\href{../../formal/Paper7/DNNFExplicitUniformBound.lean}{Uniform
+\PaperLeanSource{DNNFExplicitUniformBound.lean}{Uniform
 polynomial bound}
 
 \textbf{Proof.} The loader doubles a unary counter and adds the next
@@ -10621,9 +10621,9 @@ file is the edge component of \(\widehat\Psi_N\), not a separate graph
 with an assumed correspondence. \path|read_unary| proves each field
 parse with an arbitrary remaining suffix; \path|read_edge| composes all
 four fields; \path|actual_file| proves the complete decoded list.
-\href{../../formal/Paper7/DNNFExplicitPrintedDecoder.lean}{Decoder and
+\PaperLeanSource{DNNFExplicitPrintedDecoder.lean}{Decoder and
 exact round trip} ·
-\href{../../formal/Paper7/DNNFExplicitPrintedFormula.lean}{Generated-file/ordinary-CNF
+\PaperLeanSource{DNNFExplicitPrintedFormula.lean}{Generated-file/ordinary-CNF
 link}
 
 \textbf{Theorem B47 (uniform generation of the full central circuit).}
@@ -10649,13 +10649,13 @@ No claim that this encoding has \(O(N^2\log N)\) bit length is needed
 for the proved polynomial uniformity. The compiler uses the finite
 binary program-counter encoding, with a control width equal to the
 ceiling base-two logarithm of its fixed number of labels.
-\href{../../formal/Paper7/DNNFExplicitCircuitRecords.lean}{Gate records
+\PaperLeanSource{DNNFExplicitCircuitRecords.lean}{Gate records
 and exact semantics} ·
-\href{../../formal/Paper7/DNNFExplicitCircuitEmitter.lean}{Physical
+\PaperLeanSource{DNNFExplicitCircuitEmitter.lean}{Physical
 record emitter} ·
-\href{../../formal/Paper7/DNNFExplicitCircuitProgram.lean}{All
+\PaperLeanSource{DNNFExplicitCircuitProgram.lean}{All
 earlier-operand checks and full counter run} ·
-\href{../../formal/Paper7/DNNFExplicitUniformCircuit.lean}{Original-binary-input
+\PaperLeanSource{DNNFExplicitUniformCircuit.lean}{Original-binary-input
 machine, halt, decoder and original-CNF meaning}
 
 The reusable loop proof accepts an edge printer only together with its
@@ -10678,9 +10678,9 @@ respectively all four coordinates of every edge or the opcode and both
 operand fields of every original NAND row. The decoded NAND output on
 every Boolean input is the count bit of the original pinned formula of
 B44.
-\href{../../formal/Paper7/DNNFExplicitCompactOriginal.lean}{Original
+\PaperLeanSource{DNNFExplicitCompactOriginal.lean}{Original
 ordinary machines, decoding and count} ·
-\href{../../formal/Paper7/DNNFExplicitCompactTraversal.lean}{Finite
+\PaperLeanSource{DNNFExplicitCompactTraversal.lean}{Finite
 counter programs for the four maps}
 
 Write \(h(a)=2\lceil\log_2(a+1)\rceil+1\). The edge file has at most
@@ -10692,10 +10692,10 @@ length word. The next phase counts the retained rows, writes the
 appropriate binary header, and runs the four generators again to emit
 the fields. Each modular sum is below \(2N\) and is reduced by one
 conditional subtraction.
-\href{../../formal/Paper7/DNNFExplicitCompactMachine.lean}{Binary
+\PaperLeanSource{DNNFExplicitCompactMachine.lean}{Binary
 loading and physical handoff} ·
-\href{../../formal/Paper7/DNNFExplicitCompactPrinters.lean}{Record
-programs} · \href{../../formal/Paper7/DNNFExplicitCompactSize.lean}{Bit
+\PaperLeanSource{DNNFExplicitCompactPrinters.lean}{Record
+programs} · \PaperLeanSource{DNNFExplicitCompactSize.lean}{Bit
 counts}
 
 \textbf{Theorem B49 (the original signed CNF on its physical input).}
@@ -10714,11 +10714,11 @@ the unary field width \(B=\lceil\log_2(n+(n+E)+1)\rceil\), the two
 positive edge clauses. It writes the variable pointers most-significant
 bit first. The original indexed CNF parser recovers exactly those
 variables and clauses and leaves every appended suffix intact.
-\href{../../formal/Paper7/DNNFExplicitPinnedSource.lean}{Actual input
+\PaperLeanSource{DNNFExplicitPinnedSource.lean}{Actual input
 and machine} ·
-\href{../../formal/Paper7/DNNFExplicitPinnedLayout.lean}{Measured
+\PaperLeanSource{DNNFExplicitPinnedLayout.lean}{Measured
 layout} ·
-\href{../../formal/Paper7/DNNFExplicitPinnedFormula.lean}{Canonical
+\PaperLeanSource{DNNFExplicitPinnedFormula.lean}{Canonical
 parser, model count and bit bound}
 
 The private bit \(z_i\) occupies position \(3B+1+i(B+3)+2\), counted
@@ -10730,9 +10730,9 @@ width at most two and \(n+2E\le9n\) literal occurrences. Its model count
 is one exactly when every edge meets a true endpoint; otherwise it is
 zero. With \(D=\lceil\log_2(6n+1)\rceil\), the entire file has at most
 \(3D+1+5n+9n(D+2)\) bits.
-\href{../../formal/Paper7/DNNFExplicitPinnedSignLocations.lean}{Individual
+\PaperLeanSource{DNNFExplicitPinnedSignLocations.lean}{Individual
 sign positions and invariance of all other bytes} ·
-\href{../../formal/Paper7/DNNFExplicitPinnedBytes.lean}{Literal file
+\PaperLeanSource{DNNFExplicitPinnedBytes.lean}{Literal file
 contents}
 
 \textbf{Theorem B50 (the marked and reflected observations on one signed
@@ -10748,13 +10748,13 @@ the source's fixed layer cutoff, the padded host has at most
 \(3(2^{131072}+2\cdot512\cdot64^4)(24n+2)\) physical wire positions and
 its size is independent of the signs. Changing the sign indexed by \(i\)
 changes only the tensor at the corresponding unit site.
-\href{../../formal/Paper7/DNNFExplicitNativeCarrier.lean}{Original
+\PaperLeanSource{DNNFExplicitNativeCarrier.lean}{Original
 incidence rows and their order} ·
-\href{../../formal/Paper7/DNNFExplicitNativeOwners.lean}{Exact incidence
+\PaperLeanSource{DNNFExplicitNativeOwners.lean}{Exact incidence
 bound} ·
-\href{../../formal/Paper7/DNNFExplicitNativeAllocation.lean}{Shared
+\PaperLeanSource{DNNFExplicitNativeAllocation.lean}{Shared
 placement and linear size} ·
-\href{../../formal/Paper7/DNNFExplicitNativePins.lean}{Private tensors
+\PaperLeanSource{DNNFExplicitNativePins.lean}{Private tensors
 and contraction}
 
 On this single padded host, every marked first child is divisible by
@@ -10770,9 +10770,9 @@ statement even before summing. The first-fit and the observation
 identities are proved at the level of finite layouts. A transition bound
 for a machine writing all numbered pad sites and both layouts calls for
 a separate serialization argument.
-\href{../../formal/Paper7/DNNFExplicitNativeMenus.lean}{Both
+\PaperLeanSource{DNNFExplicitNativeMenus.lean}{Both
 observations and the original word width} ·
-\href{../../formal/Paper7/DNNFExplicitNativeSurvivors.lean}{Bijection on
+\PaperLeanSource{DNNFExplicitNativeSurvivors.lean}{Bijection on
 complete assignments}
 
 \textbf{Theorem B51 (recovering each public reservation from the bare
@@ -10787,9 +10787,9 @@ both endpoint names for every ordered literal, and runs first fit. It
 writes a standard binary file, returns the output head to zero and halts
 within a fixed polynomial in the original input length. The output
 retains zero-valued cells along with one-valued cells.
-\href{../../formal/Paper7/PermissionBareHeaderFile.lean}{Bare-header
+\PaperLeanSource{PermissionBareHeaderFile.lean}{Bare-header
 machine for an arbitrary four-parameter continuation} ·
-\href{../../formal/Paper7/PermissionBarePackingFile.lean}{Full returned
+\PaperLeanSource{PermissionBarePackingFile.lean}{Full returned
 allocation bank}
 
 For each original wire and each of its two ends, the returned file
@@ -10800,11 +10800,11 @@ same bucket, the second end receives the extra unit offset. Thus
 distinct occurrences of a repeated edge retain their own slots through
 the entire byte-to-segment calculation. The signed padding components
 require a further enumeration on this reservation array.
-\href{../../formal/Paper7/DNNFExplicitNativeSourceEndpoints.lean}{Literal
+\PaperLeanSource{DNNFExplicitNativeSourceEndpoints.lean}{Literal
 order and numerical owner equality} ·
-\href{../../formal/Paper7/DNNFExplicitNativeFileRun.lean}{Original
+\PaperLeanSource{DNNFExplicitNativeFileRun.lean}{Original
 signed input and standard output} ·
-\href{../../formal/Paper7/DNNFExplicitNativeRecoveredSlots.lean}{Recovery
+\PaperLeanSource{DNNFExplicitNativeRecoveredSlots.lean}{Recovery
 of the complete typed segment}
 
 \textbf{Theorem B52 (both vacancy tables on the original signed file).}
@@ -10819,9 +10819,9 @@ unmarked hiding half has \(2R\) seat positions. The program scans all of
 them in column, row, ordinal order. It computes its seven integer
 parameters from the source, retains the original first-fit bank, and
 preserves the first vacancy table while writing the second.
-\href{../../formal/Paper7/PermissionBareLayoutDimensions.lean}{Measured
+\PaperLeanSource{PermissionBareLayoutDimensions.lean}{Measured
 postprocessor and input-length bound} ·
-\href{../../formal/Paper7/DNNFExplicitNativeVacantFile.lean}{One
+\PaperLeanSource{DNNFExplicitNativeVacantFile.lean}{One
 ordinary binary output on the original signed graph}
 
 For short labels \(r,c\), the occupied full cell has coordinates
@@ -10834,11 +10834,11 @@ two ends in the same column. Its vacancy count at every column boundary
 is even, so pairing successive vacancy ranks respects the full column
 label. These ranks determine the ordinary pad addresses before the
 remaining signed marker and reflected slot fields are serialized.
-\href{../../formal/Paper7/PermissionBareOccupied.lean}{Occupied
+\PaperLeanSource{PermissionBareOccupied.lean}{Occupied
 intervals} ·
-\href{../../formal/Paper7/DNNFExplicitNativeSegmentOrder.lean}{Explicit
+\PaperLeanSource{DNNFExplicitNativeSegmentOrder.lean}{Explicit
 finite indexing of the free segments} ·
-\href{../../formal/Paper7/PermissionBareColumnHoles.lean}{Baseline
+\PaperLeanSource{PermissionBareColumnHoles.lean}{Baseline
 column parity}
 
 \textbf{Theorem B53 (the common signed component number and its two
@@ -10855,9 +10855,9 @@ indexed by its free segment's prefix rank and one further bit. Equating
 these dense numbers transports the signs and fixes both ends of every
 original occurrence. The two resulting layouts act on the same original
 subdivision and the same signed extension.
-\href{../../formal/Paper7/DNNFExplicitNativeCanonicalNames.lean}{Canonical
+\PaperLeanSource{DNNFExplicitNativeCanonicalNames.lean}{Canonical
 finite numberings} ·
-\href{../../formal/Paper7/DNNFExplicitNativeChartSizes.lean}{Exact
+\PaperLeanSource{DNNFExplicitNativeChartSizes.lean}{Exact
 component counts and chart dimensions}
 
 On this numbering the entire marked deformation is divisible by
@@ -10872,11 +10872,11 @@ carry, and reads the final bit. A separate bounded formula applies the
 packet turn to every radix-64 digit, including all six bits of each
 symbol. Together with B52 these computations supply inputs to the
 serializer for the complete physical seat records.
-\href{../../formal/Paper7/DNNFExplicitNativeCanonicalMenus.lean}{Both
+\PaperLeanSource{DNNFExplicitNativeCanonicalMenus.lean}{Both
 observations and the assignment bijection} ·
-\href{../../formal/Paper7/DNNFExplicitNativePublicParity.lean}{Physical
+\PaperLeanSource{DNNFExplicitNativePublicParity.lean}{Physical
 marker-sign test} ·
-\href{../../formal/Paper7/PermissionBareTurnWord.lean}{Physical
+\PaperLeanSource{PermissionBareTurnWord.lean}{Physical
 packet-word turn}
 
 \textbf{Theorem B54 (complete physical table of the exposing layout).} A
@@ -10889,11 +10889,11 @@ word. The machine returns the output head to zero and halts in a fixed
 polynomial in the original file length. A separate ordinary machine on
 the same source prints all \(2S\) endpoints of the unmarked hiding half,
 in its induced component order.
-\href{../../formal/Paper7/DNNFExplicitNativeExposedFile.lean}{Complete
+\PaperLeanSource{DNNFExplicitNativeExposedFile.lean}{Complete
 exposing output on the bare signed input} ·
-\href{../../formal/Paper7/DNNFExplicitNativeHalfFile.lean}{Unmarked half
+\PaperLeanSource{DNNFExplicitNativeHalfFile.lean}{Unmarked half
 output} ·
-\href{../../formal/Paper7/DNNFExplicitNativeAddressWidth.lean}{Physical
+\PaperLeanSource{DNNFExplicitNativeAddressWidth.lean}{Physical
 bit-width inequality}
 
 Each exposing word represents \((cW+r)4R+e\), where \(r,c\) are the full
@@ -10909,11 +10909,11 @@ slot \(x\) to \(T-1-x\). The bounded code computes both word numbers
 digit by digit and uses quotient and remainder to split the segment
 number. The additive width constant follows from the fixed minimum layer
 of the original construction and the proved linear mass bound.
-\href{../../formal/Paper7/PermissionBareExposureField.lean}{Complete
+\PaperLeanSource{PermissionBareExposureField.lean}{Complete
 turn and change of direction} ·
-\href{../../formal/Paper7/PermissionBareExposureWords.lean}{Ordered
+\PaperLeanSource{PermissionBareExposureWords.lean}{Ordered
 words on both ends} ·
-\href{../../formal/Paper7/PermissionBareWholeFile.lean}{One code for all
+\PaperLeanSource{PermissionBareWholeFile.lean}{One code for all
 twelve cases}
 
 \textbf{Theorem B55 (the complete shared signed host from the original
@@ -10926,9 +10926,9 @@ and the signs. Each tape position of the output carries an occupancy
 mark, including a zero data bit. The signed CNF retains its B49 sign
 positions. The table following that prefix is the same for every choice
 of those signs.
-\href{../../formal/Paper7/DNNFExplicitNativeSourceCost.lean}{Ordinary
+\PaperLeanSource{DNNFExplicitNativeSourceCost.lean}{Ordinary
 machine on the private word and complete file length} ·
-\href{../../formal/Paper7/DNNFExplicitNativeJoinedFile.lean}{Writer on
+\PaperLeanSource{DNNFExplicitNativeJoinedFile.lean}{Writer on
 the signed CNF}
 
 Writing \(w=B+131080\), record \(i\) occupies \(2w+1\) bits and
@@ -10947,13 +10947,13 @@ trailer and returns all the triples. The trailer has exactly \(M(2w+1)\)
 bits and the whole file has \(O(N^2\log(N+2))\) bits. Both observation
 identities and the term-by-term surviving assignment bijection of B53
 thus apply to the same file printed by this transducer.
-\href{../../formal/Paper7/DNNFExplicitNativeRecordDecoder.lean}{Exact
+\PaperLeanSource{DNNFExplicitNativeRecordDecoder.lean}{Exact
 decoder} ·
-\href{../../formal/Paper7/DNNFExplicitNativeCommonRows.lean}{Equality to
+\PaperLeanSource{DNNFExplicitNativeCommonRows.lean}{Equality to
 the two original seat maps} ·
-\href{../../formal/Paper7/DNNFExplicitNativeMarkerAddress.lean}{Marker
+\PaperLeanSource{DNNFExplicitNativeMarkerAddress.lean}{Marker
 addresses and signs} ·
-\href{../../formal/Paper7/DNNFExplicitNativeCanonicalMenus.lean}{Native
+\PaperLeanSource{DNNFExplicitNativeCanonicalMenus.lean}{Native
 observations on this host}
 
 \section{Preserving every numerical register while removing low
@@ -14885,9 +14885,9 @@ control. It does not replace an input tape, reset a work tape, rewind a
 head or supply a computed value. Taking the earliest first-phase halt
 and using stationary halting padding proves the bound for an arbitrary
 supplied first-phase clock.
-\href{../../formal/Paper7/WordMultiTapeSequential.lean}{Exact phase
+\PaperLeanSource{WordMultiTapeSequential.lean}{Exact phase
 switch} ·
-\href{../../formal/Paper7/WordMultiTapeComposition.lean}{Clocked and
+\PaperLeanSource{WordMultiTapeComposition.lean}{Clocked and
 halted composition}
 
 A reusable version distinguishes a caller's call state from its final
@@ -14900,7 +14900,7 @@ same-machine call/resume path of length at most \(t+2\). This path can
 be inserted into L6's adaptive-call plan. The caller still has to write
 each query, arrange the callee's real initial tape contents, and pay for
 later cleanup.
-\href{../../formal/Paper7/WordMultiTapeSubroutine.lean}{Repeated calls
+\PaperLeanSource{WordMultiTapeSubroutine.lean}{Repeated calls
 and returns}
 
 Injective placements of tapes and symbol tracks preserve these semantics
@@ -14911,9 +14911,9 @@ coordinates of a fixed background configuration and running the large
 machine gives precisely the same background filled with the small
 machine's actual final configuration. This permits stage composition
 through the output tape a preceding stage really wrote.
-\href{../../formal/Paper7/WordMultiTapeEmbedding.lean}{Tape and track
+\PaperLeanSource{WordMultiTapeEmbedding.lean}{Tape and track
 placement} ·
-\href{../../formal/Paper7/WordMultiTapePlacedState.lean}{Full-state
+\PaperLeanSource{WordMultiTapePlacedState.lean}{Full-state
 identity}
 
 \textbf{Proposition L13 (a charged binary-to-counter loader).} A fixed
@@ -14929,11 +14929,11 @@ representation of \(N\), loading and control handoff together cost at
 most \[\PaperFitMath[\linewidth]{\operatorname{bits}(N)(4N+3)+2.}\] The
 input tape is preserved. The resulting counter position is \(N\), not an
 assumed initial register value.
-\href{../../formal/Paper7/WordMultiTapeBinaryLoader.lean}{Concrete
+\PaperLeanSource{WordMultiTapeBinaryLoader.lean}{Concrete
 control and heads} ·
-\href{../../formal/Paper7/WordMultiTapeBinaryLoading.lean}{Exact digit
+\PaperLeanSource{WordMultiTapeBinaryLoading.lean}{Exact digit
 costs} ·
-\href{../../formal/Paper7/WordMultiTapeBinaryInput.lean}{Standard input
+\PaperLeanSource{WordMultiTapeBinaryInput.lean}{Standard input
 and initialization}
 
 \chapter{19. Euclidean cut prices and the whole-jet determinant
@@ -18169,7 +18169,7 @@ and Indyk, Theorem 1 and Proposition 23}.
 proof}\label{the-original-independent-poisson-conditioning-proof}
 
 The fixed-sample experiment in
-\href{../../../research_acceleration/normal_barriers.md}{the source NB2b
+\PaperLeanSource{NormalBarrierPoissonFixedSample.lean}{the Lean fixed-sample
 argument} draws exactly \(t=2^\ell\) independent uniform original words,
 with replacement. A bucket is good when exactly one \emph{draw} has its
 prefix and that draw has at least half the suffix coordinates zero. Two
@@ -20579,8 +20579,8 @@ such a one-way representation.
 depth}\label{a-genuine-uniform-compiler-with-zero-private-quotient-depth}
 
 The central Boolean-domain construction in
-\href{../../../research/native_precision_transport.md}{the
-precision-transport source} can be made as an actual ordinary-machine
+\PaperLeanSource{NativeBooleanUniformCompiler.lean}{the
+formal transport development} can be made as an actual ordinary-machine
 compiler. Fix an ordinary finite-control multitape machine \(M\), its
 initial control, a designated output tape and bit track, and a clock
 expression \(T(n)\) built from fixed natural constants, the original

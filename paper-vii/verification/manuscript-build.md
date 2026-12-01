@@ -13,6 +13,17 @@ reruns. The PDF has 553 A4 pages. All 504
 LaTeX labels were retained, all 31 numbered chapter
 headings were located in the bookmarks and body, and all
 385 internal link destinations were in range.
+The current PDF replaces 356 relative source-link annotations with
+HTTPS links to 277 Lean files at the pinned GitHub source commit
+`27436e5b0fa1afe6b5635ac8f177af4a81b59fc2`. Two references to unpublished notes now
+point directly to the corresponding formal treatments of fixed-sample
+Poisson conditioning and the uniform ordinary-machine compiler. The
+other 19 external link annotations are unchanged. The PDF was rebuilt
+from an empty auxiliary-file directory with the same offline toolchain.
+Only PDF pages 305 and 345 differ in extracted text or raster comparison;
+the changed text is the two reference labels. The table of contents and
+all 385 internal destinations are unchanged.
+
 The revised text was checked in the PDF and its target pages were rendered
 for inspection:
 
