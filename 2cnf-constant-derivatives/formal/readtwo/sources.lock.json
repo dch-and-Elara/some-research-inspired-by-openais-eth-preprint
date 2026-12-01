@@ -1,0 +1,1520 @@
+{
+  "external_direct_imports": {
+    "Init": {
+      "original_olean_sha256": "1385bebe46eb1353b63655ad3a6aec55cb2f27c7cb2b1b6dba6385505b60f640"
+    },
+    "Mathlib.Algebra.BigOperators.Group.Finset.Basic": {
+      "original_olean_sha256": "7f986837b165fdfd04a50cf5fd342f58af6308ca2a93ce13ea4106f48cfe2f21"
+    },
+    "Mathlib.Algebra.BigOperators.Group.Finset.Piecewise": {
+      "original_olean_sha256": "f46f33b592ceca9f8b066960a9d79938661efa8cf5c43ce6e195c0f4c69ac56d"
+    },
+    "Mathlib.Algebra.BigOperators.Group.Finset.Powerset": {
+      "original_olean_sha256": "8b3ed98ea7c18bc00b2536b370c03e30f3e03488834b51b694f9881a733a99b7"
+    },
+    "Mathlib.Algebra.BigOperators.Group.Finset.Sigma": {
+      "original_olean_sha256": "b905dcc00c37c9397dfc0c70f10a6ef2304544cde7ad2e97fc140cd1ff9b591b"
+    },
+    "Mathlib.Algebra.BigOperators.Ring.Finset": {
+      "original_olean_sha256": "a27e3658043e3eb03e1c69d42fb550675a9c1e022ee534c99c14d08694d3abfb"
+    },
+    "Mathlib.Algebra.MvPolynomial.CommRing": {
+      "original_olean_sha256": "84dad928e0b3e0ba6d10e74b50006a154652489f58e9f02814f575d1e4b6f33f"
+    },
+    "Mathlib.Algebra.Polynomial.BigOperators": {
+      "original_olean_sha256": "8128e20dc897169061afe13f5f77a5656817da4ea02335e4b2ee8e17bf4a8fb5"
+    },
+    "Mathlib.Algebra.Polynomial.Coeff": {
+      "original_olean_sha256": "944f3850feed33c5cac8eeb3a50b8f0b22524ee7523a94d8d58e458bf452d5d1"
+    },
+    "Mathlib.Algebra.Polynomial.Derivative": {
+      "original_olean_sha256": "33209782b6e97d49a2572950f3da965896aa0b3a43ba6f68c55cd8af5c1b6c57"
+    },
+    "Mathlib.Algebra.Ring.GeomSum": {
+      "original_olean_sha256": "e2431a18f5aa0b09f06fe69b92f0ac367ebe1783035e9e3cdb54c293d5680465"
+    },
+    "Mathlib.Algebra.Ring.Int.Parity": {
+      "original_olean_sha256": "78befe9a7b2ce24d85e8f5b9372ca87d95d04e758e3203a5c374aaf8858fd566"
+    },
+    "Mathlib.Data.Fin.Tuple.Basic": {
+      "original_olean_sha256": "a122d8f22799d31d73133e104c88067151362b8cd6ba65f0b92667480765fea0"
+    },
+    "Mathlib.Data.Finset.Card": {
+      "original_olean_sha256": "da4951d26d72c8842f23e35368bc739ef056d61065c1a723a514e46a14502041"
+    },
+    "Mathlib.Data.Fintype.Card": {
+      "original_olean_sha256": "3fd13eb1394d7df871be573e1a0719bab217630089a9d2101778c848625245eb"
+    },
+    "Mathlib.Data.Fintype.EquivFin": {
+      "original_olean_sha256": "68a2c79cced2c56a03bab85884a5705669879254a501d163c3110ee84f3f0e87"
+    },
+    "Mathlib.Data.Fintype.Pi": {
+      "original_olean_sha256": "e39b9f5fc37267c99f5aaa81be197510f25975a35fc27f0ec44a1bd0ba234511"
+    },
+    "Mathlib.Data.Fintype.Powerset": {
+      "original_olean_sha256": "8ad155e5825f38272f48756d4e70023b32bb899e4e8d8a368595cac6cd159695"
+    },
+    "Mathlib.Data.Fintype.Prod": {
+      "original_olean_sha256": "30fa63f06d0a5eabc5503c2a00d798bf45866e221823dc537e4c0a2eb5a2a698"
+    },
+    "Mathlib.Data.Fintype.Sigma": {
+      "original_olean_sha256": "7ae03ac9bbcaec4be5fe8256c539d55c3e1425dc310fb544914767ac72de99d4"
+    },
+    "Mathlib.Data.Int.Interval": {
+      "original_olean_sha256": "65255928c82cdaa82c2490fd54b78f90d14da1e3ac4c1835e709cecbd7c2f30f"
+    },
+    "Mathlib.Data.Int.ModEq": {
+      "original_olean_sha256": "277dfcc35250622544991a6a06981a74b64733c7423289876309c8e7977135b2"
+    },
+    "Mathlib.Data.List.Dedup": {
+      "original_olean_sha256": "e4df36a4768589463a810242ed9bb6a9e9d1d3c86671a8000b19b42196c9a8d0"
+    },
+    "Mathlib.Data.List.FinRange": {
+      "original_olean_sha256": "d1ee384833427acec0d0b8b8a7bfb3a0aa13582e03533eceb5ea33c0fd031302"
+    },
+    "Mathlib.Data.List.OfFn": {
+      "original_olean_sha256": "b42f290e065c309bb08d6012203befcd2d2c5a0fa420a0d44fed2b314a0cf127"
+    },
+    "Mathlib.Data.Nat.BinaryRec": {
+      "original_olean_sha256": "266ce088adeaaee44dd21fe97940dc29a00b064bf30cd322e835f1633676d59c"
+    },
+    "Mathlib.Data.Nat.Log": {
+      "original_olean_sha256": "50bbca450d5b20c7f58fc9fba85453cf10b01986d28651072f8d4c3bdcfaa748"
+    },
+    "Mathlib.Data.ZMod.Basic": {
+      "original_olean_sha256": "fc823cef16cb9b0dd1f0634800f8a1ed46d5a09cb784056180f6abf7f5cfc480"
+    },
+    "Mathlib.Data.ZMod.ValMinAbs": {
+      "original_olean_sha256": "f8b633cf2ed00913682b547a66170851d61df7570d14d428db97b305b7d91e78"
+    },
+    "Mathlib.FieldTheory.Finite.Basic": {
+      "original_olean_sha256": "e777e26c81f143916029c842c8ba3404bdc998694c8b8effafa6c9f57f4d6042"
+    },
+    "Mathlib.LinearAlgebra.Matrix.NonsingularInverse": {
+      "original_olean_sha256": "d0ed0287c4250dd2097e02959877f284381e5071e093273a3653c26e18564a11"
+    },
+    "Mathlib.LinearAlgebra.Vandermonde": {
+      "original_olean_sha256": "1a6cc80349b8e1ed09ad37e0c3f6051ac20eb9aa744b9f7c468ba8b476789617"
+    },
+    "Mathlib.NumberTheory.Padics.PadicVal.Basic": {
+      "original_olean_sha256": "6bd812298eca55153407aca1e079c6e73a5de12509c83a7d44c2def44c7ebeb0"
+    },
+    "Mathlib.RingTheory.AdjoinRoot": {
+      "original_olean_sha256": "f8e5b4f0bd968a4e4ac74fa41e073733b5a9f577fcea90a444fb854161f4fefe"
+    },
+    "Mathlib.RingTheory.Valuation.Basic": {
+      "original_olean_sha256": "1bd793054a42892e97c17a6442235844f9e2d47efa9097e4218ea9ce6de79a74"
+    },
+    "Mathlib.Tactic": {
+      "original_olean_sha256": "a834c90f55fe9a5870665245d35116b0d5c3674f680a098b5992b06196f64b6a"
+    },
+    "Mathlib.Tactic.FinCases": {
+      "original_olean_sha256": "2bb33c9fdad678bb199804392d94c4c25c5c2ea25a049afabbe37b816578ebaf"
+    },
+    "Mathlib.Tactic.Ring": {
+      "original_olean_sha256": "93cae5174a2f089f455b0a13e5bf7389e086200ce79550f9aa56e6e1639ad234"
+    },
+    "Std": {
+      "original_olean_sha256": "4c2742fb32b6ae4d6f57e1c39b3d1eb47aa161dc265be6d1126630e8acfcec3f"
+    }
+  },
+  "historical_audit_sha256": "d95584a55e6889d36661c42d28fd2f15a84a168988fd388093eb417af27aaf37",
+  "lane": "readtwo",
+  "modules": {
+    "AOracleCoordinates": {
+      "imports": [
+        "Init",
+        "AOracleThreshold",
+        "Mathlib.RingTheory.AdjoinRoot",
+        "Mathlib.Algebra.Polynomial.Coeff",
+        "Mathlib.Tactic"
+      ],
+      "sha256": "b507fb125ba257a59c8e82cc4211580d564234c4692002f2367f881bfa7dfc3a",
+      "source": "src/AOracleCoordinates.lean"
+    },
+    "AOracleMachine": {
+      "imports": [
+        "Init",
+        "AOracleWitness",
+        "V9BitCost",
+        "Mathlib.Data.Fin.Tuple.Basic"
+      ],
+      "sha256": "490f554136df686c161f59fa30b31905217da9ca2329c6a9492e5cb328866566",
+      "source": "src/AOracleMachine.lean"
+    },
+    "AOracleMachineArithmetic": {
+      "imports": [
+        "Init",
+        "AOracleCoordinates",
+        "V9BitCost"
+      ],
+      "sha256": "a050fb3aa51bd2d205c32246cfb2e88113de1191746ec9b891044b5262ac279c",
+      "source": "src/AOracleMachineArithmetic.lean"
+    },
+    "AOracleMachineScan": {
+      "imports": [
+        "Init",
+        "AOracleMachine",
+        "AOracleMachineArithmetic"
+      ],
+      "sha256": "9df5daa0e0a1d3a309daa4d190db23a6ac1e9b26355658b42a0b8a0cc2263e2e",
+      "source": "src/AOracleMachineScan.lean"
+    },
+    "AOracleMachineTime": {
+      "imports": [
+        "Init",
+        "AOracleSuccinctCost",
+        "Mathlib.Tactic"
+      ],
+      "sha256": "7e3ec7280be0a42ddb55203de60c403e66104412ff3ca7b0c5fcdb33f2760284",
+      "source": "src/AOracleMachineTime.lean"
+    },
+    "AOracleSuccinct": {
+      "imports": [
+        "Init",
+        "AOracleMachine",
+        "Mathlib.Data.Fin.Tuple.Basic"
+      ],
+      "sha256": "33fa5adb6545685b01921c15e198b0fb8bf77075bf064d83901218cf38d45f48",
+      "source": "src/AOracleSuccinct.lean"
+    },
+    "AOracleSuccinctCost": {
+      "imports": [
+        "Init",
+        "AOracleSuccinctPacket",
+        "AOracleSuccinctKernel",
+        "AOracleMachineScan",
+        "Mathlib.Data.Int.Interval"
+      ],
+      "sha256": "e312dc786d6d2d3351d0952ee28b82d0bbe8a494519158a68ca47df89e19f852",
+      "source": "src/AOracleSuccinctCost.lean"
+    },
+    "AOracleSuccinctKernel": {
+      "imports": [
+        "Init",
+        "AOracleSuccinctNative"
+      ],
+      "sha256": "e4d69a5b6146d1459a8cdfe390199dae42b6c5abff7928b309677d2862eae397",
+      "source": "src/AOracleSuccinctKernel.lean"
+    },
+    "AOracleSuccinctNative": {
+      "imports": [
+        "Init",
+        "P1DyadicGridBridge",
+        "V9BitCostInterpolation",
+        "Mathlib.Tactic"
+      ],
+      "sha256": "0a9c9944d4e298748304b71d98f2ac92a17d825e0505fbaf0f7fb61ee35c2878",
+      "source": "src/AOracleSuccinctNative.lean"
+    },
+    "AOracleSuccinctPacket": {
+      "imports": [
+        "Init",
+        "AOracleSuccinct",
+        "Mathlib.Tactic"
+      ],
+      "sha256": "13275140e4063f76eb36fdd044180ac181cff85bf69f52500e8b7a0cd20cc018",
+      "source": "src/AOracleSuccinctPacket.lean"
+    },
+    "AOracleThreshold": {
+      "imports": [
+        "Init",
+        "Mathlib.Data.ZMod.Basic",
+        "Mathlib.Data.Fintype.Pi",
+        "Mathlib.Data.Fintype.Prod",
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Data.Nat.Log",
+        "Mathlib.Tactic"
+      ],
+      "sha256": "905685efe1627d7e20e17d8018cce18c9e055735f3fabb5e5a51f8a2575b3cbd",
+      "source": "src/AOracleThreshold.lean"
+    },
+    "AOracleWitness": {
+      "imports": [
+        "Init",
+        "AOracleThreshold",
+        "LiteralPortCompiler",
+        "Mathlib.Data.Fintype.Pi",
+        "Mathlib.Tactic"
+      ],
+      "sha256": "0e5675a6d78f9f48896eb17930180a7015d54ea34fd388bea4582eef2faf570c",
+      "source": "src/AOracleWitness.lean"
+    },
+    "Backend": {
+      "imports": [
+        "Init",
+        "Budget"
+      ],
+      "sha256": "941129ee2301199148ea518844db8260418f1d39533e5124dd480983377758d2",
+      "source": "src/Backend.lean"
+    },
+    "BinaryBorrow": {
+      "imports": [
+        "Init",
+        "PhysicalScheduler",
+        "RegisterCopy"
+      ],
+      "sha256": "29a61f76767e7c698346ad6433d046b5d278006f2d0021f86982f4f6abdae663",
+      "source": "src/BinaryBorrow.lean"
+    },
+    "BinarySAT": {
+      "imports": [
+        "Init",
+        "Instances"
+      ],
+      "sha256": "5b7d1de96f572d6e0ea2d8586a30f8a51b21a1730169e9e7f764b4db5babe182",
+      "source": "src/BinarySAT.lean"
+    },
+    "BlockControl": {
+      "imports": [
+        "Init",
+        "BlockProof"
+      ],
+      "sha256": "5b69d1104f57d2fecb8451aceb3df96b7d08924f9fe1cc500f9730e509fa01db",
+      "source": "src/BlockControl.lean"
+    },
+    "BlockInvoke": {
+      "imports": [
+        "Init",
+        "BlockProof"
+      ],
+      "sha256": "2568c9f1846030514e373c9849f8c9f47a50b62182fb58b0b25ec92f1a4a59e3",
+      "source": "src/BlockInvoke.lean"
+    },
+    "BlockProof": {
+      "imports": [
+        "Init",
+        "StackBlocks"
+      ],
+      "sha256": "a33806c7ae3499fcac16c76becc500601f87f44aa0277512fb34d4b3b21c4a87",
+      "source": "src/BlockProof.lean"
+    },
+    "BodyBanks": {
+      "imports": [
+        "Init",
+        "BodyMachine"
+      ],
+      "sha256": "31f33b2e2e2aa620b4bcaa653fc9226ca6edf0f051fd7b36b5c2756acabb15bd",
+      "source": "src/BodyBanks.lean"
+    },
+    "BodyClause": {
+      "imports": [
+        "Init",
+        "BodyLiteral"
+      ],
+      "sha256": "7ff07b14a3a1256b8c3b4ccd213a34e53fd5b9dd016a218efbdc2d69a641a1be",
+      "source": "src/BodyClause.lean"
+    },
+    "BodyEmit": {
+      "imports": [
+        "Init",
+        "BodyMachine"
+      ],
+      "sha256": "0e14aa861b75fcbce8ba94cd5f55e4726c197c6ab2169b1ca9382746140b4a3d",
+      "source": "src/BodyEmit.lean"
+    },
+    "BodyLiteral": {
+      "imports": [
+        "Init",
+        "BodyBanks",
+        "BodyEmit"
+      ],
+      "sha256": "e5dca22981060e5d05a475aa4f4e40bbf2c3d6f146c3ad159ef1709a406a7724",
+      "source": "src/BodyLiteral.lean"
+    },
+    "BodyLoop": {
+      "imports": [
+        "Init",
+        "BodyClause"
+      ],
+      "sha256": "65b555b649c682c6c8ea93908b6227d4c83d0543690e294b41f6292239396c00",
+      "source": "src/BodyLoop.lean"
+    },
+    "BodyMachine": {
+      "imports": [
+        "Init",
+        "LiteralRead",
+        "RawPrefix"
+      ],
+      "sha256": "0c9da0cc251f9c14c38ec19b0a4520ce3753e93760dca78b9e9fb135ac4aab76",
+      "source": "src/BodyMachine.lean"
+    },
+    "BodyRaw": {
+      "imports": [
+        "Init",
+        "BodyLoop"
+      ],
+      "sha256": "7c09d7953366bbd4297554b808cdbc7c51f438458ddc5acebf8093622ebeb7cc",
+      "source": "src/BodyRaw.lean"
+    },
+    "Boundary": {
+      "imports": [
+        "Init",
+        "Backend",
+        "RawInvariantSound",
+        "ReadTwoStackRawFinish"
+      ],
+      "sha256": "32788e1bdfe5f522aae5caf73528eb6165240f901fb97c6d05373e444ba83e74",
+      "source": "src/Boundary.lean"
+    },
+    "Budget": {
+      "imports": [
+        "Init",
+        "DPCap",
+        "ReadTwoBinaryCounter",
+        "ReadTwoCanonicalDigits"
+      ],
+      "sha256": "68f2669617e9632dc56be61be0ab051b5b122922a2fec2afff9c7a670e7187d0",
+      "source": "src/Budget.lean"
+    },
+    "ClauseArity": {
+      "imports": [
+        "Init",
+        "FieldCore"
+      ],
+      "sha256": "3d484ef526b5294dd9c0b390cae86f0c72ae3b4293b7ed3bcfd774198110ed43",
+      "source": "src/ClauseArity.lean"
+    },
+    "ClauseCount": {
+      "imports": [
+        "Init",
+        "ReadTwoBinaryCounter",
+        "Mathlib.Tactic"
+      ],
+      "sha256": "a611d7c1cfa23d07a7d7217b61f26c21b757d948bccfbe9c2ca1070c00b978aa",
+      "source": "src/ClauseCount.lean"
+    },
+    "ClauseEffect": {
+      "imports": [
+        "Init",
+        "ClauseProgram"
+      ],
+      "sha256": "bf94a07cb99b9a02f73858eab76e0c34632d32f152e85cd615c71905d146f642",
+      "source": "src/ClauseEffect.lean"
+    },
+    "ClauseProgram": {
+      "imports": [
+        "Init",
+        "LinearBlocks",
+        "DecodePair"
+      ],
+      "sha256": "93d2e59a0055a1b30c363d43a1abf7c40d973007615be12a1380521c7be04282",
+      "source": "src/ClauseProgram.lean"
+    },
+    "ClauseScan": {
+      "imports": [
+        "Init",
+        "PendingRecords"
+      ],
+      "sha256": "84a206601dc3ca962abe3b2253590bfe9cc790987db6f378812ef09087ad6a02",
+      "source": "src/ClauseScan.lean"
+    },
+    "ConcreteEvent": {
+      "imports": [
+        "Init",
+        "NumericEvents"
+      ],
+      "sha256": "693f9fbc2603c473e01e54ade1a95302243a589f53866d43f5526ff667efc48e",
+      "source": "src/ConcreteEvent.lean"
+    },
+    "CopyParity": {
+      "imports": [
+        "Init",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Sigma",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Piecewise",
+        "Mathlib.Data.Fintype.Pi",
+        "Mathlib.Data.Fintype.Sigma",
+        "Mathlib.Data.ZMod.Basic",
+        "Mathlib.Tactic"
+      ],
+      "sha256": "2dde068d6d09e42362fb72df52fd61930bb6afa05b7cbc4b7198b624108ed46d",
+      "source": "src/CopyParity.lean"
+    },
+    "CrossingValuation": {
+      "imports": [
+        "Init",
+        "Mathlib.RingTheory.Valuation.Basic",
+        "Mathlib.Tactic"
+      ],
+      "sha256": "fd2287c5c243e854f2d7d117f13d4920179cf7ac8c3be7f37be4b3b397ecebf8",
+      "source": "src/CrossingValuation.lean"
+    },
+    "CursorEvents": {
+      "imports": [
+        "Init",
+        "ScheduleCharge"
+      ],
+      "sha256": "e7ebd283b9be8dc71f129a414d07096ce34bf4ef665f444f807963d6d8ea3a9a",
+      "source": "src/CursorEvents.lean"
+    },
+    "CursorHost": {
+      "imports": [
+        "Init",
+        "MountedCalls",
+        "RegisterCopy",
+        "ScheduleCharge"
+      ],
+      "sha256": "23531f4be8a3ea4fdcea4b45e6e08debdb33e2277b6ef72a73eab439ec73da0e",
+      "source": "src/CursorHost.lean"
+    },
+    "DPBank": {
+      "imports": [
+        "Init",
+        "EventCode"
+      ],
+      "sha256": "9de65c7f52c30ce82168bd49546b38405e90363bb173977a1fcf999b3d3ef57c",
+      "source": "src/DPBank.lean"
+    },
+    "DPBoot": {
+      "imports": [
+        "Init",
+        "DPRunEvents"
+      ],
+      "sha256": "47ddf11313ef0351801f52a0124d25643385879e919d1a99db42db6e22d9a715",
+      "source": "src/DPBoot.lean"
+    },
+    "DPCap": {
+      "imports": [
+        "Init",
+        "DPFinish"
+      ],
+      "sha256": "c33259b5a272d249465695fdd8815ab823475744a871d1f9aa6c8babb2e9c790",
+      "source": "src/DPCap.lean"
+    },
+    "DPDispatch": {
+      "imports": [
+        "Init",
+        "DPBank"
+      ],
+      "sha256": "d93f39df720a686ddde904f2806ddfb72bde4a2b4aad9bcd905107419dd5f630",
+      "source": "src/DPDispatch.lean"
+    },
+    "DPFinish": {
+      "imports": [
+        "Init",
+        "DPBoot"
+      ],
+      "sha256": "389395b026b5003bd1ff1e29b70db1685fd1cff1b7c1b62132fd42549b6a00a4",
+      "source": "src/DPFinish.lean"
+    },
+    "DPRunEvents": {
+      "imports": [
+        "Init",
+        "DPDispatch"
+      ],
+      "sha256": "a62dab3f06379409153a4507a2c0c88145ae468f27187ff14361219e5b563724",
+      "source": "src/DPRunEvents.lean"
+    },
+    "DecodePair": {
+      "imports": [
+        "Init",
+        "ReadChosen",
+        "CursorHost"
+      ],
+      "sha256": "e3023856cf0de899f7bdf3ac586155bd7bca82660c6c9c7ec6021dff033058e6",
+      "source": "src/DecodePair.lean"
+    },
+    "DispatchClause": {
+      "imports": [
+        "Init",
+        "HostedClause",
+        "MissHost",
+        "SweepBounds"
+      ],
+      "sha256": "190dce72b4164aad15be6e009997c2f7fc9474441380f6bb99bf2a85ecab1a7b",
+      "source": "src/DispatchClause.lean"
+    },
+    "EqualityScan": {
+      "imports": [
+        "Init",
+        "PhysicalScheduler",
+        "RegisterCopy"
+      ],
+      "sha256": "67857722d6e71b47f6617d80cb20a0c6cd5f7cbdb0a55d9f48b4055d28c29a1c",
+      "source": "src/EqualityScan.lean"
+    },
+    "EventCode": {
+      "imports": [
+        "Init",
+        "ReadTwoStackPriceColumns"
+      ],
+      "sha256": "6fd72e41c2587ee1f6b850c6f430217121f7db4fe97de962694c4362a0633449",
+      "source": "src/EventCode.lean"
+    },
+    "EventTable": {
+      "imports": [
+        "Init",
+        "PhysicalScheduler",
+        "RegisterMove"
+      ],
+      "sha256": "3b6db06fee374161d91d4c40a47e11f4271e82319ed5921eb0beb7345344c84d",
+      "source": "src/EventTable.lean"
+    },
+    "ExpectReadTwoV2": {
+      "imports": [
+        "Init",
+        "Public"
+      ],
+      "sha256": "cbab5ec07388b49efa8b84398b47d76c3ffb91e62bbfd624d2b9ff1c1c127c10",
+      "source": "src/ExpectReadTwoV2.lean"
+    },
+    "FieldCore": {
+      "imports": [
+        "Init",
+        "RawInvariantSound",
+        "ReadTwoStackLookup"
+      ],
+      "sha256": "5188b9142cd5725aa68b49e0bdf6b87fe6bd487405baafe4d356d02fe8e97830",
+      "source": "src/FieldCore.lean"
+    },
+    "FinalInterface": {
+      "imports": [
+        "Init",
+        "WireBound",
+        "RawOccurrences"
+      ],
+      "sha256": "43680261fe7c2814ac0d61c307fb0309f1972d250b615051c4d0418b80405f9d",
+      "source": "src/FinalInterface.lean"
+    },
+    "HeaderBank": {
+      "imports": [
+        "Init",
+        "FieldCore",
+        "ReadTwoStackSmoke"
+      ],
+      "sha256": "d10c0e9a10f9779708dd3ccdcaaf703cd3adba52b69c1ff805c9aaecef62bd0e",
+      "source": "src/HeaderBank.lean"
+    },
+    "HostMachine": {
+      "imports": [
+        "Init",
+        "HostView"
+      ],
+      "sha256": "ba6bdc4efc9871331720c4383b0deb54b094a806ff648bbe27ea07d003ed566e",
+      "source": "src/HostMachine.lean"
+    },
+    "HostPluck": {
+      "imports": [
+        "Init",
+        "HostMachine"
+      ],
+      "sha256": "0128f35b275538c3e055dc7fad00568b4368c86b729772e7130afa5e642dbc3f",
+      "source": "src/HostPluck.lean"
+    },
+    "HostSplit": {
+      "imports": [
+        "Init",
+        "ScanPending"
+      ],
+      "sha256": "67480c7103c60099cdcc8316c4abaef8bee9dd11bee822f49a816dc8d0772df3",
+      "source": "src/HostSplit.lean"
+    },
+    "HostView": {
+      "imports": [
+        "Init",
+        "StableCut"
+      ],
+      "sha256": "8c0b1f94baef9e531cc2f97bc737aae66830a022d62b2daa70eb00ac4fc9cba2",
+      "source": "src/HostView.lean"
+    },
+    "HostedClause": {
+      "imports": [
+        "Init",
+        "LaneMeaning"
+      ],
+      "sha256": "09d5264c58147066747398311de91b9c50e1b3922a4a2dde22936fad0b557408",
+      "source": "src/HostedClause.lean"
+    },
+    "Instances": {
+      "imports": [
+        "Init",
+        "Machine",
+        "Mathlib.Data.Fintype.Pi",
+        "Mathlib.Data.ZMod.Basic",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Basic"
+      ],
+      "sha256": "8d0db5e9198cecc77dfcc84407676cd18f672e3921d05fffa2eec70b00ad596b",
+      "source": "src/Instances.lean"
+    },
+    "LaneBank": {
+      "imports": [
+        "Init",
+        "ClauseProgram",
+        "SeekClause"
+      ],
+      "sha256": "d99deaaf422486de11b9ccff624221a7943caaee396bea16402a41605dcc3697",
+      "source": "src/LaneBank.lean"
+    },
+    "LaneMeaning": {
+      "imports": [
+        "Init",
+        "LaneBank",
+        "SlotMeaning",
+        "ClauseEffect"
+      ],
+      "sha256": "aa6a340145cda4caec2c526d64bbcf6b07ce3551200a1daed337ab5c3c6d4ec6",
+      "source": "src/LaneMeaning.lean"
+    },
+    "LinearBlocks": {
+      "imports": [
+        "Init",
+        "LiteralClassify"
+      ],
+      "sha256": "88ec1f5e8f5bab4d6052e7aefe2a1e67641b64c34423f640da94278cca0b5983",
+      "source": "src/LinearBlocks.lean"
+    },
+    "LiteralClassify": {
+      "imports": [
+        "Init",
+        "EqualityScan",
+        "EventTable"
+      ],
+      "sha256": "71bc833dad950cd1f071b93367e66520df25af40e068d3167a025077a72a180f",
+      "source": "src/LiteralClassify.lean"
+    },
+    "LiteralPortCompiler": {
+      "imports": [
+        "Init",
+        "Mathlib.Algebra.MvPolynomial.CommRing",
+        "Mathlib.Algebra.BigOperators.Ring.Finset",
+        "Mathlib.Data.Fintype.Pi",
+        "Mathlib.Tactic.Ring"
+      ],
+      "sha256": "7314ea264ec3871c3e1fab13d5b564014c10b9e000f649e67b0a752234aaaadc",
+      "source": "src/LiteralPortCompiler.lean"
+    },
+    "LiteralRead": {
+      "imports": [
+        "Init",
+        "FieldCore",
+        "RangeRestore"
+      ],
+      "sha256": "53394c3f817e75a9d5e44c5b5dd89c13fbee08646df48e1088961fb81ffddf9f",
+      "source": "src/LiteralRead.lean"
+    },
+    "LocalRouting": {
+      "imports": [
+        "Init",
+        "CursorEvents"
+      ],
+      "sha256": "fb849feb468ee314105d2c0c90c86db1c90733f67258ccbd240e23f2305e94a9",
+      "source": "src/LocalRouting.lean"
+    },
+    "Machine": {
+      "imports": [
+        "Init",
+        "Std"
+      ],
+      "sha256": "50408102b12df38db9b2b119aa72abf6451d2586a5d28c96b72a5a8a39b0665c",
+      "source": "src/Machine.lean"
+    },
+    "Malformed": {
+      "imports": [
+        "Init",
+        "BlockControl",
+        "BlockInvoke",
+        "PhysicalScheduler"
+      ],
+      "sha256": "593a85677589a0c6292623bace00aa990a3e44a9b4e7b00bcb7f43f86bb14ab5",
+      "source": "src/Malformed.lean"
+    },
+    "MissHost": {
+      "imports": [
+        "Init",
+        "ClauseEffect",
+        "SeekClause"
+      ],
+      "sha256": "cc933f3fa839358bd84288f88408c1775a3d7f14d69e7d2802dd4c6f090a6825",
+      "source": "src/MissHost.lean"
+    },
+    "MountedCalls": {
+      "imports": [
+        "Init",
+        "PhysicalScheduler",
+        "BlockInvoke",
+        "RawHostBound"
+      ],
+      "sha256": "cecd2d17ef407750f0161a32a30b00526e143ba7bc1bcbd8ff91ded3c19ba48b",
+      "source": "src/MountedCalls.lean"
+    },
+    "NativeInterpolation": {
+      "imports": [
+        "Init",
+        "Mathlib.LinearAlgebra.Vandermonde",
+        "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+        "Mathlib.Algebra.Polynomial.BigOperators",
+        "Mathlib.Data.ZMod.ValMinAbs",
+        "Mathlib.Tactic"
+      ],
+      "sha256": "b04cbe3d2611d8f372a531137c030820291a01dac45445391bc758b5ebfcbec1",
+      "source": "src/NativeInterpolation.lean"
+    },
+    "NormalClockBound": {
+      "imports": [
+        "Init",
+        "DispatchClause"
+      ],
+      "sha256": "6b30f2390c06942a12694abb2694eeb534a6ab92710bd0bfcfd7a952e13defd7",
+      "source": "src/NormalClockBound.lean"
+    },
+    "NormalRun": {
+      "imports": [
+        "Init",
+        "SweepClock",
+        "NormalClockBound",
+        "PackWire"
+      ],
+      "sha256": "0349b657be5a70a36f16a447e5117d23e5c713b7328db091083bc550d7d2a8ca",
+      "source": "src/NormalRun.lean"
+    },
+    "NumScheduler": {
+      "imports": [
+        "Init",
+        "NumberedSweep"
+      ],
+      "sha256": "cfa4767b8f9c22b828454a2fa4412945844fa75762ada8a75cb90eb0d2e81b33",
+      "source": "src/NumScheduler.lean"
+    },
+    "NumberedSweep": {
+      "imports": [
+        "Init",
+        "Unused"
+      ],
+      "sha256": "7d9113b04ed0190f0265277230fce6ff33e5c088ec721a37a7a7d039b3f0ac97",
+      "source": "src/NumberedSweep.lean"
+    },
+    "NumericEvents": {
+      "imports": [
+        "Init",
+        "NumScheduler"
+      ],
+      "sha256": "d436fcc55b99c131ed52083dfd95b0e8d6b68e2c3c89d4d3c7af5d0d6cbfb7cc",
+      "source": "src/NumericEvents.lean"
+    },
+    "OccurrenceBank": {
+      "imports": [
+        "Init",
+        "Unused"
+      ],
+      "sha256": "75a0a8bc0ae58a8af81985869b66057e4cd182fb94bf319ced6205fa0406e3a7",
+      "source": "src/OccurrenceBank.lean"
+    },
+    "OccurrenceExit": {
+      "imports": [
+        "Init",
+        "OccurrenceBank"
+      ],
+      "sha256": "6446574529feaff17d22a0de20c49d714caff096aa9b8bdb35adc255a8a57f3a",
+      "source": "src/OccurrenceExit.lean"
+    },
+    "P1DyadicGrid": {
+      "imports": [
+        "Init",
+        "Mathlib.NumberTheory.Padics.PadicVal.Basic",
+        "Mathlib.Data.Int.ModEq",
+        "Mathlib.Algebra.Ring.Int.Parity",
+        "Mathlib.Algebra.Polynomial.Derivative",
+        "Mathlib.Tactic"
+      ],
+      "sha256": "e76a145c27c2e5ce6e1e4e33256d4cc717d519087693ac3f22f61c6bc1fd74ed",
+      "source": "src/P1DyadicGrid.lean"
+    },
+    "P1DyadicGridBridge": {
+      "imports": [
+        "Init",
+        "P1DyadicGrid",
+        "CrossingValuation"
+      ],
+      "sha256": "b19708712304c18a23441e7ba9f602c0c82ed3e734d91eb79055831933057327",
+      "source": "src/P1DyadicGridBridge.lean"
+    },
+    "PackWire": {
+      "imports": [
+        "Init",
+        "PhysicalScheduler",
+        "RegisterMove"
+      ],
+      "sha256": "28e424aeb6029296dd637fd207768e9746e3cb587c171237f45b88d3e50cb5c8",
+      "source": "src/PackWire.lean"
+    },
+    "PendingRecords": {
+      "imports": [
+        "Init",
+        "RawWire",
+        "ReadTwoStackWrite"
+      ],
+      "sha256": "a4554f3af887b11f4063933254d2ec28e74d584e40b6a53fa6758d8409291623",
+      "source": "src/PendingRecords.lean"
+    },
+    "PhysicalScheduler": {
+      "imports": [
+        "Init",
+        "StackBlocks",
+        "BodyRaw",
+        "HostPluck",
+        "OccurrenceBank",
+        "FinalInterface"
+      ],
+      "sha256": "8b88c8606f8299308b4c70f0327423f695c3f774ee328e9d622b1fd55c251401",
+      "source": "src/PhysicalScheduler.lean"
+    },
+    "Projection": {
+      "imports": [
+        "Init",
+        "PhysicalScheduler",
+        "RegisterCopy"
+      ],
+      "sha256": "53d74e7d387bb8260e5632889c98f001a7c914d36546a42e817d6a1d66e1ffa2",
+      "source": "src/Projection.lean"
+    },
+    "Public": {
+      "imports": [
+        "Init",
+        "ReadTwoComplete"
+      ],
+      "sha256": "dc7440c9e0de9556241f0b9d4acd53c5a707c2623c3f5371d2346f425e624b8a",
+      "source": "src/Public.lean"
+    },
+    "RangeRestore": {
+      "imports": [
+        "Init",
+        "ClauseCount",
+        "ReadTwoIdRange"
+      ],
+      "sha256": "bb07315f69042244df3810cf4ad2ef2aad89097f6e2dc2576b30525de39f9c2c",
+      "source": "src/RangeRestore.lean"
+    },
+    "RawHostBound": {
+      "imports": [
+        "Init",
+        "HostPluck"
+      ],
+      "sha256": "622621937939ac84b0a03b66398e7ea8b9cf817f916b92e630de2013bdbaaeba",
+      "source": "src/RawHostBound.lean"
+    },
+    "RawInvariant": {
+      "imports": [
+        "Init",
+        "ReadTwoRawHeaderEntry",
+        "ReadTwoIdRange",
+        "ReadTwoBinaryCounter",
+        "ReadTwoRawKeys"
+      ],
+      "sha256": "fedb2390f92743f6497b2e5be5260e3594e275ec9c28db92d579865295cbed18",
+      "source": "src/RawInvariant.lean"
+    },
+    "RawInvariantSound": {
+      "imports": [
+        "Init",
+        "RawInvariant"
+      ],
+      "sha256": "ef2a39e76ab509a5647e5c2528c1a513714229cbbadf0e05d8d0383c837ec141",
+      "source": "src/RawInvariantSound.lean"
+    },
+    "RawOccurrences": {
+      "imports": [
+        "Init",
+        "RawInvariantSound",
+        "ReadTwoStackLookup"
+      ],
+      "sha256": "1db9b7bfe1e2fac98e1d0146d176b4c30d741c03c084dd5e8f4319d5bae93671",
+      "source": "src/RawOccurrences.lean"
+    },
+    "RawPrefix": {
+      "imports": [
+        "Init",
+        "RawStart",
+        "ClauseArity"
+      ],
+      "sha256": "2333bb55724f4a143fa3117a826ac29c14cf17df22a7d0ac7aa65fd89429991d",
+      "source": "src/RawPrefix.lean"
+    },
+    "RawPromise": {
+      "imports": [
+        "Init",
+        "Malformed",
+        "MountedCalls",
+        "Projection"
+      ],
+      "sha256": "9835f4878a69960a35c80deedb58e7e82b2f19167b6a5612e20ca90929193df9",
+      "source": "src/RawPromise.lean"
+    },
+    "RawReadTwo": {
+      "imports": [
+        "Init",
+        "ReadTwoSemantics"
+      ],
+      "sha256": "e9ae8d890dc5c7cf066affd9bf3dff777331ca59dd3a6f3d5690b2bf42252bb3",
+      "source": "src/RawReadTwo.lean"
+    },
+    "RawReadTwoGraph": {
+      "imports": [
+        "Init",
+        "RawReadTwo"
+      ],
+      "sha256": "744728e904b2ac048691473063638697f1d1f436a499b60504ac0430a30d9ef7",
+      "source": "src/RawReadTwoGraph.lean"
+    },
+    "RawStart": {
+      "imports": [
+        "Init",
+        "HeaderBank",
+        "ClauseCount"
+      ],
+      "sha256": "a6e096162293019d381c5d6e34d6817c671ca3fc763726fe015f5aaf067cdddf",
+      "source": "src/RawStart.lean"
+    },
+    "RawWire": {
+      "imports": [
+        "Init",
+        "ConcreteEvent"
+      ],
+      "sha256": "d7069a812bbe68e804fe03ff518a2cc302879bddae288229df4351c47492a60a",
+      "source": "src/RawWire.lean"
+    },
+    "ReadChosen": {
+      "imports": [
+        "Init",
+        "PhysicalScheduler",
+        "RegisterMove"
+      ],
+      "sha256": "afd8c50b1c8e9f57ed5191652538e48504676eb854a78df2678a5b56b3002a67",
+      "source": "src/ReadChosen.lean"
+    },
+    "ReadTwoBags": {
+      "imports": [
+        "Init",
+        "ReadTwoGenerated"
+      ],
+      "sha256": "2ecad5c74b685286df297c2fa8c5132dd2e6a958f68dab542e393c331e5c1d80",
+      "source": "src/ReadTwoBags.lean"
+    },
+    "ReadTwoBinaryCounter": {
+      "imports": [
+        "Init",
+        "ReadTwoStackLookup"
+      ],
+      "sha256": "2e910816797d2f0d737714020cb7d14ceedf0c47cd20e49a40c13334b4705a79",
+      "source": "src/ReadTwoBinaryCounter.lean"
+    },
+    "ReadTwoCanonicalDigits": {
+      "imports": [
+        "Init",
+        "ReadTwoStackHeader"
+      ],
+      "sha256": "6037fb8f35747efc331691d5eeec50df4f43bf970eb42e831d047c9bf525e847",
+      "source": "src/ReadTwoCanonicalDigits.lean"
+    },
+    "ReadTwoCanonicalDrop": {
+      "imports": [
+        "Init",
+        "ReadTwoCanonicalDigits",
+        "ReadTwoStackLookup",
+        "ReadTwoStackNat"
+      ],
+      "sha256": "2389eba48e5a8ffd4ec79f96e131e5ebaaf8624ed466af713b124892c1c97edb",
+      "source": "src/ReadTwoCanonicalDrop.lean"
+    },
+    "ReadTwoChunks": {
+      "imports": [
+        "Init",
+        "ReadTwoPlacement"
+      ],
+      "sha256": "f0acb69cc5b7b020c4ddb2735182f86644a3eebd47be32ba3fd42c48f3780600",
+      "source": "src/ReadTwoChunks.lean"
+    },
+    "ReadTwoComplete": {
+      "imports": [
+        "Init",
+        "NormalRun"
+      ],
+      "sha256": "264d4eade79cc0147e46a86e83ac223bb29a3573b1acba2c0e900fe1a1384839",
+      "source": "src/ReadTwoComplete.lean"
+    },
+    "ReadTwoCost": {
+      "imports": [
+        "Init",
+        "ReadTwoGenerated",
+        "ReadTwoPrice"
+      ],
+      "sha256": "6da7d5cacd1753f672ec65a9c380a72a9bdcae4a498546b0a190bef178bcc6cf",
+      "source": "src/ReadTwoCost.lean"
+    },
+    "ReadTwoCounter": {
+      "imports": [
+        "Init",
+        "ReadTwoDP",
+        "AOracleMachineTime"
+      ],
+      "sha256": "09b8c16500e6a0cd77972f11139bcbddfcbdb42cd371531d78fe42159373d7e7",
+      "source": "src/ReadTwoCounter.lean"
+    },
+    "ReadTwoDP": {
+      "imports": [
+        "Init",
+        "BinarySAT",
+        "Mathlib.Data.Fintype.Powerset"
+      ],
+      "sha256": "40a5fd5440257a71ffc0cf1ef4371c4ac19b18752e95cea26e5fe90183aafed1",
+      "source": "src/ReadTwoDP.lean"
+    },
+    "ReadTwoEndpoint": {
+      "imports": [
+        "Init",
+        "ReadTwoGenerated",
+        "ReadTwoExecutable"
+      ],
+      "sha256": "1a6dcffcd6ad1e796d7bf73c6cf4fd9fa11174543f4e4de7215bc163b5a1ff58",
+      "source": "src/ReadTwoEndpoint.lean"
+    },
+    "ReadTwoEvent": {
+      "imports": [
+        "Init",
+        "RawReadTwoGraph"
+      ],
+      "sha256": "7a5e21cb1203cf3b33d7bd30fb61e4429ce6aa4ec9ce09221eaf8cbc97b54e1e",
+      "source": "src/ReadTwoEvent.lean"
+    },
+    "ReadTwoExecutable": {
+      "imports": [
+        "Init",
+        "ReadTwoEvent",
+        "Mathlib.Data.List.Dedup"
+      ],
+      "sha256": "dceb5c137a3e0dc2795c44c28b89c2b28a5267b8f65b6f16249d08183d6a1f47",
+      "source": "src/ReadTwoExecutable.lean"
+    },
+    "ReadTwoFamilies": {
+      "imports": [
+        "Init",
+        "ReadTwoFibres",
+        "ReadTwoEvent"
+      ],
+      "sha256": "ea050e3688d52ae25f371c056d13c32ee811943a87c5f49a2796e45affac470f",
+      "source": "src/ReadTwoFamilies.lean"
+    },
+    "ReadTwoFibres": {
+      "imports": [
+        "Init",
+        "RawReadTwoGraph",
+        "CopyParity",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Powerset"
+      ],
+      "sha256": "bd196fb217bfe61a267b5a0ffcebac5a9574400f0cd1c8d27162aa0b99691c90",
+      "source": "src/ReadTwoFibres.lean"
+    },
+    "ReadTwoGenerated": {
+      "imports": [
+        "Init",
+        "ReadTwoChunks"
+      ],
+      "sha256": "dc4f8e01c5f0a3531714f5252ac887ce4d2e3aee812ab7104313197ef3c22639",
+      "source": "src/ReadTwoGenerated.lean"
+    },
+    "ReadTwoGlobal": {
+      "imports": [
+        "Init",
+        "ReadTwoTrace"
+      ],
+      "sha256": "11eb844d601595ae0ffab547d3044788c4094f9aaf443700f94d2c1cd0efd5d0",
+      "source": "src/ReadTwoGlobal.lean"
+    },
+    "ReadTwoIdRange": {
+      "imports": [
+        "Init",
+        "ReadTwoCanonicalDigits",
+        "ReadTwoStackLookup",
+        "Mathlib.Tactic.FinCases"
+      ],
+      "sha256": "91aa37aa2aa8b1baa3e88a03b8bbe1f6e53289682ad183e8df55d823c6a62379",
+      "source": "src/ReadTwoIdRange.lean"
+    },
+    "ReadTwoIncidence": {
+      "imports": [
+        "Init",
+        "ReadTwoSweep",
+        "ReadTwoTrace"
+      ],
+      "sha256": "5c89fa8128ceb03b43687eab5db45a2b094046fd4c2ab48e80ead2a774cd616f",
+      "source": "src/ReadTwoIncidence.lean"
+    },
+    "ReadTwoIncrement": {
+      "imports": [
+        "Init",
+        "ReadTwoCounter"
+      ],
+      "sha256": "5b60ce9f9940b48369e667ae09a7f39a26d670b113750a1d7242e615ad6a5c78",
+      "source": "src/ReadTwoIncrement.lean"
+    },
+    "ReadTwoPair": {
+      "imports": [
+        "Init",
+        "ReadTwoCounter"
+      ],
+      "sha256": "ab2932b0b1ea94abaf2da551da12d32e4956a10fb788186bd9e4a5706f58dd4b",
+      "source": "src/ReadTwoPair.lean"
+    },
+    "ReadTwoPlacement": {
+      "imports": [
+        "Init",
+        "ReadTwoIncidence",
+        "ReadTwoGlobal"
+      ],
+      "sha256": "7f4cd738f1ecec012e4ed979ed23999ab02532d5ad41accb2a89202723d02603",
+      "source": "src/ReadTwoPlacement.lean"
+    },
+    "ReadTwoPrice": {
+      "imports": [
+        "Init",
+        "RawReadTwo",
+        "ReadTwoIncrement",
+        "ReadTwoPair"
+      ],
+      "sha256": "1e8e7c1ec409f580b38d6643d9845051957b482621d5bdb9946cd108f0747772",
+      "source": "src/ReadTwoPrice.lean"
+    },
+    "ReadTwoRawHeaderEntry": {
+      "imports": [
+        "Init",
+        "ReadTwoCanonicalDrop"
+      ],
+      "sha256": "63be45d0ec3babc4f7c9a9f087f930f41141a2fe4511816b0652747b3f51fa56",
+      "source": "src/ReadTwoRawHeaderEntry.lean"
+    },
+    "ReadTwoRawKeys": {
+      "imports": [
+        "Init",
+        "ReadTwoCanonicalDigits",
+        "ReadTwoStackRaw",
+        "ReadTwoRawOccurrences"
+      ],
+      "sha256": "ecdae0c31792c379a4d05670f017729630074efe28b69fcb9ad4b90ba59536fc",
+      "source": "src/ReadTwoRawKeys.lean"
+    },
+    "ReadTwoRawOccurrences": {
+      "imports": [
+        "Init",
+        "ReadTwoStackLookup"
+      ],
+      "sha256": "a4c0cafc7604279aec4a1fd09977a3e83a1a904598793523ba3e9053a0929f23",
+      "source": "src/ReadTwoRawOccurrences.lean"
+    },
+    "ReadTwoSemantics": {
+      "imports": [
+        "Init",
+        "ReadTwoDP",
+        "Mathlib.Data.Finset.Card"
+      ],
+      "sha256": "19bb72f6f90dfe8d374ad0de223136c6b8ff6170aaf80ed78afcbb5f665d7555",
+      "source": "src/ReadTwoSemantics.lean"
+    },
+    "ReadTwoSmoke": {
+      "imports": [
+        "Init",
+        "ReadTwoEndpoint",
+        "ReadTwoBags"
+      ],
+      "sha256": "d8631c218aff6a552a292a53146cf31c997ee4d294e3d9da6ad7d8b9ce85c8b3",
+      "source": "src/ReadTwoSmoke.lean"
+    },
+    "ReadTwoStackBody": {
+      "imports": [
+        "Init",
+        "ReadTwoStackHeader"
+      ],
+      "sha256": "3801ec689caca2393c21623e0937a7f2d666bd78422207f2b0095de79cc747b3",
+      "source": "src/ReadTwoStackBody.lean"
+    },
+    "ReadTwoStackDP": {
+      "imports": [
+        "Init",
+        "ReadTwoStackFinish",
+        "ReadTwoStackKeys",
+        "ReadTwoWorkBounds"
+      ],
+      "sha256": "eee811baefa4c72006a7c8a522fe40f71c2621428b1228a596e66085062066d6",
+      "source": "src/ReadTwoStackDP.lean"
+    },
+    "ReadTwoStackFinish": {
+      "imports": [
+        "Init",
+        "ReadTwoStackLookup",
+        "ReadTwoPair",
+        "Mathlib.Tactic.FinCases"
+      ],
+      "sha256": "e2dfea8530d29268945614c2ad41b5c31ff2a0ff28b727b4f352a0b87b229e02",
+      "source": "src/ReadTwoStackFinish.lean"
+    },
+    "ReadTwoStackHeader": {
+      "imports": [
+        "Init",
+        "ReadTwoStackNat",
+        "ReadTwoStackLookup"
+      ],
+      "sha256": "bbff22ae0f9a9f956b433aa02124b70fabc43f8b262fcb859a80d37d14bd5aef",
+      "source": "src/ReadTwoStackHeader.lean"
+    },
+    "ReadTwoStackKeys": {
+      "imports": [
+        "Init",
+        "ReadTwoEndpoint",
+        "Mathlib.Data.List.OfFn",
+        "Mathlib.Data.Fintype.EquivFin",
+        "Mathlib.Tactic.FinCases"
+      ],
+      "sha256": "2bd673f472fa60331fb9a03b83811d2d91ea11c8fbbb49414e6aea40d49e8901",
+      "source": "src/ReadTwoStackKeys.lean"
+    },
+    "ReadTwoStackLookup": {
+      "imports": [
+        "Init",
+        "ReadTwoEndpoint",
+        "Mathlib.Tactic.FinCases"
+      ],
+      "sha256": "2cd2dece4387f5af531c8384cc2c27ac882b5c2c2b7199e7ede5401297b553ee",
+      "source": "src/ReadTwoStackLookup.lean"
+    },
+    "ReadTwoStackNat": {
+      "imports": [
+        "Init",
+        "ReadTwoEndpoint",
+        "Mathlib.Tactic.FinCases"
+      ],
+      "sha256": "aa7b92e80a906bbb3236c0fd81cda0d82dcd757e1c8da758e4b94014a2d2dc3b",
+      "source": "src/ReadTwoStackNat.lean"
+    },
+    "ReadTwoStackPriceColumns": {
+      "imports": [
+        "Init",
+        "ReadTwoStackDP",
+        "Mathlib.Data.List.FinRange",
+        "Mathlib.Data.Nat.BinaryRec"
+      ],
+      "sha256": "f6c8545ae59a72b50b5a7d902a8c3fa35056e9a58c300e12cfc6adcf86afce36",
+      "source": "src/ReadTwoStackPriceColumns.lean"
+    },
+    "ReadTwoStackRaw": {
+      "imports": [
+        "Init",
+        "ReadTwoStackBody"
+      ],
+      "sha256": "e73de7dad6fb95c1eda016727041f3f208e34f1fe7e226479cb758c8efdc0a21",
+      "source": "src/ReadTwoStackRaw.lean"
+    },
+    "ReadTwoStackRawFinish": {
+      "imports": [
+        "Init",
+        "ReadTwoStackDP"
+      ],
+      "sha256": "5f107d5474e750d292f20e66d60575e5ee966e20e44d755eaca22ca95dbf46e2",
+      "source": "src/ReadTwoStackRawFinish.lean"
+    },
+    "ReadTwoStackSmoke": {
+      "imports": [
+        "Init",
+        "ReadTwoStackRaw",
+        "ReadTwoStackWriteDP",
+        "ReadTwoStackRawFinish",
+        "ReadTwoSmoke"
+      ],
+      "sha256": "c4e56c789eaf50dfe81fd962d2737f084760648eb078f36d9987ee5e8bbd73a8",
+      "source": "src/ReadTwoStackSmoke.lean"
+    },
+    "ReadTwoStackWrite": {
+      "imports": [
+        "Init",
+        "ReadTwoStackLookup"
+      ],
+      "sha256": "4d2c32f02f35f5ecf5983d6b03dde9f1854ed0fe3e763b10e9dbe7127ae89727",
+      "source": "src/ReadTwoStackWrite.lean"
+    },
+    "ReadTwoStackWriteDP": {
+      "imports": [
+        "Init",
+        "ReadTwoStackRawFinish",
+        "ReadTwoStackWrite"
+      ],
+      "sha256": "d3d7f8da723c1254b8b9c44110c745a4646fb5063e487cd16752eead8760e9db",
+      "source": "src/ReadTwoStackWriteDP.lean"
+    },
+    "ReadTwoSweep": {
+      "imports": [
+        "Init",
+        "ReadTwoEvent"
+      ],
+      "sha256": "9f51cc330ab8148a8f88530d347fdecb1916f9b817a3716a81053277da86b1c4",
+      "source": "src/ReadTwoSweep.lean"
+    },
+    "ReadTwoTrace": {
+      "imports": [
+        "Init",
+        "ReadTwoFamilies"
+      ],
+      "sha256": "1c2b609307e2a585f934cf2a62c3e6ac7a4b807519bf20a91d454432f9fb4e2f",
+      "source": "src/ReadTwoTrace.lean"
+    },
+    "ReadTwoWorkBounds": {
+      "imports": [
+        "Init",
+        "ReadTwoCost",
+        "ReadTwoEndpoint"
+      ],
+      "sha256": "d02c4e05cf454c27f50d4fa36400e80359873b3e8d9846e4d145688ece9cf69d",
+      "source": "src/ReadTwoWorkBounds.lean"
+    },
+    "RegisterCopy": {
+      "imports": [
+        "Init",
+        "RegisterMove"
+      ],
+      "sha256": "7951a33b2a4f0ba99db5c5e8a534165e0e9b268003b1b5f29e26b6fb7c17b5db",
+      "source": "src/RegisterCopy.lean"
+    },
+    "RegisterMove": {
+      "imports": [
+        "Init",
+        "BlockControl"
+      ],
+      "sha256": "3b848974bbedb185e65508125c5bfafa21b6274cd135c4438104ec936363f8fa",
+      "source": "src/RegisterMove.lean"
+    },
+    "ScanPending": {
+      "imports": [
+        "Init",
+        "ClauseScan",
+        "ReadTwoStackSmoke"
+      ],
+      "sha256": "cc00a8130cae91df488a3bb5e6ba3e371f9751c48a69e26c84c056951c867258",
+      "source": "src/ScanPending.lean"
+    },
+    "ScheduleCharge": {
+      "imports": [
+        "Init",
+        "RawHostBound"
+      ],
+      "sha256": "47a75fc54a7adc944a88d3ccf6de1440a70974f353589b4a9ae102f1488c44f4",
+      "source": "src/ScheduleCharge.lean"
+    },
+    "SeekClause": {
+      "imports": [
+        "Init",
+        "CursorHost",
+        "ShortcutEndpoint"
+      ],
+      "sha256": "485ec97b0f82d08ee613f3f600fa083793cde8878ce07400af6d8310e3a65000",
+      "source": "src/SeekClause.lean"
+    },
+    "ShortcutEndpoint": {
+      "imports": [
+        "Init",
+        "ValidCheck"
+      ],
+      "sha256": "7a152163cf2d44e37a8c767ce43ab000109670a629b3cf91acf4cfde2da2c66e",
+      "source": "src/ShortcutEndpoint.lean"
+    },
+    "SlotMeaning": {
+      "imports": [
+        "Init",
+        "LocalRouting",
+        "CursorHost"
+      ],
+      "sha256": "cd6c171a4027e0323dc8d85f589d32b83d9b21b637888512902aa6f65e82fb96",
+      "source": "src/SlotMeaning.lean"
+    },
+    "StableCut": {
+      "imports": [
+        "Init",
+        "HostSplit",
+        "BodyMachine"
+      ],
+      "sha256": "8d9ae1e1cf9023ff5032bda6ec4580f1741868a6f98a0ff51d9f0905fd570511",
+      "source": "src/StableCut.lean"
+    },
+    "StackBlocks": {
+      "imports": [
+        "Init",
+        "ReadTwoStackSmoke"
+      ],
+      "sha256": "e01e1cf0488a8c6d0ffc1ad5e47c8053d0aa2b9a2b87e69e030c1fa9686a14b0",
+      "source": "src/StackBlocks.lean"
+    },
+    "SweepBounds": {
+      "imports": [
+        "Init",
+        "SeekClause",
+        "ClauseEffect"
+      ],
+      "sha256": "e2ada631c011991c0f05e23cd813cdfc6ad7116f6a4ec2bd017dad8c91908ded",
+      "source": "src/SweepBounds.lean"
+    },
+    "SweepClock": {
+      "imports": [
+        "Init",
+        "DispatchClause"
+      ],
+      "sha256": "e92052469c27548c9f215c042051a9c17e59b235947f2c85da02190398da0226",
+      "source": "src/SweepClock.lean"
+    },
+    "Unused": {
+      "imports": [
+        "Init",
+        "FinalInterface"
+      ],
+      "sha256": "be5c470877f8f98b47113de481de25305fee936fa02cddd7fe3cd1d4017c8274",
+      "source": "src/Unused.lean"
+    },
+    "UnusedTokens": {
+      "imports": [
+        "Init",
+        "BinaryBorrow"
+      ],
+      "sha256": "8ec1eec52581e07e18dd3a320842219f87dbd98bdd26b330e5e87dbe2038e8f6",
+      "source": "src/UnusedTokens.lean"
+    },
+    "V9BitCost": {
+      "imports": [
+        "Init",
+        "Mathlib.RingTheory.AdjoinRoot",
+        "Mathlib.Algebra.Polynomial.BigOperators",
+        "Mathlib.Data.ZMod.Basic",
+        "Mathlib.Data.Fintype.Card",
+        "Mathlib.Tactic"
+      ],
+      "sha256": "b76e009e874bfc2a7796e74c840e18085eaec209fd3736f675f22ac45f401d99",
+      "source": "src/V9BitCost.lean"
+    },
+    "V9BitCostInterpolation": {
+      "imports": [
+        "Init",
+        "V9BitCost",
+        "NativeInterpolation",
+        "Mathlib.FieldTheory.Finite.Basic",
+        "Mathlib.Algebra.Ring.GeomSum"
+      ],
+      "sha256": "e33c9212d43b3e7bf5618b5040363b6a6f34ab061642af8622a22c987aab3f23",
+      "source": "src/V9BitCostInterpolation.lean"
+    },
+    "ValidCheck": {
+      "imports": [
+        "Init",
+        "RawPromise",
+        "OccurrenceExit",
+        "UnusedTokens"
+      ],
+      "sha256": "1a66f44604f7b6c0b5179eb5bde714faaa5c9048d2398b3a2828769ab1fa4f6b",
+      "source": "src/ValidCheck.lean"
+    },
+    "WireBound": {
+      "imports": [
+        "Init",
+        "Boundary"
+      ],
+      "sha256": "750af11a3a4bfad05f91dfddfa6436363cdc7cae43bf75bd2cb4f66c24f6eaec",
+      "source": "src/WireBound.lean"
+    }
+  },
+  "roots": [
+    "ExpectReadTwoV2"
+  ],
+  "source_selection": "imports in the historical stored proof closure, with byte-exact source identification"
+}

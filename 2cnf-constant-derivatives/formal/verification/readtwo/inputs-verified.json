@@ -1,0 +1,177 @@
+{
+  "dependency_revisions": {
+    "Cli": "91c18fa62838ad0ab7384c03c9684d99d306e1da",
+    "LeanSearchClient": "99657ad92e23804e279f77ea6dbdeebaa1317b98",
+    "Qq": "dea6a3361fa36d5a13f87333dc506ada582e025c",
+    "aesop": "725ac8cd67acd70a7beaf47c3725e23484c1ef50",
+    "batteries": "8da40b72fece29b7d3fe3d768bac4c8910ce9bee",
+    "importGraph": "d768126816be17600904726ca7976b185786e6b9",
+    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+    "plausible": "dfd06ebfe8d0e8fa7faba9cb5e5a2e74e7bd2805",
+    "proofwidgets": "556caed0eadb7901e068131d1be208dd907d07a2"
+  },
+  "direct_external_objects": {
+    "Init": {
+      "matches_historical_olean": true,
+      "olean_sha256": "1385bebe46eb1353b63655ad3a6aec55cb2f27c7cb2b1b6dba6385505b60f640"
+    },
+    "Mathlib.Algebra.BigOperators.Group.Finset.Basic": {
+      "matches_historical_olean": true,
+      "olean_sha256": "7f986837b165fdfd04a50cf5fd342f58af6308ca2a93ce13ea4106f48cfe2f21"
+    },
+    "Mathlib.Algebra.BigOperators.Group.Finset.Piecewise": {
+      "matches_historical_olean": true,
+      "olean_sha256": "f46f33b592ceca9f8b066960a9d79938661efa8cf5c43ce6e195c0f4c69ac56d"
+    },
+    "Mathlib.Algebra.BigOperators.Group.Finset.Powerset": {
+      "matches_historical_olean": true,
+      "olean_sha256": "8b3ed98ea7c18bc00b2536b370c03e30f3e03488834b51b694f9881a733a99b7"
+    },
+    "Mathlib.Algebra.BigOperators.Group.Finset.Sigma": {
+      "matches_historical_olean": true,
+      "olean_sha256": "b905dcc00c37c9397dfc0c70f10a6ef2304544cde7ad2e97fc140cd1ff9b591b"
+    },
+    "Mathlib.Algebra.BigOperators.Ring.Finset": {
+      "matches_historical_olean": true,
+      "olean_sha256": "a27e3658043e3eb03e1c69d42fb550675a9c1e022ee534c99c14d08694d3abfb"
+    },
+    "Mathlib.Algebra.MvPolynomial.CommRing": {
+      "matches_historical_olean": true,
+      "olean_sha256": "84dad928e0b3e0ba6d10e74b50006a154652489f58e9f02814f575d1e4b6f33f"
+    },
+    "Mathlib.Algebra.Polynomial.BigOperators": {
+      "matches_historical_olean": true,
+      "olean_sha256": "8128e20dc897169061afe13f5f77a5656817da4ea02335e4b2ee8e17bf4a8fb5"
+    },
+    "Mathlib.Algebra.Polynomial.Coeff": {
+      "matches_historical_olean": true,
+      "olean_sha256": "944f3850feed33c5cac8eeb3a50b8f0b22524ee7523a94d8d58e458bf452d5d1"
+    },
+    "Mathlib.Algebra.Polynomial.Derivative": {
+      "matches_historical_olean": true,
+      "olean_sha256": "33209782b6e97d49a2572950f3da965896aa0b3a43ba6f68c55cd8af5c1b6c57"
+    },
+    "Mathlib.Algebra.Ring.GeomSum": {
+      "matches_historical_olean": true,
+      "olean_sha256": "e2431a18f5aa0b09f06fe69b92f0ac367ebe1783035e9e3cdb54c293d5680465"
+    },
+    "Mathlib.Algebra.Ring.Int.Parity": {
+      "matches_historical_olean": true,
+      "olean_sha256": "78befe9a7b2ce24d85e8f5b9372ca87d95d04e758e3203a5c374aaf8858fd566"
+    },
+    "Mathlib.Data.Fin.Tuple.Basic": {
+      "matches_historical_olean": true,
+      "olean_sha256": "a122d8f22799d31d73133e104c88067151362b8cd6ba65f0b92667480765fea0"
+    },
+    "Mathlib.Data.Finset.Card": {
+      "matches_historical_olean": true,
+      "olean_sha256": "da4951d26d72c8842f23e35368bc739ef056d61065c1a723a514e46a14502041"
+    },
+    "Mathlib.Data.Fintype.Card": {
+      "matches_historical_olean": true,
+      "olean_sha256": "3fd13eb1394d7df871be573e1a0719bab217630089a9d2101778c848625245eb"
+    },
+    "Mathlib.Data.Fintype.EquivFin": {
+      "matches_historical_olean": true,
+      "olean_sha256": "68a2c79cced2c56a03bab85884a5705669879254a501d163c3110ee84f3f0e87"
+    },
+    "Mathlib.Data.Fintype.Pi": {
+      "matches_historical_olean": true,
+      "olean_sha256": "e39b9f5fc37267c99f5aaa81be197510f25975a35fc27f0ec44a1bd0ba234511"
+    },
+    "Mathlib.Data.Fintype.Powerset": {
+      "matches_historical_olean": true,
+      "olean_sha256": "8ad155e5825f38272f48756d4e70023b32bb899e4e8d8a368595cac6cd159695"
+    },
+    "Mathlib.Data.Fintype.Prod": {
+      "matches_historical_olean": true,
+      "olean_sha256": "30fa63f06d0a5eabc5503c2a00d798bf45866e221823dc537e4c0a2eb5a2a698"
+    },
+    "Mathlib.Data.Fintype.Sigma": {
+      "matches_historical_olean": true,
+      "olean_sha256": "7ae03ac9bbcaec4be5fe8256c539d55c3e1425dc310fb544914767ac72de99d4"
+    },
+    "Mathlib.Data.Int.Interval": {
+      "matches_historical_olean": true,
+      "olean_sha256": "65255928c82cdaa82c2490fd54b78f90d14da1e3ac4c1835e709cecbd7c2f30f"
+    },
+    "Mathlib.Data.Int.ModEq": {
+      "matches_historical_olean": true,
+      "olean_sha256": "277dfcc35250622544991a6a06981a74b64733c7423289876309c8e7977135b2"
+    },
+    "Mathlib.Data.List.Dedup": {
+      "matches_historical_olean": true,
+      "olean_sha256": "e4df36a4768589463a810242ed9bb6a9e9d1d3c86671a8000b19b42196c9a8d0"
+    },
+    "Mathlib.Data.List.FinRange": {
+      "matches_historical_olean": true,
+      "olean_sha256": "d1ee384833427acec0d0b8b8a7bfb3a0aa13582e03533eceb5ea33c0fd031302"
+    },
+    "Mathlib.Data.List.OfFn": {
+      "matches_historical_olean": true,
+      "olean_sha256": "b42f290e065c309bb08d6012203befcd2d2c5a0fa420a0d44fed2b314a0cf127"
+    },
+    "Mathlib.Data.Nat.BinaryRec": {
+      "matches_historical_olean": true,
+      "olean_sha256": "266ce088adeaaee44dd21fe97940dc29a00b064bf30cd322e835f1633676d59c"
+    },
+    "Mathlib.Data.Nat.Log": {
+      "matches_historical_olean": true,
+      "olean_sha256": "50bbca450d5b20c7f58fc9fba85453cf10b01986d28651072f8d4c3bdcfaa748"
+    },
+    "Mathlib.Data.ZMod.Basic": {
+      "matches_historical_olean": true,
+      "olean_sha256": "fc823cef16cb9b0dd1f0634800f8a1ed46d5a09cb784056180f6abf7f5cfc480"
+    },
+    "Mathlib.Data.ZMod.ValMinAbs": {
+      "matches_historical_olean": true,
+      "olean_sha256": "f8b633cf2ed00913682b547a66170851d61df7570d14d428db97b305b7d91e78"
+    },
+    "Mathlib.FieldTheory.Finite.Basic": {
+      "matches_historical_olean": true,
+      "olean_sha256": "e777e26c81f143916029c842c8ba3404bdc998694c8b8effafa6c9f57f4d6042"
+    },
+    "Mathlib.LinearAlgebra.Matrix.NonsingularInverse": {
+      "matches_historical_olean": true,
+      "olean_sha256": "d0ed0287c4250dd2097e02959877f284381e5071e093273a3653c26e18564a11"
+    },
+    "Mathlib.LinearAlgebra.Vandermonde": {
+      "matches_historical_olean": true,
+      "olean_sha256": "1a6cc80349b8e1ed09ad37e0c3f6051ac20eb9aa744b9f7c468ba8b476789617"
+    },
+    "Mathlib.NumberTheory.Padics.PadicVal.Basic": {
+      "matches_historical_olean": true,
+      "olean_sha256": "6bd812298eca55153407aca1e079c6e73a5de12509c83a7d44c2def44c7ebeb0"
+    },
+    "Mathlib.RingTheory.AdjoinRoot": {
+      "matches_historical_olean": true,
+      "olean_sha256": "f8e5b4f0bd968a4e4ac74fa41e073733b5a9f577fcea90a444fb854161f4fefe"
+    },
+    "Mathlib.RingTheory.Valuation.Basic": {
+      "matches_historical_olean": true,
+      "olean_sha256": "1bd793054a42892e97c17a6442235844f9e2d47efa9097e4218ea9ce6de79a74"
+    },
+    "Mathlib.Tactic": {
+      "matches_historical_olean": true,
+      "olean_sha256": "a834c90f55fe9a5870665245d35116b0d5c3674f680a098b5992b06196f64b6a"
+    },
+    "Mathlib.Tactic.FinCases": {
+      "matches_historical_olean": true,
+      "olean_sha256": "2bb33c9fdad678bb199804392d94c4c25c5c2ea25a049afabbe37b816578ebaf"
+    },
+    "Mathlib.Tactic.Ring": {
+      "matches_historical_olean": true,
+      "olean_sha256": "93cae5174a2f089f455b0a13e5bf7389e086200ce79550f9aa56e6e1639ad234"
+    },
+    "Std": {
+      "matches_historical_olean": true,
+      "olean_sha256": "4c2742fb32b6ae4d6f57e1c39b3d1eb47aa161dc265be6d1126630e8acfcec3f"
+    }
+  },
+  "historical_vendor_match_required": true,
+  "lake_manifest_sha256": "c7186d4d8de64de6c31e24fd0b5ca35a7899ddbdf50f6c29a9b180dfa6c931d7",
+  "lane": "readtwo",
+  "lane_lock_sha256": "1097af4554e53def48327e6ce1ca99a08a8a55ef089c7de524b020e0346edbda",
+  "lean_version": "Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "project_modules": 156
+}

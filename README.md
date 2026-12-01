@@ -1,6 +1,6 @@
 # Some Research Inspired by OpenAI’s ETH Preprint
 
-This repository collects nine papers on polynomial reconstruction, interpolation-based exact counting, and sparse interpolation. The counting papers study the algorithmic ideas in OpenAI’s [ETH preprint](https://github.com/openai/math/tree/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026), giving time upper bounds for specified machines and lower bounds for specified representations or executions.
+This repository collects papers on polynomial reconstruction, interpolation-based exact counting, sparse interpolation, and parity projections. Several of the counting papers study the algorithmic ideas in OpenAI’s [ETH preprint](https://github.com/openai/math/tree/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026), giving time upper bounds for specified machines and lower bounds for specified representations or executions.
 
 **Author:** Chuhang Ding (Peking University). [AI contribution disclosure](AI_DISCLOSURE.md).
 
@@ -10,7 +10,7 @@ Each paper has its own directory. Papers 2 and 3 share a [Lean project](shared/r
 
 After changing a PDF, TeX source or README that a hash record covers, run `python check_release_hashes.py` to check `EDITORIAL_BUILDS.json` and the `SHA256SUMS.txt` manifests.
 
-**Lean source inventory:** [18,175 tracked files and 1,565,753 physical lines](#lean-source-inventory), counted by repository path. See [declaration counts and audit scope](#lean-declaration-counts-and-audit-scope) for proof-environment statistics.
+**Lean source inventory:** [19,136 tracked files and 1,680,185 physical lines](#lean-source-inventory), counted by repository path. See [declaration counts and audit scope](#lean-declaration-counts-and-audit-scope) for proof-environment statistics.
 
 | Paper (PDF) | Directory | Lean verification |
 | --- | --- | --- |
@@ -23,6 +23,7 @@ After changing a PDF, TeX source or README that a hash record covers, run `pytho
 | [Exact Computation at Finite Precision: Algebraic Interfaces and Resource Bounds](paper-vii/Exact_Computation_at_Finite_Precision.pdf) | [Paper 7](paper-vii/README.md) | [Theorem map](paper-vii/verification/theorem-map.tsv) · [Verification scope](paper-vii/verification/SCOPE.md) |
 | [Sharp Time Upper Bounds for Exact Counting of Bounded-Width CNFs](eth-sharp-upper-bounds/paper.pdf) | [Sharp upper bounds](eth-sharp-upper-bounds/README.md) | [Theorem correspondence](eth-sharp-upper-bounds/THEOREM_CROSSWALK.md) |
 | [Sharp Sample Bounds for Sparse Interpolation on Prescribed Arithmetic Progressions](sparse-interpolation/paper/Grenet.pdf) | [Sparse interpolation](sparse-interpolation/README.md) | [Theorem index](sparse-interpolation/COVERAGE.md) · [Verification record](sparse-interpolation/VERIFICATION.md) |
+| [Width Lower Bounds for Bounded Constant Derivatives on 2CNF](2cnf-constant-derivatives/paper.pdf) | [2CNF parity projections](2cnf-constant-derivatives/README.md) | [Theorem crosswalk](2cnf-constant-derivatives/VERIFICATION.md) · [Lean source replay](2cnf-constant-derivatives/formal/README.md) |
 
 ## Optimal Degrees for Local Polynomial Reconstruction on the Boolean Cube
 
@@ -129,6 +130,7 @@ These figures are taken from the audit record linked in each row. Some records c
 | 7 · Exact computation, frozen 8,878-module baseline | 189,449 | 113,846 | Standard only | [Stored-body baseline audit](paper-vii/verification/stored-body-audit/README.md) · [Current claim-level evidence](paper-vii/verification/claims/README.md) |
 | 8 · Sparse interpolation, 47 paper modules + 1 editorial module | 839 | 721 | Standard only | [Full audit](sparse-interpolation/verification/full-declaration-audit/README.md) |
 | 9 · Sharp ETH upper bounds, 4,063-module standalone replay | 91,516 | 55,099 | Standard only | [Full audit](eth-sharp-upper-bounds/rebuild/full-declaration-audit/README.md) |
+| 10 · 2CNF parity projections, 958 modules rebuilt across two isolated proof projects | 27,548 | 17,321 | Standard only | [Replay and full audit](2cnf-constant-derivatives/VERIFICATION.md#release-replay-and-axiom-audit) |
 
 - **Separate replay scopes.** Paper 1's 165 named checks and earlier inventory of 216 public theorem declarations use different inclusion criteria from its full audit. Paper 6's current C1 and J8 replays separately report 461 / 232 and 135 / 28 declaration / theorem rows. Paper 7's integrated claim modules have their own receipts; the frozen row does not count the entire current source tree. Paper 8's paper-only audit accounts for 837 declaration rows and 719 theorem rows; the one-module editorial check adds two theorem rows. Paper 9's later [official-interface crosswalk](eth-sharp-upper-bounds/THEOREM_CROSSWALK.md#checked-transport) is separate from the standalone inventory.
 - **Paper 5’s historical count.** The [earlier 643-module audit](rank-budget-barriers/verification/joint-kernel.txt) counted 12,664 declarations and 8,370 theorem declarations with the merged-environment owner filter. The current row also counts the stored variants whose names resolve to a different owner; the two counting scopes are not interchangeable.
@@ -137,7 +139,7 @@ These figures are taken from the audit record linked in each row. Some records c
 
 ## Lean source inventory
 
-The table counts every tracked regular file whose path ends in `.lean` in the [source snapshot `b31d4b6`](https://github.com/dch-and-Elara/some-research-inspired-by-openais-eth-preprint/tree/b31d4b60847453e8f40d493470855064200d31c7). A physical line is a newline-terminated line or the final nonempty line segment without a newline. Blank lines, comments and Lean build configuration files count. Paths are the unit of counting, so copies in separate projects or replay directories are retained. Untracked build objects, external dependencies not committed here, and Lean source inside archives are excluded.
+The table counts every tracked regular file whose path ends in `.lean` in this repository revision. A physical line is a newline-terminated line or the final nonempty line segment without a newline. Blank lines, comments and Lean build configuration files count. Paths are the unit of counting, so copies in separate projects or replay directories are retained. Untracked build objects, external dependencies not committed here, and Lean source inside archives are excluded.
 
 | Repository directory | Tracked `.lean` files | Physical lines |
 | --- | ---: | ---: |
@@ -147,11 +149,12 @@ The table counts every tracked regular file whose path ends in `.lean` in the [s
 | [Shared proof sources](shared/) | 107 | 18,735 |
 | [Root separation](root-separation/) | 190 | 26,633 |
 | [Rank-budget barriers](rank-budget-barriers/) | 676 | 78,056 |
-| [Retained execution](checked-retained-execution/) | 3,207 | 345,281 |
-| [Exact computation](paper-vii/) | 9,197 | 690,449 |
+| [Retained execution](checked-retained-execution/) | 3,208 | 345,397 |
+| [Exact computation](paper-vii/) | 9,198 | 690,565 |
 | [Sparse interpolation](sparse-interpolation/) | 49 | 6,777 |
 | [Sharp ETH upper bounds](eth-sharp-upper-bounds/) | 4,692 | 391,029 |
-| **Repository total** | **18,175** | **1,565,753** |
+| [2CNF parity projections](2cnf-constant-derivatives/) | 959 | 114,200 |
+| **Repository total** | **19,136** | **1,680,185** |
 
 These are source-tree metrics, not counts of independent proofs or recompiled modules. In particular, Papers 2 and 3 share a proof project, and the upper-bound directory includes reused source files. The audit table above gives a separate measure.
 

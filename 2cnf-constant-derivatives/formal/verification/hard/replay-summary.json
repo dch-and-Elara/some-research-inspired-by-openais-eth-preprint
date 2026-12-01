@@ -1,0 +1,26 @@
+{
+  "blocked": 0,
+  "clean_object_scope": "Both disjoint source-compilation phases wrote into the originally empty local project object root.",
+  "compiled_from_source": 802,
+  "failed": 0,
+  "module_receipt_sha256": "3a18448ecf7a17aa5c7e91f56af7f337290e443cb5b7314acebc25bd143e83e2",
+  "owned_module_count": 802,
+  "passed": true,
+  "phases": {
+    "initial": {
+      "compiled_from_source": 648,
+      "failure_explanation": "Lean searches the first directory for a module namespace, not the first directory with the individual object's filename. A single-file Mathlib cache addition was shadowed, so the path guard refused to compile this module. This was not a source compile failure.",
+      "receipt_sha256": "7b776ccb072c50c3b302b11c64abd047e3d64c5c5718b6b966940bf09a0b96ca",
+      "route_preflight_failure": "Paper7.WordSimulationPrimitives"
+    },
+    "same_clean_root_route_repair": {
+      "compiled_from_source": 154,
+      "namespace_resolution": "single unified matching Mathlib vendor root",
+      "receipt_sha256": "c1086fbbb0253961f61c9c66ee984ed4e9b90b730b289b4d4ed3fc1b679626ea"
+    }
+  },
+  "roots": [
+    "ExpectHardV2",
+    "PaperMeasuredFinal"
+  ]
+}

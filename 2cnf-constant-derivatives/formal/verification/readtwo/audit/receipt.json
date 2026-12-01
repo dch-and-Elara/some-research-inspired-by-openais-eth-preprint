@@ -1,0 +1,69 @@
+{
+  "auditor_sha256": {
+    "StoredAudit.lean": "e1b42c3e4a79a2b446a792cac63c6d356f20ff1148a7d61e74fdb1919283765e",
+    "audit_stored.py": "2490f4237411967056ed948e982cc2ca139e665500165c3b57fec5c71280d316",
+    "replay.py": "f3511d9ff90f85c4bcc4c15b4d2085a8fcb0976357b1de42bea00854b7cfac82"
+  },
+  "axiom_upper_bound_module_and_name": [
+    [
+      "Init.Core",
+      "Quot.sound"
+    ],
+    [
+      "Init.Core",
+      "propext"
+    ],
+    [
+      "Init.Prelude",
+      "Classical.choice"
+    ]
+  ],
+  "declaration_kinds": {
+    "constructor": 61,
+    "definition": 1746,
+    "inductive": 38,
+    "recursor": 38,
+    "theorem": 3497
+  },
+  "declarations": 5380,
+  "dependency_revisions": {
+    "Cli": "91c18fa62838ad0ab7384c03c9684d99d306e1da",
+    "LeanSearchClient": "99657ad92e23804e279f77ea6dbdeebaa1317b98",
+    "Qq": "dea6a3361fa36d5a13f87333dc506ada582e025c",
+    "aesop": "725ac8cd67acd70a7beaf47c3725e23484c1ef50",
+    "batteries": "8da40b72fece29b7d3fe3d768bac4c8910ce9bee",
+    "importGraph": "d768126816be17600904726ca7976b185786e6b9",
+    "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+    "plausible": "dfd06ebfe8d0e8fa7faba9cb5e5a2e74e7bd2805",
+    "proofwidgets": "556caed0eadb7901e068131d1be208dd907d07a2"
+  },
+  "direct_project_axioms": 0,
+  "input_replay_pins": {
+    "inputs-verified.json": "fb0aa16efd8bc8db7ea257f2e72863748477832ccab4dc1bc08d58c9742dd4a4",
+    "lake-manifest.json": "c7186d4d8de64de6c31e24fd0b5ca35a7899ddbdf50f6c29a9b180dfa6c931d7",
+    "modules.jsonl": "c7e0bfb641aed9c64544682153868e468fac58e86ac1878b87eb5af11f9bfb4f",
+    "replay-summary.json": "546359e2152b7bb5ec388af649028e4f35a5afb9d07dcaa2cb1d0b6b54442692",
+    "sources.lock.json": "1097af4554e53def48327e6ce1ca99a08a8a55ef089c7de524b020e0346edbda"
+  },
+  "method": "Stored type, value, opaque proof, recursor reductions and constructor metadata; conservative union of same-named payloads in original import closures and a least fixed point of recursively reachable axiom references.",
+  "object_modules_with_dependencies": 4959,
+  "passed": true,
+  "project_modules": 156,
+  "project_objects_recompiled": 156,
+  "reachable_declaration_occurrences": 26435,
+  "references_with_multiple_possible_payloads": 9,
+  "report_sha256": {
+    "declarations.tsv": "b987b634c1541c7127ade09887474ce1bedbec99141ff294c143e5d3a6dbf2eb",
+    "imports.tsv": "ac97b86310323df6c54d8221af8b85cd5bd4e8b7648a27bbf8694594ec3ad3b1",
+    "modules.tsv": "20787df7e684b7de90cbe7ec8a26402dc864ea58812157a03ec8831f45ac9395",
+    "object-identities.tsv": "08d5cd0c9a700289a155e6c1d615a1bfc85a287cefebac6232ef983370852e44",
+    "root-modules.txt": "0ea23bc7d4286a100ff7076ab812fbfd42e61eea69d43e2dde1098a36a953182"
+  },
+  "resolved_dependency_edges": 533160,
+  "scope": "readtwo: full lane",
+  "seconds": 111.098,
+  "theorem_declarations": 3497,
+  "toolchain": "Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "unresolved_references": 0,
+  "untrusted_axioms": []
+}

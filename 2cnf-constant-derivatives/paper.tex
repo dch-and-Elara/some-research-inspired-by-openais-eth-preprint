@@ -1,0 +1,138 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amsthm,amssymb}
+\usepackage[margin=22mm]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\F}{\mathbb F_2}
+\newcommand{\SAT}{\mathrm{3SAT}}
+\newcommand{\NPS}{\mathrm{NP}\not\subseteq\mathrm{SUBEXP}}
+\title{Width Lower Bounds for Bounded Constant Derivatives on 2CNF}
+\author{Chuhang Ding\\Peking University}
+\date{November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For each target parity, finding whether a Boolean formula has a nonempty set of at most \(K\) variables whose parity projection is identically that target requires doubly exponential dependence on primal width, under \(\NPS\). The lower bound holds for positive unit-free 2CNF with a supplied path decomposition. A separate reduction gives signed read-three bipartite unit-free 2CNF, whereas both objectives are polynomial-time decidable at read two. A logarithmic rectangle cover and two parity-preserving applications of a crown give the positive instances. The zero target uses a path payload with even total parity and no small zero projection. Directed implication cycles yield the occurrence bound and give different budget transformations for the two targets.
+\end{abstract}
+
+\section{Problem and computational model}
+Write \(D_S f(x)=\bigoplus_{y\in\{0,1\}^S} f(x_{V\setminus S},y)\). An instance consists of a 2CNF on a numbered universe \(V\), a nonnegative integer \(K\), and a supplied primal path decomposition. For a fixed \(c\in\{0,1\}\), the question is whether \(\varnothing\ne S\subseteq V\), \(|S|\le K\), and \(D_S f\equiv c\). Each clause has two distinct variables on the hard families. Pathwidth below is the width of the supplied decomposition, namely maximum bag size minus one. A tree decomposition may also be supplied in the treewidth version. Read counts literal occurrences, including both incidences when a variable occurs twice in a clause.
+
+The model is deterministic multitape Turing computation on binary strings. One may equivalently use finite-control machines with finitely many binary stacks. A tape is represented by two stacks and a scanned symbol in finite control. The converse simulation keeps each stack head at its top. The finite tape alphabet encodes emptiness and the two stack symbols. We use binary IDs in explicit clause and bag lists. For example a natural number uses its nonempty binary digit string \(b\) with prefix \(1^{|b|}0\). A list is prefixed by its length and a signed literal includes a sign bit. The input length \(\ell\) includes all bags and the binary budget. Standard polynomially intertranslatable explicit encodings give the same conclusions here. We use the convention \(\mathrm{SUBEXP}=\bigcap_{\epsilon>0}\mathrm{DTIME}(2^{O(\ell^\epsilon)})\) from \cite{ss}.
+
+\begin{theorem}\label{thm:main}
+Assume \(\NPS\). For each \(c\in\{0,1\}\), there is no deterministic algorithm for the above decision problem with time \(\ell^{O(1)}2^{2^{o(w)}}\) on either of the following input families, even with the decomposition supplied:
+\begin{enumerate}
+\item positive unit-free 2CNF
+\item signed unit-free bipartite 2CNF of read at most three, with each variable negative exactly once.
+\end{enumerate}
+The second family may have any prescribed fixed lower bound on primal girth. These lower bounds also hold for supplied tree decompositions and for computing the minimum nonempty certificate size. The general upper bound is \(\ell^{O(1)}2^{2^{O(w)}}\) for both targets \cite[Theorems~6.3 and E.1 and the zero-target modification after the proof of E.1]{ss}.
+\end{theorem}
+
+\begin{theorem}\label{thm:two}
+Both decision problems on read-two 2CNF are polynomial-time decidable. No decomposition is needed in the input for this claim.
+\end{theorem}
+
+Sheshadri and Smirnov proved the width lower bound for circuits and asked whether it extends to 2CNF \cite[discussion following Theorem~6.3]{ss}. Theorem~\ref{thm:main} resolves this question under their assumption.
+
+The parity projection removes \(S\) from every algebraic normal form (ANF) monomial containing \(S\), and discards every other monomial. The surviving supports stay distinct. Consequently target one means that \(S\) is an inclusion-maximal support, and target zero means that no supported monomial contains \(S\). This observation is also \cite[Lemma~2.1]{ss}.
+
+\section{Address functions and their circuits}
+Start from \(\SAT\) with clauses of width at most three. Delete tautologies and repeated literals and clauses. Densely renumber the surviving variables, using only those appearing in a remaining clause. Let \(n\) be their number and \(m_0\) the number of clauses. An empty clause means no. In the absence of an empty clause, \(m_0\le (2n)+(2n)^2+(2n)^3\), and at most one clause means yes. For these easy answers, output the positive edge with budget two or one for target one, and the four-vertex positive path with budget four or one for target zero, for yes or no respectively. The four-vertex claim follows from Lemma~\ref{lem:path}. Both fixed formulas are nonconstant.
+
+Otherwise set \(q=\lceil\log_2 m_0\rceil\) and copy the last clause until the table has \(2^q\) entries. Let \(a_i,b_i\) select true and false, respectively. Let \(g_i^b(y)\) be one if setting the \(i\)-th variable to \(b\) satisfies no literal at address \(y\). Write
+\[
+ U=\prod_{i=1}^n(a_i g_i^1(y)+b_i g_i^0(y)),\qquad
+ F_1=\prod_{i=1}^n(a_i+b_i)+U.
+\]
+This is the addressed selector construction of \cite[Theorem~E.4]{ss}. For an assignment \(\alpha\), let \(A_\alpha\) contain its \(n\) selected variables. The coefficient function of the selector monomial \(A_\alpha\) is \(1+\prod_i g_i^{\alpha_i}(y)\). A supported term has at least \(n\) variables. At size \(n\) the only candidate is \(A_\alpha\), and it is a maximal support exactly when the coefficient function is identically one. This means that \(\alpha\) satisfies every clause because the padded address map is surjective onto the original clauses. The all-zero selector assignment gives value zero. At an addressed nonempty clause, choose selectors of an assignment satisfying that clause, and the value is one.
+
+For target zero add a fresh input \(e\) and let \(V\) consist of selectors, address bits and \(e\). Use
+\[
+ F_0=U+\sum_i x_{V\setminus\{a_i,b_i\}},\qquad x_W=\prod_{v\in W}v.
+\]
+The tag \(e\) prevents cancellation with \(U\). Each extra support forces any zero certificate to meet its omitted pair. At budget \(n\), the candidate is exactly \(A_\alpha\). Its derivative kills the extra terms and is \(\prod_i g_i^{\alpha_i}(y)\), identically zero exactly when all clauses are satisfied. The distinct tagged terms show \(F_0\ne0\).
+
+Here is an actual bounded-fan-in schedule. Keep all address bits. For each \(i\) and each polarity scan the padded table. For each clause containing that literal, serially compute the equality monomial for that address, XOR it into an accumulator initially one, and release the temporary wires. Since the equality tests are disjoint this gives \(g_i^b\). Update the serial product for \(U\) and update the other product for \(F_1\) in the same scan of selector pairs. For \(F_0\) put \(u_i=a_ib_i\) and update \((P,T)=(u_i P,u_iT+P)\) from \((1,0)\) using the old \(P,T\). At the end multiply \(T\) by \(e\prod_j y_j\), then XOR with \(U\). At most \(q+O(1)\) wire names are live at any event. Use a bag at each gate containing wires between their first and last use, including their creation. Each gate's inputs and output are in its bag. Each comparison takes \(O(q+1)\) gates, giving \(O(n\,2^q(q+1))\) gates including the final accumulators.
+
+\section{The positive compiler}
+For every gate, write one signed clause for each distinct input row, enforcing its output when the row agrees. Pin the last wire to one. Fixed public inputs admit exactly one consistent gate extension, which satisfies the pin exactly when \(F_c=1\).
+
+The following gives the construction behind \cite[Lemma~5.1]{ss}, using a parity triangle as in \cite[proof of Theorem~3.5]{faben}. For each wire \(z\), make a positive triangle on \(z,\bar z,\eta_z\). For fixed \(z,\bar z\), the parity over \(\eta_z\) is one exactly when \(z\ne\bar z\): the case \(00\) fails, \(11\) gives two choices, and either mixed case gives one. For each signed gate clause \(C=\bigvee_j l_j\), introduce \(d_C\) with its own complement triangle. Use a positive edge \((\overline{l_j}\lor d_C)\) for every literal. After contracting the triangles, \(d_C\) is forced to one when some \(l_j\) is true and otherwise takes two values. Its parity is the clause indicator. The remaining sum over internal wires therefore gives \(F_c\). All edges have distinct endpoints. Public inputs retain their original wire vertices and every other vertex is a helper. If the helper count is even, append a disjoint three-vertex path, whose five satisfying assignments have odd parity. If the count is one, append a disjoint edge, whose three satisfying assignments have odd parity. In the nontrivial branch there are already wire triangles. This gives an odd number \(m\ge3\) of helpers \(H\), and \(D_H Q=F_c\).
+
+Replace each live wire in the schedule by its triangle. Repeat a bag for each signed clause hosted there, with that clause's three private vertices added. Gates have at most two inputs, so the number of copies per event is bounded. A wire triangle edge is covered wherever its wire is live. Each clause edge is covered in its private copy. Each old wire interval extends across the copies. Add a separate padding bag if needed. This constructs a path decomposition of \(Q\) of width \(O(q+1)\). Both the helper count and the graph size are polynomial in \(n+2\).
+
+\section{Crown rules for the two targets}
+A crown on \(G\) has odd helper set \(H\) of size \(m\ge3\), and one marker \(t_i\) for each helper \(h_i\). Join each marker to every old vertex except its mate. Let \(W\) be the old vertices, \(M\) the markers, and \(Z=W\cup M\). The graph is positive and unit-free. When the markers are one the function equals \(G\). With one marker zero, its mate is free and every other old bit is forced to one. With at least two marker zeros, all old bits are forced to one. Over \(\F\), the algebraic normal form of the crown is
+\begin{equation}\label{eq:crown}
+x_M G + x_W\Big(1+\sum_i x_{M\setminus\{t_i\}}\Big)
+ + \sum_i x_{W\setminus\{h_i\}}(x_{M\setminus\{t_i\}}+x_M).
+\end{equation}
+Indeed the second case is selected by \((1+t_i)x_{M\setminus\{t_i\}}\). Subtracting all of these and \(x_M\) from one isolates the multi-zero case. The resulting \(m+1\) coefficient is even. Each one-zero case accepts \(x_{W\setminus\{h_i\}}\), and the multi-zero case accepts \(x_W\). The displayed expression also uses that a positive edge on distinct variables is satisfied with at most one zero.
+
+For target one, include a fresh dummy in \(W\) before the crown, with no old edges. The full term from \(x_M G\) is absent. Each term omitting one helper or marker from \(Z\) occurs once and has size \(|Z|-1\). The only possible overlaps from the old term would require the dummy. All other added terms are contained in such guards. Old terms missing a helper lie strictly under the guard omitting that helper, since they also miss the dummy. The remaining old terms contain all helpers and markers, and are maximal precisely when their projected terms in \(D_H G\) are maximal. Thus below \(|Z|-1\) the target-one budget increases by \(2m\), allowing even an empty projected support if it is maximal. In our two uses the projection is nonconstant, excluding that case. This is the crown rule of \cite[Lemma~5.2 and Appendix~A]{ss}, stated for arbitrary old positive edges.
+
+\begin{lemma}\label{lem:path}
+For \(K\ge1\), the positive path formula \(J_K\) on \(3K+1\) vertices is nonzero, has zero full ANF coefficient, and has no nonempty zero certificate of size at most \(K\).
+\end{lemma}
+\begin{proof}
+The satisfying assignments have independent zero positions. On the path with \(a\) vertices their number is the Fibonacci number \(F_{a+2}\), by separating the cases for the last vertex, with \(F_0=0,F_1=1\). The mod-two recurrence has period three and \(F_{3K+3}\) is even. Fixing vertex \(i\) to zero forces its neighbors to one. The parity count is \(F_iF_{3K+2-i}\), including the endpoints where the missing side has one assignment. This is the ANF coefficient of the support omitting \(i\). For \(i\equiv1\pmod3\) both factors are odd. A zero certificate must contain all \(K+1\) of those vertices. The all-ones assignment satisfies the path.
+\end{proof}
+
+For target zero use \(G=QJ_K\), with a disjoint path wholly outside the helper set. The old full coefficient and all old coefficients missing just a helper vanish, because they would use the full path coefficient. Thus the full coefficient in \eqref{eq:crown} vanishes and every near-full helper or marker guard occurs. A zero certificate must contain \(H\cup M\). Differentiating there yields exactly \((D_H Q)J_K\), since none of the added supports contains the whole core. On the remaining independent variable sets a derivative of the product is the product of the two derivatives. A product on disjoint input sets vanishes identically only if one factor vanishes identically. At remaining budget at most \(K\), Lemma~\ref{lem:path} excludes the path factor, including the empty set since \(J_K\ne0\). The other factor is nonzero before differentiation in both uses. Thus the new budget is \(2m+K\) and equivalence respects nonemptiness.
+
+\section{Compression and second crown}
+First form the conceptual crown around \(Q\), with \(K=n\), and set \(K_1=2m+n\). For target one its guard size is \(2m+|X|\), where \(X\) denotes the public inputs. Since \(|X|\ge2n\), it exceeds \(K_1\). For zero use \(J_n\) as above. Write \(G_1\) for the conceptual result, which is positive and nonconstant because it has an edge.
+
+Use \(r_0=1+2\lceil\log_2 m\rceil\) rectangles to cover its marker edges. One consists of markers versus all nonhelper old vertices. Index the matched helper-marker pairs by distinct binary strings. For each bit and orientation take markers of that bit value and helpers of the opposite value. Two unequal indices are separated by some such rectangle, while pairs at equal indices are omitted. Overlapping rectangles repeat clauses without changing their Boolean value.
+
+For \(U\times W\), introduce \(a,c,b\) and clauses \(u\lor a,\ a\lor c,\ c\lor b,\ b\lor v\) for \(u\in U,v\in W\), keeping the middle clauses even if either side is empty. The sum in \(c\) is \(1+ab\). Any zero in \(U\) pins \(a=1\) and any zero in \(W\) pins \(b=1\). Over \(a,b\), the counts contributing one are \(3,1,1,0\) as neither, only the left, only the right, or both sides have a zero. Their parity is exactly the rectangle clause product. Helpers of different rectangles are disjoint, so summing them factors at every boundary assignment. In the resulting graph \(G'\), the \(r=3r_0\) private bits thus project to \(G_1\) when all are summed.
+
+Apply the crown a second time, now to \(G'\) with just those \(r\) helpers. This is an ordinary positive unit-free 2CNF, with final budget \(K=2r+K_1\). For one use the new dummy. The guard size is \(|V(G_1)|+2r>K\). The latter inequality follows from the strict first guard bound. For zero use \(J_{K_1}\). The second projected function is nonzero since \(G_1\) accepts all ones. The two crown rules show that the emitted decision agrees with \(\SAT\) for each target.
+
+For the supplied decomposition, start with the bags of \(Q\), append singleton bags for the first markers and dummies and path edge bags for the zero payloads. Their underlying objects are disjoint. Put every rectangle-private bit and every second marker in every bag. After deleting these \(2r\) broadcast vertices, only the compiler edges and path edges remain. Thus every edge is covered, and all vertex occurrences are intervals. The width is at most the underlying width plus \(2r=O(\log(n+2))\). All sizes are polynomial, since the two path lengths are \(3n+1\) and \(3K_1+1\), and the rectangular replacements and outer crown use \(O(r(|V(G_1)|+r+K_1))\) edges beyond the compiler and paths.
+
+\section{Signed read-three instances}
+The signed lift applies also to the fixed yes- and no-instances of Section~2. Begin with the emitted nonconstant positive graph on \(N\) vertices and maximum degree \(\Delta\ge1\). For any fixed desired girth \(g\ge3\), choose an even stride \(s\ge g+1\) and put \(B=s\Delta\). Replace each old variable by \(B\) copies, with clauses \(\neg x_i\lor x_{i+1}\) cyclically. This is the classical bounded-occurrence copy mechanism \cite{tovey}. It forces equality on a group in every satisfying assignment. Route each original edge to one port in each endpoint group. Process edges in nondecreasing order of their first covering bag, breaking ties by a fixed edge order used both in port numbering and in the walk. In each group occurrence number \(j\), starting at zero, is at position \(sj+\epsilon\), using \(\epsilon=0\) for the smaller old endpoint and \(1\) for the larger. All positions fit and are distinct within a group. The intergroup edges form a matching. Parity of position is a two-coloring for both the cycle and matching edges. Each copy appears negatively once, positively once on its cycle, and at most once as a port. A simple cycle confined to a group has length \(B\). A simple cycle using a matching edge must traverse between distinct ports in a group. Along that group the spacing is at least \(s-1\), including across the closing edge. This gives girth at least \(g\).
+
+Fix any set \(S\) of copies summed, and let \(T\) be the groups entirely summed. If the fixed values within some group disagree, there is no satisfying completion. Otherwise each satisfying candidate completion is diagonal, in bijection with an original completion for \(T\). Every original boundary occurs via a consistent boundary. Thus for target one each group has at most one unsummed copy, and \(D_T F\equiv1\). A corresponding \(S\) has size \(BN-N+|T|\), and every \(T\) can be realized at this cost. For zero the only requirement is \(D_T F\equiv0\). The least size is \(B|T|\), attained by taking whole groups. The old \(F\) is nonconstant so \(T=\varnothing\) cannot work for either target. Hence the signed thresholds are respectively \(BN-N+K\) and \(BK\).
+
+The layout walks through the old bags. For each active group keep an anchor at position zero and its current position. When advancing, introduce the next position, cover the implication, then drop the old current position unless it is the anchor. At an edge event walk both groups to their ports and cover the edge. When a group leaves, finish traversing its cycle, cover the closing clause and drop the final copy and anchor. Entering groups start at the anchor. Between old bag steps first retire groups that leave and then introduce groups that enter, so there are never more active groups than the size of a current old bag. Each copy has one contiguous interval. The number of live copies is at most twice that bag size plus one, with the one transient copy needed only while advancing. Thus the width is at most \(2(w_{\rm old}+1)\).
+
+\section{Bit cost, lower bound and read two}
+All generators above are explicit list algorithms. The raw input length \(L\) bounds the number of parsed literal occurrences and hence the dense \(n\), even when the declared variable count or IDs are large. Densification and deduplication can use repeated scans and lexicographic comparisons on binary words. Each comparison uses at most \(L\) bits. Address enumeration visits at most \(2m_0\) indices. Equality tests and gate emission have the bound in Section~2. The compiler finds wire intervals by scanning its event list and emits at most a constant number of bags per event. The rectangle loops run over the helper list at most \(2\lceil\log_2m\rceil\) times. Outer markers and old vertices can be paired by nested polynomial loops with a mate comparison. Old edge hosts in the signed stage can be found by scanning old bags or taking the maximum of their endpoints' first occurrence, checking it against both last occurrences. The walk emits \(O(NB+|E|)\) elementary events, with at most one polynomial-size bag per event when explicitly materialized. The old graph has polynomially many vertices and edges and \(B\le sN\) for fixed \(s\). Every counter or new vertex ID has \(O(\log(L+2))\) bits. Even if each list lookup, update, or emission uses a full scan of the polynomial-size intermediate data, each operation is realized by sequential bit copying, comparison, or binary arithmetic on a fixed number of tapes or stacks. Thus the entire computation takes \(L^{O(1)}\) bit steps and the encoded result, including its decomposition, has polynomial length. The construction neither queries a derivative solver nor searches for a decomposition.
+
+Suppose one family for one target admits the forbidden time. Apply its concrete generator to \(\SAT\) and run that solver. Invalid input encodings can be rejected in polynomial time. For any \(\delta>0\), width \(w\le C\log_2(L+2)\) and exponent \(a(w)=o(w)\) give \(2^{a(w)}\le O((L+2)^\delta)\). The finitely many widths below the asymptotic cutoff contribute a fixed constant. A polynomial time factor has no effect on membership in \(\mathrm{SUBEXP}\). Therefore \(\SAT\in\mathrm{SUBEXP}\). For a fixed NP language reduce to width-at-most-three SAT by the classical polynomial many-one construction \cite{cook,karp}. If output length is \(O(L^d)\), apply the obtained SAT bound with exponent smaller than \(\delta/d\). This places every NP language in \(\mathrm{SUBEXP}\), a contradiction. A supplied path is also a supplied tree decomposition. A minimum-certificate algorithm decides the budget question by comparison, taking a separate no-certificate output when needed. This proves Theorem~\ref{thm:main}.
+
+If the variable universe is empty or the budget is zero, neither target has a nonempty certificate. For a valid input with an empty clause, the function is identically zero; target zero then has a certificate of size one whenever the universe is nonempty, and target one has none. In other cases, the simple primal graph of read-two 2CNF has maximum degree two, hence each component is a path, cycle or isolated vertex. A path uses its consecutive edge bags and a cycle uses consecutive pairs along the opened cycle with the opening vertex added to every bag. Isolated vertices get singleton bags. Concatenating gives width at most two. Repeated clauses and unit clauses do not increase the simple graph width, and all their variables are still covered. The construction is polynomial in the literal-list size using incidence lists. For a convention listing unused variables implicitly by a large binary total, handle unused variables before building the bags. If any exist and the budget is at least one, target zero accepts. A target-one certificate consists entirely of used variables. With no unused variables the explicit decomposition is polynomial. 
+
+For an explicit width-two path algorithm, process insertions, clause hosts and retirements in bag order, retiring old vertices before introducing fresh ones. A state stores the exact family of response tables on the current bag and whether at least one retired variable has been summed. For each fixed set of summed retired variables, the family consists of one table for every assignment to the other retired variables. Each table is the parity of the processed factors over the fixed summed set. Retain the minimum cardinality among all choices giving the same state. Introduction duplicates entries in the new coordinate. A hosted clause multiplies every table by its Boolean truth table. At retirement, summing takes the XOR of the two slices within each table. Leaving the variable outside takes both slices as separate members of the new family. These operations depend only on the state and preserve the response-family invariant. At the empty final bag accept the singleton family containing the target bit and require the nonempty flag. Bags have at most three bits, so there are at most \(2^{2^8}\) exact families independent of input length. Each cost has polynomial bit length, and all lookup and bag operations can be implemented by repeated scans. Thus this explicit machine algorithm is polynomial for both targets. This proves Theorem~\ref{thm:two}.
+
+\input{verification}
+\section*{Provenance and disclosure}
+The source problem, general upper algorithm and antecedents for the address and crown constructions are from Sheshadri and Smirnov \cite{ss}. The present proof combines the logarithmic rectangle replacement, local parity contraction, second crown, path payload for zero, and an occurrence lift preserving both derivative budgets. Parity-complexity results for counting assignments to 2CNF such as \cite{faben} concern a different decision problem. This manuscript makes no exhaustive priority claim. The use of the classical copy cycle is credited separately \cite{tovey}.
+
+This project used OpenAI AI assistance for mathematical exploration, adversarial review, drafting, implementation and Lean proof development. Executable checks and Lean kernel checks are reported separately from the written mathematical proof. The AI assistance and reported checks do not constitute an independent human refereeing process. The accompanying verification record identifies the Lean statements, the replay scope and the results cited from other work.
+
+\small
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{ss} Karthik Sheshadri and Nicholas Smirnov.
+\emph{The Complexity of Choosing Parity Projections}.
+\href{https://arxiv.org/abs/2611.00289v1}{arXiv:2611.00289v1}.
+\bibitem{cook} Stephen A. Cook. The complexity of theorem-proving procedures.
+STOC, 1971. \href{https://doi.org/10.1145/800157.805047}{doi:10.1145/800157.805047}.
+\bibitem{karp} Richard M. Karp. Reducibility among combinatorial problems.
+In \emph{Complexity of Computer Computations}, 1972.
+\href{https://doi.org/10.1007/978-1-4684-2001-2_9}{doi:10.1007/978-1-4684-2001-2\_9}.
+\bibitem{tovey} Craig A. Tovey. A simplified NP-complete satisfiability problem.
+\emph{Discrete Applied Mathematics} 8(1), 1984.
+\href{https://doi.org/10.1016/0166-218X(84)90081-7}{doi:10.1016/0166-218X(84)90081-7}.
+\bibitem{faben} John D. Faben. The complexity of counting solutions to generalised satisfiability problems modulo \(k\).
+\href{https://arxiv.org/abs/0809.1836}{arXiv:0809.1836}, 2008.
+\end{thebibliography}
+\end{document}

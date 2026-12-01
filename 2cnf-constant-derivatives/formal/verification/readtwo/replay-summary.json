@@ -1,0 +1,11 @@
+{
+  "blocked": 0,
+  "compiled_from_source": 156,
+  "failed": 0,
+  "module_receipt_sha256": "c7e0bfb641aed9c64544682153868e468fac58e86ac1878b87eb5af11f9bfb4f",
+  "owned_module_count": 156,
+  "passed": true,
+  "roots": [
+    "ExpectReadTwoV2"
+  ]
+}

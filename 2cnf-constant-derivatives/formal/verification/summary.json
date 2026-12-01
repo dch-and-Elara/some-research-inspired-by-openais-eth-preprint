@@ -1,0 +1,43 @@
+{
+  "declaration_total_no_cross_lane_dedup": 27548,
+  "isolated_lanes": {
+    "hard": {
+      "audit_receipt_sha256": "6bd8e045692b03d9c6e29ea2f657f43702ae5505c444e3e4f594e3f6a9cd2a82",
+      "compiled_blocked": 0,
+      "compiled_failed": 0,
+      "compiled_from_source": 802,
+      "declarations": 22168,
+      "direct_project_axioms": 0,
+      "reachable_standard_axioms": [
+        "Quot.sound",
+        "propext",
+        "Classical.choice"
+      ],
+      "source_lock_sha256": "ab3cb53d314d554fb9a4e6ffa8c4a191e8e61ce287d992bc49a549b2c5814fa3",
+      "theorem_declarations": 13824,
+      "unresolved_references": 0,
+      "untrusted_axioms": []
+    },
+    "readtwo": {
+      "audit_receipt_sha256": "c9acdc64df7bf6adc8503c9c28705aa3540b913654f072abaeab2656d8ae965c",
+      "compiled_blocked": 0,
+      "compiled_failed": 0,
+      "compiled_from_source": 156,
+      "declarations": 5380,
+      "direct_project_axioms": 0,
+      "reachable_standard_axioms": [
+        "Quot.sound",
+        "propext",
+        "Classical.choice"
+      ],
+      "source_lock_sha256": "1097af4554e53def48327e6ce1ca99a08a8a55ef089c7de524b020e0346edbda",
+      "theorem_declarations": 3497,
+      "unresolved_references": 0,
+      "untrusted_axioms": []
+    }
+  },
+  "module_total_no_cross_lane_dedup": 958,
+  "passed": true,
+  "scope": "all owned sources rebuilt from an empty object root per lane; precompiled pinned Lean and external Lake cache",
+  "theorem_total_no_cross_lane_dedup": 17321
+}
