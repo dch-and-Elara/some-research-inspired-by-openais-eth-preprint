@@ -10,7 +10,7 @@ Each paper has its own directory. Papers 2 and 3 share a [Lean project](shared/r
 
 After changing a PDF, TeX source or README that a hash record covers, run `python check_release_hashes.py` to check `EDITORIAL_BUILDS.json` and the `SHA256SUMS.txt` manifests.
 
-**Lean source inventory:** [19,136 tracked files and 1,680,185 physical lines](#lean-source-inventory), counted by repository path. See [declaration counts and audit scope](#lean-declaration-counts-and-audit-scope) for proof-environment statistics.
+**Lean source inventory:** [19,137 tracked files and 1,680,330 physical lines](#lean-source-inventory), counted by repository path. See [declaration counts and audit scope](#lean-declaration-counts-and-audit-scope) for proof-environment statistics.
 
 | Paper (PDF) | Directory | Lean verification |
 | --- | --- | --- |
@@ -130,7 +130,7 @@ These figures are taken from the audit record linked in each row. Some records c
 | 7 · Exact computation, frozen 8,878-module baseline | 189,449 | 113,846 | Standard only | [Stored-body baseline audit](paper-vii/verification/stored-body-audit/README.md) · [Current claim-level evidence](paper-vii/verification/claims/README.md) |
 | 8 · Sparse interpolation, 47 paper modules + 1 editorial module | 839 | 721 | Standard only | [Full audit](sparse-interpolation/verification/full-declaration-audit/README.md) |
 | 9 · Sharp ETH upper bounds, 4,063-module standalone replay | 91,516 | 55,099 | Standard only | [Full audit](eth-sharp-upper-bounds/rebuild/full-declaration-audit/README.md) |
-| 10 · 2CNF parity projections, 958 modules rebuilt across two isolated proof projects | 27,548 | 17,321 | Standard only | [Replay and full audit](2cnf-constant-derivatives/VERIFICATION.md#release-replay-and-axiom-audit) |
+| 10 · 2CNF parity projections, 959 modules covered by source replays across two isolated proof projects | 27,573 | 17,343 | Standard only | [Replay and full audit](2cnf-constant-derivatives/VERIFICATION.md#release-replay-and-axiom-audit) |
 
 - **Separate replay scopes.** Paper 1's 165 named checks and earlier inventory of 216 public theorem declarations use different inclusion criteria from its full audit. Paper 6's current C1 and J8 replays separately report 461 / 232 and 135 / 28 declaration / theorem rows. Paper 7's integrated claim modules have their own receipts; the frozen row does not count the entire current source tree. Paper 8's paper-only audit accounts for 837 declaration rows and 719 theorem rows; the one-module editorial check adds two theorem rows. Paper 9's later [official-interface crosswalk](eth-sharp-upper-bounds/THEOREM_CROSSWALK.md#checked-transport) is separate from the standalone inventory.
 - **Paper 5’s historical count.** The [earlier 643-module audit](rank-budget-barriers/verification/joint-kernel.txt) counted 12,664 declarations and 8,370 theorem declarations with the merged-environment owner filter. The current row also counts the stored variants whose names resolve to a different owner; the two counting scopes are not interchangeable.
@@ -153,8 +153,8 @@ The table counts every tracked regular file whose path ends in `.lean` in this r
 | [Exact computation](paper-vii/) | 9,198 | 690,565 |
 | [Sparse interpolation](sparse-interpolation/) | 49 | 6,777 |
 | [Sharp ETH upper bounds](eth-sharp-upper-bounds/) | 4,692 | 391,029 |
-| [2CNF parity projections](2cnf-constant-derivatives/) | 959 | 114,200 |
-| **Repository total** | **19,136** | **1,680,185** |
+| [2CNF parity projections](2cnf-constant-derivatives/) | 960 | 114,345 |
+| **Repository total** | **19,137** | **1,680,330** |
 
 These are source-tree metrics, not counts of independent proofs or recompiled modules. In particular, Papers 2 and 3 share a proof project, and the upper-bound directory includes reused source files. The audit table above gives a separate measure.
 

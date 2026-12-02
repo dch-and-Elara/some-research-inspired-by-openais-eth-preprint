@@ -1,7 +1,7 @@
 {
   "auditor_sha256": {
     "StoredAudit.lean": "e1b42c3e4a79a2b446a792cac63c6d356f20ff1148a7d61e74fdb1919283765e",
-    "audit_stored.py": "2490f4237411967056ed948e982cc2ca139e665500165c3b57fec5c71280d316",
+    "audit_stored.py": "d38462bd09bbcb00a342ee60d667d1a1962cfef44c0f90ae7f3ab2c0ace3d94d",
     "replay.py": "f3511d9ff90f85c4bcc4c15b4d2085a8fcb0976357b1de42bea00854b7cfac82"
   },
   "axiom_upper_bound_module_and_name": [
@@ -20,12 +20,12 @@
   ],
   "declaration_kinds": {
     "constructor": 392,
-    "definition": 7554,
+    "definition": 7557,
     "inductive": 199,
     "recursor": 199,
-    "theorem": 13824
+    "theorem": 13846
   },
-  "declarations": 22168,
+  "declarations": 22193,
   "dependency_revisions": {
     "Cli": "91c18fa62838ad0ab7384c03c9684d99d306e1da",
     "LeanSearchClient": "99657ad92e23804e279f77ea6dbdeebaa1317b98",
@@ -39,30 +39,30 @@
   },
   "direct_project_axioms": 0,
   "input_replay_pins": {
-    "inputs-verified.json": "3c21e5d27cc3cc1b6e0962e6ab534029ce12fe90a76ef68898136b1227c9e001",
+    "inputs-verified.json": "d8bdb18bdf66ce132e63464ed7ce5465cc9e8262724487a925aceffc8851bc81",
     "lake-manifest.json": "c7186d4d8de64de6c31e24fd0b5ca35a7899ddbdf50f6c29a9b180dfa6c931d7",
-    "modules.jsonl": "3a18448ecf7a17aa5c7e91f56af7f337290e443cb5b7314acebc25bd143e83e2",
-    "replay-summary.json": "08eec4b8b7f561ce77303c5a440462beef5dcd2b0a15216a44fe0f970f9b86e7",
-    "sources.lock.json": "ab3cb53d314d554fb9a4e6ffa8c4a191e8e61ce287d992bc49a549b2c5814fa3"
+    "modules.jsonl": "5b8ac09c03bc8764fa09f65a6668b45adb67854b2163c239230699294b73cf95",
+    "replay-summary.json": "77b65c5c7788f01a076e7376d22e1e3a805fec753310c7c3b8138a2c3b41963c",
+    "sources.lock.json": "dc5cb43327450de4f5c0b7474655ac6c2ffc426c9fa4ea3ca3e1e9ca5415d0be"
   },
   "method": "Stored type, value, opaque proof, recursor reductions and constructor metadata; conservative union of same-named payloads in original import closures and a least fixed point of recursively reachable axiom references.",
-  "object_modules_with_dependencies": 5609,
+  "object_modules_with_dependencies": 5610,
   "passed": true,
-  "project_modules": 802,
-  "project_objects_recompiled": 802,
-  "reachable_declaration_occurrences": 51189,
+  "project_modules": 803,
+  "project_objects_recompiled": 803,
+  "reachable_declaration_occurrences": 51216,
   "references_with_multiple_possible_payloads": 12,
   "report_sha256": {
-    "declarations.tsv": "3ad1d680f9a784ed0df6ac9070a788c738586478988768fa434ae207d3829b00",
-    "imports.tsv": "30f3a1f5efeacba99338857e23d62a1d9d5da6864710b4b40fdbbe9b2090d75a",
-    "modules.tsv": "de31eee013d647545980c4e84c8e151ac422af02270a81204c86aedc06dfe1fa",
-    "object-identities.tsv": "68bd81797ba813e680c7067dabc743776b57d834a887df298ed168918885ae6c",
-    "root-modules.txt": "a84cda6ac4e2f5c16f22b91468d54b09bccdda3a6fd1dc46fcfbff69c63c88e8"
+    "declarations.tsv": "23c9ee40fab2f602a490eeb9ddfa188af288df55ebbdc5413eb46e8899416408",
+    "imports.tsv": "02990cf10d3688b3b8ecb70bb6b52f9e4a044d0d6a1dab3a1bc2e672ccec141f",
+    "modules.tsv": "e6369fa40102cda7dbb8e69714aeb27dbff2431333342d2af723e73593e6c1f3",
+    "object-identities.tsv": "16a5ac1c01211f92fe1a096db1df7a79ac9159247e276c6b41d17ba573d354c6",
+    "root-modules.txt": "1641cda20eaa296f2f7fb4453b1b55298090b96996cb167043d38684c1b10931"
   },
-  "resolved_dependency_edges": 1216129,
+  "resolved_dependency_edges": 1217251,
   "scope": "hard: full lane",
-  "seconds": 106.555,
-  "theorem_declarations": 13824,
+  "seconds": 129.589,
+  "theorem_declarations": 13846,
   "toolchain": "Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
   "unresolved_references": 0,
   "untrusted_axioms": []

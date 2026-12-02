@@ -8,7 +8,7 @@ private def posEdge (i j : Fin n) : Literal n × Literal n :=
   (⟨i,true⟩, ⟨j,true⟩)
 
 /-- Exact positive fixed outputs of the reference emitter.
-They also obey the signed family's structural promises. -/
+The signed reduction applies its lift to these positive instances. -/
 def fixedInstance (zero accept : Bool) : PathInstance :=
   if zero then
     ⟨4, [posEdge 0 1, posEdge 1 2, posEdge 2 3], if accept then 4 else 1,

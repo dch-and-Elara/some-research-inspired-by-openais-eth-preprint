@@ -413,6 +413,7 @@ PaperGrowth
 PaperMeasuredFinal
 PaperMeasuredRawPositive
 PaperMeasuredVariants
+PathFibonacci
 PathPayload
 PathProtection
 PhysicalOrder

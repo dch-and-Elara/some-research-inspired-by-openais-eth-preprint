@@ -1,20 +1,20 @@
 {
-  "declaration_total_no_cross_lane_dedup": 27548,
+  "declaration_total_no_cross_lane_dedup": 27573,
   "isolated_lanes": {
     "hard": {
-      "audit_receipt_sha256": "6bd8e045692b03d9c6e29ea2f657f43702ae5505c444e3e4f594e3f6a9cd2a82",
+      "audit_receipt_sha256": "b8162e886e26ac19bab5c3d80fadc896e85c7f1b1c4d830a1b116dfcb3924f33",
       "compiled_blocked": 0,
       "compiled_failed": 0,
-      "compiled_from_source": 802,
-      "declarations": 22168,
+      "compiled_from_source": 803,
+      "declarations": 22193,
       "direct_project_axioms": 0,
       "reachable_standard_axioms": [
         "Quot.sound",
         "propext",
         "Classical.choice"
       ],
-      "source_lock_sha256": "ab3cb53d314d554fb9a4e6ffa8c4a191e8e61ce287d992bc49a549b2c5814fa3",
-      "theorem_declarations": 13824,
+      "source_lock_sha256": "dc5cb43327450de4f5c0b7474655ac6c2ffc426c9fa4ea3ca3e1e9ca5415d0be",
+      "theorem_declarations": 13846,
       "unresolved_references": 0,
       "untrusted_axioms": []
     },
@@ -36,8 +36,8 @@
       "untrusted_axioms": []
     }
   },
-  "module_total_no_cross_lane_dedup": 958,
+  "module_total_no_cross_lane_dedup": 959,
   "passed": true,
-  "scope": "all owned sources rebuilt from an empty object root per lane; precompiled pinned Lean and external Lake cache",
-  "theorem_total_no_cross_lane_dedup": 17321
+  "scope": "hardness revision rebuilt from source in two phases (empty base output, then PathFibonacci from exact checked objects); read-two unchanged, earlier empty-root replay reused; pinned external objects reused",
+  "theorem_total_no_cross_lane_dedup": 17343
 }

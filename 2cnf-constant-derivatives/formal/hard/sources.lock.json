@@ -159,6 +159,9 @@
     "Mathlib.Data.Nat.Factorial.BigOperators": {
       "original_olean_sha256": "00bf7e74f35cc332895c6fdf95fadd1b348c3dd9d6059e1907800bd64ba1da2b"
     },
+    "Mathlib.Data.Nat.Fib.Basic": {
+      "original_olean_sha256": "7316c4db168e70f2866edbebcb65f36b753e736169dfe5fe5bcbfd4094bf2d44"
+    },
     "Mathlib.Data.Nat.Log": {
       "original_olean_sha256": "50bbca450d5b20c7f58fc9fba85453cf10b01986d28651072f8d4c3bdcfaa748"
     },
@@ -1737,7 +1740,7 @@
         "TriangleLayout",
         "Mathlib.Data.Fintype.Card"
       ],
-      "sha256": "10c13761d0b7f5f031999f98a0e97f638662f4754efd3f60bfb5eea0f40f84c5",
+      "sha256": "428fcc264fbfbf31e88fb629e3d449c16c2473ca600a4da7a3bd550f45a77766",
       "source": "src/EasyEmitter.lean"
     },
     "EasyPipeline": {
@@ -3909,6 +3912,15 @@
       ],
       "sha256": "799e7e05b39754dc43f4862dc7ad133168ff2e9000b48e98d173cb8247a77a58",
       "source": "src/PaperMeasuredVariants.lean"
+    },
+    "PathFibonacci": {
+      "imports": [
+        "Init",
+        "PathProtection",
+        "Mathlib.Data.Nat.Fib.Basic"
+      ],
+      "sha256": "052c26b2a731ae2c2db0a0c2e48f86f22857b882c027348f61f8aaa0eadf6331",
+      "source": "src/PathFibonacci.lean"
     },
     "PathPayload": {
       "imports": [
@@ -7379,7 +7391,8 @@
   },
   "roots": [
     "ExpectHardV2",
-    "PaperMeasuredFinal"
+    "PaperMeasuredFinal",
+    "PathFibonacci"
   ],
   "source_selection": "imports in the historical stored proof closure, with byte-exact source identification"
 }

@@ -51,7 +51,7 @@ def check_material(module, parts, specs):
         if parts[0] != base.resolve() or digests != expected or checked_sha(src) != src_digest:
             raise ValueError(f"{module}: source or rebuilt object identity changed")
     else:
-        if not any(parts[0] == at(root, module, ".olean") for root in specs.external):
+        if not any(parts[0] == at(root, module, ".olean").resolve() for root in specs.external):
             raise ValueError(f"{module}: not an object from the locked external roots")
         if module in specs.direct and digests[parts[0].name] != specs.direct[module]["olean_sha256"]:
             raise ValueError(f"{module}: direct dependency changed since compile")

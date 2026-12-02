@@ -19950,6 +19950,9 @@ PaperMeasuredRawPositive	2	SignedSourceWidth	1	0	0
 PaperMeasuredVariants	0	Init	1	0	0
 PaperMeasuredVariants	1	MeasuredWidthVariants	1	0	0
 PaperMeasuredVariants	2	PaperMeasuredFinal	1	0	0
+PathFibonacci	0	Init	1	0	0
+PathFibonacci	1	PathProtection	1	0	0
+PathFibonacci	2	Mathlib.Data.Nat.Fib.Basic	1	0	0
 PathPayload	0	Init	1	0	0
 PathPayload	1	Mathlib.Data.List.Basic	1	0	0
 PathPayload	2	Lean.Elab.Tactic.Omega	1	0	0

@@ -223,6 +223,10 @@
       "matches_historical_olean": true,
       "olean_sha256": "00bf7e74f35cc332895c6fdf95fadd1b348c3dd9d6059e1907800bd64ba1da2b"
     },
+    "Mathlib.Data.Nat.Fib.Basic": {
+      "matches_historical_olean": true,
+      "olean_sha256": "7316c4db168e70f2866edbebcb65f36b753e736169dfe5fe5bcbfd4094bf2d44"
+    },
     "Mathlib.Data.Nat.Log": {
       "matches_historical_olean": true,
       "olean_sha256": "50bbca450d5b20c7f58fc9fba85453cf10b01986d28651072f8d4c3bdcfaa748"
@@ -311,7 +315,7 @@
   "historical_vendor_match_required": true,
   "lake_manifest_sha256": "c7186d4d8de64de6c31e24fd0b5ca35a7899ddbdf50f6c29a9b180dfa6c931d7",
   "lane": "hard",
-  "lane_lock_sha256": "ab3cb53d314d554fb9a4e6ffa8c4a191e8e61ce287d992bc49a549b2c5814fa3",
+  "lane_lock_sha256": "dc5cb43327450de4f5c0b7474655ac6c2ffc426c9fa4ea3ca3e1e9ca5415d0be",
   "lean_version": "Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
-  "project_modules": 802
+  "project_modules": 803
 }

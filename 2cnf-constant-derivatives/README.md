@@ -6,7 +6,7 @@ This paper studies whether there is a nonempty set of at most $K$ variables for 
 
 - [Paper (PDF)](paper.pdf)
 - [TeX source](paper.tex) and [formal verification section](verification.tex)
-- [Theorem crosswalk and verification scope](VERIFICATION.md)
+- [Theorem crosswalk and verification scope](VERIFICATION.md), including both exact integer counts in Lemma 3
 - [Lean source and rebuild instructions](formal/)
 - [Clean rebuild and declaration-audit summary](formal/verification/summary.json)
 
