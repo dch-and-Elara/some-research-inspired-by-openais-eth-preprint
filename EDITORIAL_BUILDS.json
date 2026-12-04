@@ -3,12 +3,12 @@
   "papers": [
     {
       "paper": "boolean-cube/paper/editorial/paper",
-      "pages": 12,
-      "sha256": "26080ac0d0e782352f2509462d72f3846715b2d50d904400cdf335cd8257e3b9",
-      "tex_sha256": "e59aef42380a3ea0a16fb5bbe14e69de32c7ca034fe1986aad180c66c52821e9",
+      "pages": 10,
+      "sha256": "562a6b9038ad0df9513e586ca183362e72591af289f6696237b6e89ceb666ffa",
+      "tex_sha256": "87462b19152c49dadf8ad0e6841d38e5e4f537840967cf2f4e83f7e99b3101e2",
       "compiler": "Tectonic 0.17.0+20260731 (XeTeX/XDVIPDFMX)",
       "undefined_references_or_citations": false,
-      "flags": "cached TeX bundle; clarify standard sites and feasible layer deletion"
+      "flags": "Input-coordinate certificate first; symmetric construction retained; prior proofs cross-referenced."
     },
     {
       "paper": "node-dependent-reconstruction/paper/editorial/paper_polynomial_recovery",
@@ -58,12 +58,12 @@
     },
     {
       "paper": "sparse-interpolation/paper/editorial/Grenet",
-      "pages": 7,
-      "sha256": "824caa42b8fe56b57700a4b15c4820b211e847817fb2b6ebfec1899ccb9ac001",
-      "tex_sha256": "1f474e149d448515453773130d2b3c77841ca6376182656e2f193a5d44f63b54",
-      "compiler": "Tectonic XeTeX/XDVIPDFMX",
+      "pages": 6,
+      "sha256": "1db39390097cddee1d58741200f3bdc64a8207315f83e7cd74fc3f246522b126",
+      "tex_sha256": "dc30127dd18df67c673ab2ec1ee92b5b66f11e53f1583feeb23f8476dfd3c2d8",
+      "compiler": "Tectonic 0.17.0+20260731 (XeTeX/XDVIPDFMX)",
       "undefined_references_or_citations": false,
-      "flags": "Section 4 forced-factor degree proof for either parity majority"
+      "flags": "Adds fixed-grid motivation and separates identification from decoding; retains existing editorial mathematical text."
     }
   ],
   "lean": "The original editorial build reused published proofs. The subsequent corrections checked P5DirectSourceWindow and GrenetEditorial.forced_degree_budget using Lean 4.24.0.",
